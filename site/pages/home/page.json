@@ -20,6 +20,19 @@
                 "src": "/images/hero-truck.webp",
                 "alt": "Green Hino dump truck driving past a parking structure"
               }
+            },
+            {
+              "heading": "Built For The Long Haul",
+              "primaryLabel": "Shop Mack Trucks",
+              "primaryUrl": "/store/inventory",
+              "noticeTitle": "Genuine Parts & Expert Service",
+              "noticeText": "Available at every Old River location",
+              "noticeLabel": "Service Request",
+              "noticeUrl": "/service-request",
+              "image": {
+                "src": "/images/hero-mack.webp",
+                "alt": "Gray Mack Anthem tractor with a grain trailer on a country road beside a cornfield"
+              }
             }
           ]
         }
@@ -339,8 +352,14 @@
         "sectionId": "locations-band",
         "values": {
           "heading": "Locations",
+          "placeholder": "What department do you need?",
+          "basemap": {
+            "src": "/images/locations-map.svg",
+            "alt": "Map of Louisiana and Mississippi"
+          },
           "locations": [
             {
+              "slug": "richland-body-shop",
               "name": "Richland (Body Shop)",
               "note": "",
               "address": "101 Old Hwy 49 South Richland, MS 39218",
@@ -350,9 +369,14 @@
               "photo": {
                 "src": "/images/loc-richland-body-shop.webp",
                 "alt": "Richland (Body Shop) location"
-              }
+              },
+              "service": true,
+              "parts": false,
+              "left": "60.34",
+              "top": "54.82"
             },
             {
+              "slug": "richland-medium-duty",
               "name": "Richland (Medium Duty)",
               "note": "",
               "address": "135 Old Hwy 49 South Richland, MS 39218",
@@ -362,9 +386,14 @@
               "photo": {
                 "src": "/images/loc-richland-medium-duty.webp",
                 "alt": "Richland (Medium Duty) location"
-              }
+              },
+              "service": true,
+              "parts": true,
+              "left": "67.94",
+              "top": "54.82"
             },
             {
+              "slug": "st-rose",
               "name": "St. Rose",
               "note": "",
               "address": "10459 Airline Hwy. St. Rose, LA 70087",
@@ -374,9 +403,14 @@
               "photo": {
                 "src": "/images/loc-st-rose.webp",
                 "alt": "St. Rose location"
-              }
+              },
+              "service": true,
+              "parts": true,
+              "left": "61.64",
+              "top": "85.05"
             },
             {
+              "slug": "breaux-bridge",
               "name": "Breaux Bridge (Closed)",
               "note": "Visit our New Location",
               "address": "3346 north frontage road, Jennings, Louisiana",
@@ -386,9 +420,14 @@
               "photo": {
                 "src": "/images/loc-breaux-bridge.webp",
                 "alt": "Breaux Bridge (Closed) location"
-              }
+              },
+              "service": false,
+              "parts": false,
+              "left": "37.12",
+              "top": "81.16"
             },
             {
+              "slug": "richland-heavy-duty",
               "name": "Richland (Heavy Duty)",
               "note": "",
               "address": "139 Old Hwy 49 South Richland, MS 39218",
@@ -398,9 +437,14 @@
               "photo": {
                 "src": "/images/loc-richland-heavy-duty.webp",
                 "alt": "Richland (Heavy Duty) location"
-              }
+              },
+              "service": true,
+              "parts": true,
+              "left": "64.14",
+              "top": "60.02"
             },
             {
+              "slug": "laurel",
               "name": "Laurel",
               "note": "",
               "address": "2826 Industrial Blvd Laurel, MS 39440",
@@ -410,9 +454,14 @@
               "photo": {
                 "src": "/images/loc-laurel.webp",
                 "alt": "Laurel location"
-              }
+              },
+              "service": false,
+              "parts": true,
+              "left": "79.86",
+              "top": "63.63"
             },
             {
+              "slug": "baton-rouge",
               "name": "Baton Rouge",
               "note": "",
               "address": "2421 Monterrey Dr Baton Rouge, LA 70814",
@@ -422,9 +471,14 @@
               "photo": {
                 "src": "/images/loc-baton-rouge.webp",
                 "alt": "Baton Rouge location"
-              }
+              },
+              "service": true,
+              "parts": true,
+              "left": "49.76",
+              "top": "78.46"
             },
             {
+              "slug": "jennings",
               "name": "Jennings Louisiana",
               "note": "",
               "address": "3346 North Frontage Road, Jennings, Louisiana",
@@ -434,7 +488,11 @@
               "photo": {
                 "src": "/images/loc-jennings.webp",
                 "alt": "Jennings Louisiana location"
-              }
+              },
+              "service": true,
+              "parts": true,
+              "left": "25.30",
+              "top": "81.57"
             }
           ]
         }

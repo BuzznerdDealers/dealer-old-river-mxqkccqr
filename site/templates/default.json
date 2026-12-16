@@ -122,7 +122,7 @@
                   "type": "logo",
                   "props": {
                     "image": {
-                      "src": "/images/logo-old-river-white.png",
+                      "src": "/images/logo-old-river-white.svg",
                       "alt": "Old River — We Work Harder"
                     },
                     "url": "/",
@@ -203,7 +203,7 @@
                   "type": "logo",
                   "props": {
                     "image": {
-                      "src": "/images/logo-old-river-white.png",
+                      "src": "/images/logo-old-river-white.svg",
                       "alt": "Old River — We Work Harder"
                     },
                     "url": "/",

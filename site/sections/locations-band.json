@@ -2,7 +2,7 @@
   "version": 2,
   "id": "locations-band",
   "name": "Locations",
-  "css": "/* Locations band */\n[data-bz-section=\"locations-band\"]{display:block}\n[data-bz-node=\"lc\"]{background:#03183e;color:#fff;padding:0 87px 125px}\n[data-bz-node=\"lc-head\"]{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:58px 0 0;min-height:0}\n[data-bz-node=\"lc-head\"]>.bz-col{grid-column:auto}\n[data-bz-node=\"lc-h\"] h2{font-size:41px;line-height:1;color:#fff;margin-top:-4px}\n[data-bz-node=\"lc-select\"]{flex:none;width:297px;margin-top:-8px}\n[data-bz-node=\"lc-grid\"]{grid-template-columns:repeat(3,1fr);gap:20px 12px;margin-top:48px;align-items:stretch}\n[data-bz-node=\"lc-grid\"]>.bz-col{grid-column:auto;border:1px solid #0a2a6a;display:flex}\n[data-bz-node=\"lc-grid\"]>.bz-col:nth-child(n+7){margin-top:24px}\n[data-bz-node=\"lc-grid\"]>.bz-col>.bz-row{display:grid;grid-template-columns:176px 1fr;gap:0;width:100%}\n[data-bz-node=\"lc-grid\"]>.bz-col>.bz-row>.bz-col{grid-column:auto}\n[data-bz-node^=\"lc-photo-\"]{padding:0;align-self:flex-start}\n[data-bz-node^=\"lc-photo-\"] .bz-figure{margin:0}\n[data-bz-node^=\"lc-photo-\"] img{width:176px;height:236px;object-fit:cover;border-radius:0;display:block}\n[data-bz-node^=\"lc-info-\"]{padding:19px 0 16px 24px;box-sizing:border-box}\n[data-bz-node^=\"lc-name-\"] h3{font-size:30px;line-height:1.05;color:#4f84ee;margin:0 0 19px}\n[data-bz-node^=\"lc-note-\"]{margin-bottom:14px}\n[data-bz-node^=\"lc-note-\"] p{font-size:15px;line-height:21.8px;color:#fff;margin:0}\n[data-bz-node^=\"lc-addr-\"]{margin-bottom:15px}\n[data-bz-node^=\"lc-addr-\"] p{font-size:15px;line-height:21.8px;color:#fff;margin:0}\n[data-bz-node^=\"lc-phone-\"]{margin-bottom:20px}\n[data-bz-node^=\"lc-phone-\"] p{font-size:15px;line-height:21.8px;color:#fff;margin:0}\n[data-bz-node^=\"lc-phone-\"] a{color:#fff;font-weight:700;text-decoration:none}\n[data-bz-node^=\"lc-phone-\"] a:hover{text-decoration:underline}\n[data-bz-node^=\"lc-more-\"] .bz-btns{margin:0}\n[data-bz-node^=\"lc-more-\"] .bz-btn--secondary{background:#fff;color:#041940;min-height:37px;padding:0 24px;font-weight:500}\n[data-bz-node^=\"lc-more-\"] .bz-btn--secondary::after{content:\"\\2192\";margin-left:6px}\n[data-bz-node^=\"lc-more-\"] .bz-btn--secondary:hover{background:#dbe6fb}\n@media (max-width:1280px){[data-bz-node=\"lc\"]{padding:0 40px 90px}[data-bz-node=\"lc-grid\"]{grid-template-columns:repeat(2,1fr)}[data-bz-node=\"lc-grid\"]>.bz-col:nth-child(n+7){margin-top:0}}\n@media (max-width:640px){\n  [data-bz-node=\"lc\"]{padding:0 20px 60px}\n  [data-bz-node=\"lc-head\"]{flex-direction:column;align-items:flex-start;padding-top:40px}\n  [data-bz-node=\"lc-select\"]{width:100%}\n  [data-bz-node=\"lc-grid\"]{grid-template-columns:1fr;margin-top:32px}\n  [data-bz-node=\"lc-grid\"]>.bz-col>.bz-row{grid-template-columns:120px 1fr}\n  [data-bz-node^=\"lc-photo-\"] img{width:120px;height:100%;min-height:200px}\n  [data-bz-node^=\"lc-info-\"]{padding:20px 12px 16px 16px}\n}\n",
+  "css": "/* Locations band: the map, filter and cards are the locations-explorer widget (its own CSS). */\n[data-bz-section=\"locations-band\"]{display:block}\n[data-bz-node=\"lc\"]{background:#03183e;color:#fff;padding:0 87px 125px}\n@media (max-width:1280px){[data-bz-node=\"lc\"]{padding:0 40px 90px}}\n@media (max-width:640px){[data-bz-node=\"lc\"]{padding:0 20px 60px}}\nhtml{scroll-behavior:smooth}\n@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}\n",
   "props": [
     {
       "key": "heading",
@@ -11,10 +11,26 @@
       "default": "Locations"
     },
     {
+      "key": "placeholder",
+      "type": "text",
+      "label": "Filter placeholder",
+      "default": "What department do you need?"
+    },
+    {
+      "key": "basemap",
+      "type": "image",
+      "label": "Map artwork"
+    },
+    {
       "key": "locations",
       "type": "list",
       "label": "Locations",
       "fields": [
+        {
+          "key": "slug",
+          "type": "text",
+          "label": "Short id"
+        },
         {
           "key": "name",
           "type": "text",
@@ -37,18 +53,38 @@
         },
         {
           "key": "phoneUrl",
-          "type": "url",
+          "type": "text",
           "label": "Phone link"
         },
         {
           "key": "url",
-          "type": "url",
+          "type": "text",
           "label": "More Info links to"
         },
         {
           "key": "photo",
           "type": "image",
           "label": "Photo"
+        },
+        {
+          "key": "service",
+          "type": "boolean",
+          "label": "Offers Services"
+        },
+        {
+          "key": "parts",
+          "type": "boolean",
+          "label": "Offers Parts"
+        },
+        {
+          "key": "left",
+          "type": "text",
+          "label": "Map pin: % from left"
+        },
+        {
+          "key": "top",
+          "type": "text",
+          "label": "Map pin: % from top"
         }
       ]
     }
@@ -61,154 +97,20 @@
         "width": "full",
         "paddingY": 0,
         "background": "ink",
-        "anchor": "locations"
+        "anchor": "locations",
+        "behaviour": "filter",
+        "behaviourOptions": "{\"match\":\"all\"}"
       },
       "children": [
         {
-          "id": "lc-head",
-          "type": "row",
+          "id": "lc-explorer",
+          "type": "locations-explorer",
           "props": {
-            "gap": 0,
-            "stackOn": "never"
-          },
-          "children": [
-            {
-              "id": "lc-hc",
-              "type": "column",
-              "props": {
-                "span": 6
-              },
-              "children": [
-                {
-                  "id": "lc-h",
-                  "type": "heading",
-                  "props": {
-                    "text": "{{heading}}",
-                    "headingLevel": 2
-                  }
-                }
-              ]
-            },
-            {
-              "id": "lc-select",
-              "type": "column",
-              "props": {
-                "span": 6
-              },
-              "children": [
-                {
-                  "id": "lc-dept",
-                  "type": "department-select",
-                  "props": {
-                    "label": "Filter locations by department",
-                    "placeholder": "What department do you need?"
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "lc-grid",
-          "type": "row",
-          "props": {
-            "gap": 0,
-            "stackOn": "never"
-          },
-          "children": [
-            {
-              "id": "lc-card",
-              "type": "column",
-              "props": {
-                "span": 4,
-                "repeat": "locations"
-              },
-              "children": [
-                {
-                  "id": "lc-cardrow",
-                  "type": "row",
-                  "props": {
-                    "gap": 0,
-                    "stackOn": "never"
-                  },
-                  "children": [
-                    {
-                      "id": "lc-photo",
-                      "type": "column",
-                      "props": {
-                        "span": 5
-                      },
-                      "children": [
-                        {
-                          "id": "lc-img",
-                          "type": "image",
-                          "props": {
-                            "image": "{{photo}}",
-                            "width": "full"
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "id": "lc-info",
-                      "type": "column",
-                      "props": {
-                        "span": 7
-                      },
-                      "children": [
-                        {
-                          "id": "lc-name",
-                          "type": "heading",
-                          "props": {
-                            "text": "{{name}}",
-                            "headingLevel": 3
-                          }
-                        },
-                        {
-                          "id": "lc-note",
-                          "type": "text",
-                          "props": {
-                            "text": "{{note}}",
-                            "width": "full"
-                          }
-                        },
-                        {
-                          "id": "lc-addr",
-                          "type": "text",
-                          "props": {
-                            "text": "{{address}}",
-                            "width": "full"
-                          }
-                        },
-                        {
-                          "id": "lc-phone",
-                          "type": "text",
-                          "props": {
-                            "text": "PH: <a href=\"{{phoneUrl}}\">{{phone}}</a>",
-                            "width": "full"
-                          }
-                        },
-                        {
-                          "id": "lc-more",
-                          "type": "buttons",
-                          "props": {
-                            "items": [
-                              {
-                                "label": "More Info",
-                                "url": "{{url}}",
-                                "style": "secondary"
-                              }
-                            ],
-                            "align": "left"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
+            "heading": "{{heading}}",
+            "placeholder": "{{placeholder}}",
+            "basemap": "{{basemap}}",
+            "locations": "{{locations}}"
+          }
         }
       ]
     }
