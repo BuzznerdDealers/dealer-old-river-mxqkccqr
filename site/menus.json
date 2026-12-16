@@ -3,38 +3,340 @@
   "menus": [
     {
       "id": "main",
-      "name": "Main menu",
+      "name": "Main navigation",
       "items": [
-        { "id": "home", "label": "Home", "type": "page", "ref": "home" },
-        { "id": "inventory", "label": "Inventory", "type": "inventory", "ref": "inventory" },
         {
-          "id": "about",
-          "label": "About",
-          "type": "url",
-          "url": "/about",
+          "id": "inventory",
+          "label": "Inventory",
+          "type": "inventory",
+          "ref": "inventory",
           "children": [
-            { "id": "about-team", "label": "Our team", "type": "url", "url": "/about#team" },
-            { "id": "about-history", "label": "History", "type": "url", "url": "/about#history" }
+            {
+              "id": "inv-all",
+              "label": "All Inventory",
+              "type": "inventory",
+              "ref": "inventory"
+            },
+            {
+              "id": "inv-new",
+              "label": "New Inventory",
+              "type": "inventory",
+              "ref": "inventory?condition=new"
+            },
+            {
+              "id": "inv-used",
+              "label": "Used Inventory",
+              "type": "inventory",
+              "ref": "inventory?condition=used"
+            }
           ]
         },
-        { "id": "contact", "label": "Contact", "type": "url", "url": "/contact" }
+        {
+          "id": "showrooms",
+          "label": "Showrooms",
+          "type": "url",
+          "url": "/showrooms",
+          "children": [
+            {
+              "id": "sr-hino",
+              "label": "Hino",
+              "type": "url",
+              "url": "/showrooms/hino"
+            },
+            {
+              "id": "sr-mack",
+              "label": "Mack",
+              "type": "url",
+              "url": "/showrooms/mack"
+            },
+            {
+              "id": "sr-volvo",
+              "label": "Volvo",
+              "type": "url",
+              "url": "/showrooms/volvo"
+            },
+            {
+              "id": "sr-isuzu",
+              "label": "Isuzu",
+              "type": "url",
+              "url": "/showrooms/isuzu"
+            },
+            {
+              "id": "sr-clement",
+              "label": "Clement",
+              "type": "url",
+              "url": "/showrooms/clement"
+            }
+          ]
+        },
+        {
+          "id": "parts",
+          "label": "Parts",
+          "type": "inventory",
+          "ref": "parts",
+          "children": [
+            {
+              "id": "parts-catalog",
+              "label": "Parts Catalog",
+              "type": "inventory",
+              "ref": "parts"
+            },
+            {
+              "id": "parts-req",
+              "label": "Parts Request",
+              "type": "url",
+              "url": "/parts-request"
+            }
+          ]
+        },
+        {
+          "id": "service",
+          "label": "Service",
+          "type": "url",
+          "url": "/service",
+          "children": [
+            {
+              "id": "svc-main",
+              "label": "Service",
+              "type": "url",
+              "url": "/service"
+            },
+            {
+              "id": "svc-req",
+              "label": "Service Request",
+              "type": "url",
+              "url": "/service-request"
+            },
+            {
+              "id": "svc-body",
+              "label": "Body Shop Request",
+              "type": "url",
+              "url": "/body-shop-request"
+            },
+            {
+              "id": "svc-support",
+              "label": "Support",
+              "type": "url",
+              "url": "/support"
+            }
+          ]
+        },
+        {
+          "id": "finance",
+          "label": "Finance",
+          "type": "url",
+          "url": "/finance"
+        },
+        {
+          "id": "leasing",
+          "label": "Leasing",
+          "type": "url",
+          "url": "/leasing"
+        },
+        {
+          "id": "locations",
+          "label": "Locations",
+          "type": "url",
+          "url": "/locations",
+          "children": [
+            {
+              "id": "loc-richland-body-shop",
+              "label": "Richland (Body Shop)",
+              "type": "url",
+              "url": "/locations/richland-body-shop"
+            },
+            {
+              "id": "loc-richland-medium-duty",
+              "label": "Richland (Medium Duty)",
+              "type": "url",
+              "url": "/locations/richland-medium-duty"
+            },
+            {
+              "id": "loc-st-rose",
+              "label": "St. Rose",
+              "type": "url",
+              "url": "/locations/st-rose"
+            },
+            {
+              "id": "loc-breaux-bridge",
+              "label": "Breaux Bridge (Closed)",
+              "type": "url",
+              "url": "/locations/breaux-bridge"
+            },
+            {
+              "id": "loc-richland-heavy-duty",
+              "label": "Richland (Heavy Duty)",
+              "type": "url",
+              "url": "/locations/richland-heavy-duty"
+            },
+            {
+              "id": "loc-laurel",
+              "label": "Laurel",
+              "type": "url",
+              "url": "/locations/laurel"
+            },
+            {
+              "id": "loc-baton-rouge",
+              "label": "Baton Rouge",
+              "type": "url",
+              "url": "/locations/baton-rouge"
+            },
+            {
+              "id": "loc-jennings",
+              "label": "Jennings Louisiana",
+              "type": "url",
+              "url": "/locations/jennings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "name": "Utility bar",
+      "items": [
+        {
+          "id": "u-about",
+          "label": "About Us",
+          "type": "url",
+          "url": "/about-us"
+        },
+        {
+          "id": "u-contact",
+          "label": "Contact Us",
+          "type": "url",
+          "url": "/contact-us"
+        },
+        {
+          "id": "u-news",
+          "label": "News & Specials",
+          "type": "url",
+          "url": "/news-specials"
+        },
+        {
+          "id": "u-careers",
+          "label": "Careers",
+          "type": "url",
+          "url": "/careers"
+        }
       ]
     },
     {
       "id": "footer",
-      "name": "Footer menu",
+      "name": "Footer links",
       "items": [
-        { "id": "f-inventory", "label": "Inventory", "type": "inventory", "ref": "inventory" },
-        { "id": "f-about", "label": "About", "type": "url", "url": "/about" },
-        { "id": "f-contact", "label": "Contact", "type": "url", "url": "/contact" }
-      ]
-    },
-    {
-      "id": "legal",
-      "name": "Legal",
-      "items": [
-        { "id": "privacy", "label": "Privacy", "type": "url", "url": "/privacy" },
-        { "id": "terms", "label": "Terms", "type": "url", "url": "/terms" }
+        {
+          "id": "f-trucks",
+          "label": "Trucks",
+          "type": "label",
+          "children": [
+            {
+              "id": "f-showrooms",
+              "label": "Showrooms",
+              "type": "url",
+              "url": "/showrooms"
+            },
+            {
+              "id": "f-all",
+              "label": "All Inventory",
+              "type": "inventory",
+              "ref": "inventory"
+            },
+            {
+              "id": "f-new",
+              "label": "New Inventory",
+              "type": "inventory",
+              "ref": "inventory?condition=new"
+            },
+            {
+              "id": "f-used",
+              "label": "Used Inventory",
+              "type": "inventory",
+              "ref": "inventory?condition=used"
+            }
+          ]
+        },
+        {
+          "id": "f-services",
+          "label": "Services",
+          "type": "label",
+          "children": [
+            {
+              "id": "f-service",
+              "label": "Service",
+              "type": "url",
+              "url": "/service"
+            },
+            {
+              "id": "f-service-req",
+              "label": "Service Request",
+              "type": "url",
+              "url": "/service-request"
+            },
+            {
+              "id": "f-body",
+              "label": "Body Shop Request",
+              "type": "url",
+              "url": "/body-shop-request"
+            },
+            {
+              "id": "f-support",
+              "label": "Support",
+              "type": "url",
+              "url": "/support"
+            }
+          ]
+        },
+        {
+          "id": "f-rent",
+          "label": "Rent & Lease",
+          "type": "label",
+          "children": [
+            {
+              "id": "f-leasing",
+              "label": "Leasing",
+              "type": "url",
+              "url": "/leasing"
+            },
+            {
+              "id": "f-rental",
+              "label": "Rental",
+              "type": "url",
+              "url": "/rental"
+            }
+          ]
+        },
+        {
+          "id": "f-company",
+          "label": "Company Info",
+          "type": "label",
+          "children": [
+            {
+              "id": "f-about",
+              "label": "About Us",
+              "type": "url",
+              "url": "/about-us"
+            },
+            {
+              "id": "f-contact",
+              "label": "Contact Us",
+              "type": "url",
+              "url": "/contact-us"
+            },
+            {
+              "id": "f-privacy",
+              "label": "Privacy Policy",
+              "type": "url",
+              "url": "/privacy-policy"
+            },
+            {
+              "id": "f-terms",
+              "label": "Terms & Conditions",
+              "type": "url",
+              "url": "/terms-conditions"
+            }
+          ]
+        }
       ]
     }
   ]

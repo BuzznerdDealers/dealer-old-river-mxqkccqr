@@ -1,48 +1,64 @@
 [
   {
-    "id": "browse-inventory",
-    "label": "Browse inventory",
-    "url": "/store",
+    "id": "view-all-inventory",
+    "label": "View All Inventory",
+    "url": "/store/inventory",
     "style": "primary",
     "intent": "browse-inventory",
     "newTab": false,
     "active": true
   },
   {
-    "id": "request-quote",
-    "label": "Request a quote",
-    "url": null,
-    "formId": "request-a-quote",
+    "id": "lmta-school",
+    "label": "LMTA School",
+    "url": "/lmta-school",
     "style": "primary",
-    "intent": "get-quote",
+    "intent": "lmta-school",
     "newTab": false,
     "active": true
   },
   {
-    "id": "book-service",
-    "label": "Book service",
-    "url": null,
-    "formId": "request-info",
-    "style": "secondary",
-    "intent": "book-service",
+    "id": "advanced-search",
+    "label": "Advanced Search",
+    "url": "/store/inventory",
+    "style": "primary",
+    "intent": "advanced-search",
     "newTab": false,
     "active": true
   },
   {
-    "id": "call-us",
-    "label": "Call us",
-    "url": "tel:+15551234567",
-    "style": "secondary",
-    "intent": "call-dealer",
-    "newTab": false,
-    "active": true
-  },
-  {
-    "id": "about-us",
-    "label": "About us",
-    "url": "/about",
-    "style": "link",
+    "id": "learn-more",
+    "label": "Learn More",
+    "url": "/about-us",
+    "style": "primary",
     "intent": "about",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "service-request",
+    "label": "Service Request",
+    "url": "/service-request",
+    "style": "primary",
+    "intent": "service-request",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "parts-request",
+    "label": "Parts Request",
+    "url": "/parts-request",
+    "style": "secondary",
+    "intent": "parts-request",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "let-us-know",
+    "label": "Let Us Know",
+    "url": "/feedback",
+    "style": "primary",
+    "intent": "feedback",
     "newTab": false,
     "active": true
   }

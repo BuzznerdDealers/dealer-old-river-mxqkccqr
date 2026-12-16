@@ -1,0 +1,133 @@
+{
+  "version": 2,
+  "id": "news-rotator",
+  "name": "News rotator",
+  "css": "/* News rotator band */\n[data-bz-section=\"news-rotator\"]{display:block;position:relative;z-index:1}\n[data-bz-node=\"nr\"]{background:#0e1d3a;color:#fff;min-height:513px;display:flex;flex-direction:column;justify-content:flex-end;padding:0 95px 76px}\n[data-bz-node=\"nr-row\"]{display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%}\n[data-bz-node=\"nr-row\"]>.bz-col{grid-column:auto}\n[data-bz-node=\"nr-slides\"]{flex:1 1 auto;display:block}\n[data-bz-node^=\"nr-slide-\"]{display:flex;align-items:center}\n[data-bz-node^=\"nr-slide-\"] h2{font-size:30px;line-height:1;color:#fff;display:flex;align-items:center;gap:14px;margin:0}\n[data-bz-node^=\"nr-slide-\"] h2::before{content:\"\";width:28px;height:2px;background:#fff;flex:none}\n[data-bz-node=\"nr-next\"]{flex:none}\n[data-bz-node=\"nr-next\"] .bz-btns{margin:0}\n[data-bz-node=\"nr-next\"] .bz-btn{background:transparent;border:1px solid #fff;color:#fff;min-width:172px;min-height:50px;font-size:14px}\n[data-bz-node=\"nr-next\"] .bz-btn:hover{background:#fff;color:#041940}\n@media (max-width:1100px){[data-bz-node=\"nr\"]{min-height:360px;padding:0 32px 48px}}\n@media (max-width:640px){[data-bz-node=\"nr\"]{min-height:300px;padding:0 20px 32px}[data-bz-node=\"nr-row\"]{flex-direction:column;align-items:flex-start}[data-bz-node^=\"nr-slide-\"] h2{font-size:24px}}\n/* Background video: control + legibility */\n[data-bz-node=\"nr\"]{position:relative;overflow:hidden}\n[data-bz-node=\"nr\"] .bz-section__bgvideo{object-fit:cover;width:100%;height:100%}\n[data-bz-node=\"nr\"]>[data-bz-node=\"nr-pause\"]{position:absolute;top:20px;right:24px;z-index:3;padding:0}\n[data-bz-node=\"nr-pause\"] .bz-btns{margin:0}\n[data-bz-node=\"nr-pause\"] .bz-btn{width:40px;height:40px;min-height:40px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(4,25,64,.55);color:transparent;font-size:0;position:relative}\n[data-bz-node=\"nr-pause\"] .bz-btn:hover{background:#0a3f9f}\n[data-bz-node=\"nr-pause\"] .bz-btn::before,[data-bz-node=\"nr-pause\"] .bz-btn::after{content:\"\";position:absolute;top:50%;width:4px;height:14px;margin-top:-7px;background:#fff}\n[data-bz-node=\"nr-pause\"] .bz-btn::before{left:50%;margin-left:-7px}\n[data-bz-node=\"nr-pause\"] .bz-btn::after{left:50%;margin-left:3px}\n[data-bz-node=\"nr-pause\"] .bz-btn[data-paused=\"1\"]::before{width:0;height:0;background:none;margin-left:-5px;margin-top:-8px;border-style:solid;border-width:8px 0 8px 14px;border-color:transparent transparent transparent #fff}\n[data-bz-node=\"nr-pause\"] .bz-btn[data-paused=\"1\"]::after{display:none}\n[data-bz-node=\"nr\"]>[data-bz-node=\"nr-row\"]{position:relative;z-index:2}\n[data-bz-node=\"nr\"]::after{content:\"\";position:absolute;inset:0;background:linear-gradient(to top,rgba(4,25,64,.82) 0%,rgba(4,25,64,.35) 38%,rgba(4,25,64,0) 62%);z-index:1;pointer-events:none}\n[data-bz-node=\"nr\"]>[data-bz-node=\"nr-pause\"]{z-index:3}\n",
+  "js": "/* News band: pause / play control for the background video (WCAG 2.2.2). */\n(function () {\n  document.querySelectorAll('[data-bz-node=\"nr\"]').forEach(function (band) {\n    var video = band.querySelector('.bz-section__bgvideo');\n    var link = band.querySelector('[data-bz-node=\"nr-pause\"] a');\n    if (!link) return;\n    if (!video) { link.parentNode.hidden = true; return; }\n    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;\n    function sync() {\n      var paused = video.paused;\n      link.setAttribute('aria-label', paused ? 'Play background video' : 'Pause background video');\n      link.setAttribute('aria-pressed', String(paused));\n      link.setAttribute('data-paused', paused ? '1' : '0');\n    }\n    link.addEventListener('click', function (e) {\n      e.preventDefault();\n      if (video.paused) { var p = video.play(); if (p && p.catch) p.catch(function () {}); }\n      else video.pause();\n    });\n    video.addEventListener('play', sync);\n    video.addEventListener('pause', sync);\n    if (reduce) video.pause();\n    sync();\n  });\n})();\n",
+  "props": [
+    {
+      "key": "items",
+      "type": "list",
+      "label": "Headlines",
+      "fields": [
+        {
+          "key": "title",
+          "type": "text",
+          "label": "Headline"
+        }
+      ]
+    },
+    {
+      "key": "nextLabel",
+      "type": "text",
+      "label": "Next button label",
+      "default": "Next"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "nr",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "behaviour": "rotator",
+        "behaviourOptions": "{}",
+        "anchor": "news",
+        "background": "ink",
+        "backgroundVideo": {
+          "src": "/videos/old-river-trucks.mp4",
+          "poster": "/images/news-video-poster.webp"
+        }
+      },
+      "children": [
+        {
+          "id": "nr-pause",
+          "type": "buttons",
+          "props": {
+            "items": [
+              {
+                "label": "Pause background video",
+                "url": "#news",
+                "style": "secondary"
+              }
+            ],
+            "align": "left"
+          }
+        },
+        {
+          "id": "nr-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "nr-slides",
+              "type": "column",
+              "props": {
+                "span": 9
+              },
+              "children": [
+                {
+                  "id": "nr-srow",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "nr-slide",
+                      "type": "column",
+                      "props": {
+                        "span": 12,
+                        "part": "slide",
+                        "repeat": "items"
+                      },
+                      "children": [
+                        {
+                          "id": "nr-sh",
+                          "type": "heading",
+                          "props": {
+                            "text": "{{title}}",
+                            "headingLevel": 2
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nr-next",
+              "type": "column",
+              "props": {
+                "span": 3,
+                "part": "next"
+              },
+              "children": [
+                {
+                  "id": "nr-next-btn",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "label": "{{nextLabel}}",
+                        "url": "#news",
+                        "style": "secondary"
+                      }
+                    ],
+                    "align": "left"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
