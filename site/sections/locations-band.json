@@ -2,7 +2,7 @@
   "version": 2,
   "id": "locations-band",
   "name": "Locations",
-  "css": "/* Locations band: the map, filter and cards are the locations-explorer widget (its own CSS). */\n[data-bz-section=\"locations-band\"]{display:block}\n[data-bz-node=\"lc\"]{background:#03183e;color:#fff;padding:0 87px 125px}\n@media (max-width:1280px){[data-bz-node=\"lc\"]{padding:0 40px 90px}}\n@media (max-width:640px){[data-bz-node=\"lc\"]{padding:0 20px 60px}}\nhtml{scroll-behavior:smooth}\n@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}\n",
+  "css": "/* Locations band: the map, filter and cards are the locations-explorer widget (its own CSS). */\n[data-bz-section=\"locations-band\"]{display:block}\n[data-bz-node=\"lc\"]{background:#03183e;color:#fff;padding:0 87px 132px}\n@media (max-width:1280px){[data-bz-node=\"lc\"]{padding:0 40px 90px}}\n@media (max-width:640px){[data-bz-node=\"lc\"]{padding:0 20px 60px}}\nhtml{scroll-behavior:smooth}\n@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}\n",
   "props": [
     {
       "key": "heading",

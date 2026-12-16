@@ -372,8 +372,8 @@
               },
               "service": true,
               "parts": false,
-              "left": "60.34",
-              "top": "54.82"
+              "left": "57.14",
+              "top": "53.62"
             },
             {
               "slug": "richland-medium-duty",
@@ -389,8 +389,8 @@
               },
               "service": true,
               "parts": true,
-              "left": "67.94",
-              "top": "54.82"
+              "left": "71.14",
+              "top": "53.62"
             },
             {
               "slug": "st-rose",
@@ -441,7 +441,7 @@
               "service": true,
               "parts": true,
               "left": "64.14",
-              "top": "60.02"
+              "top": "61.42"
             },
             {
               "slug": "laurel",
