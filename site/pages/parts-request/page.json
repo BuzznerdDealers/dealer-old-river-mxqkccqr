@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "fp",
+      "type": "section",
+      "props": {
+        "width": "boxed",
+        "paddingY": 8
+      },
+      "children": [
+        {
+          "id": "fp-row",
+          "type": "row",
+          "props": {
+            "gap": 6,
+            "stackOn": "tablet"
+          },
+          "children": [
+            {
+              "id": "fp-main",
+              "type": "column",
+              "props": {
+                "span": 8
+              },
+              "children": [
+                {
+                  "id": "fp-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Parts Request",
+                    "headingLevel": 1
+                  }
+                },
+                {
+                  "id": "fp-intro",
+                  "type": "text",
+                  "props": {
+                    "text": "<p>Tell us which part you need and the truck it is for, and our parts department will follow up.</p>",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "fp-form",
+                  "type": "form",
+                  "props": {
+                    "formId": "parts-enquiry"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 [
   {
     "slug": "home",
-    "title": "Home",
-    "description": "New and used trucks, service and parts from a dealer you can trust.",
+    "title": "Volvo, Mack, Hino & Isuzu Trucks in Mississippi & Louisiana",
+    "description": "Old River sells and services Volvo, Mack, Hino and Isuzu trucks, plus Clement and Globe trailers, from locations across Mississippi and Louisiana.",
     "path": "/",
     "out": "index.html",
     "dir": "home",
@@ -17,5 +17,62 @@
       "utilityNav": null
     },
     "pageType": "Home"
+  },
+  {
+    "slug": "service-request",
+    "title": "Service Request",
+    "description": "Request service for your truck from Old River's service department.",
+    "path": "/service-request",
+    "out": "service-request/index.html",
+    "dir": "service-request",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
+    "slug": "parts-request",
+    "title": "Parts Request",
+    "description": "Request a truck part from Old River's parts department.",
+    "path": "/parts-request",
+    "out": "parts-request/index.html",
+    "dir": "parts-request",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
+    "slug": "feedback",
+    "title": "Share Your Feedback",
+    "description": "Tell Old River how your experience was.",
+    "path": "/feedback",
+    "out": "feedback/index.html",
+    "dir": "feedback",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
   }
 ]

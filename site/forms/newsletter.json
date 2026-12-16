@@ -1,0 +1,37 @@
+{
+  "id": "newsletter",
+  "name": "Newsletter sign-up",
+  "status": "live",
+  "system": false,
+  "surfaces": [
+    "page"
+  ],
+  "intent": "newsletter-signup",
+  "submitLabel": "Subscribe",
+  "successMessage": "Thanks — you are signed up.",
+  "consent": {
+    "enabled": false,
+    "required": false,
+    "text": ""
+  },
+  "fields": [
+    {
+      "id": "nl-email",
+      "type": "email",
+      "label": "Email Address",
+      "required": true,
+      "placeholder": "Email Address"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "nl-notify",
+      "name": "New subscriber",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "marketing-manager",
+      "scopeMode": "dynamic"
+    }
+  ]
+}

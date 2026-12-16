@@ -1,0 +1,193 @@
+{
+  "version": 2,
+  "id": "services-band",
+  "name": "Services we provide",
+  "css": "/* Services We Provide + Service Department card */\n[data-bz-section=\"services-band\"]{display:block;position:relative;z-index:3}\n[data-bz-node=\"sv\"]{background:#041940;color:#fff;position:relative;padding:0}\n[data-bz-node=\"sv-row\"]{grid-template-columns:1fr 377px;gap:0;margin:0 88px 0 0;align-items:start}\n[data-bz-node=\"sv-row\"]>.bz-col{grid-column:auto}\n[data-bz-node=\"sv-main\"]{padding:93px 45px 102px 88px;box-sizing:border-box}\n[data-bz-node=\"sv-h\"] h2{font-size:39px;line-height:1;color:#fff;margin:0 0 65px}\n[data-bz-node=\"sv-grid\"]{grid-template-columns:repeat(4,1fr);gap:27px 28px}\n[data-bz-node=\"sv-grid\"]>.bz-col{grid-column:auto;border:1px solid #0a2f78;padding:35px 18px 18px;box-sizing:border-box;min-height:185px;display:flex;flex-direction:column;justify-content:flex-start;position:relative;transition:border-color .2s ease,background-color .2s ease}\n[data-bz-node=\"sv-grid\"]>.bz-col:hover,[data-bz-node=\"sv-grid\"]>.bz-col:focus-within{border-color:#1c58c4;background:#061f4d}\n[data-bz-node=\"sv-grid\"]>.bz-col::before{content:\"\";display:block;width:35px;height:1px;background:#1c58c4;margin:0 0 24px}\n[data-bz-node=\"sv-grid\"] .bz-block h3{font-size:30px;line-height:1;color:#fff;margin:0 0 18px}\n[data-bz-node=\"sv-grid\"] .bz-btns{margin:0}\n[data-bz-node=\"sv-grid\"] .bz-btn{width:35px;height:35px;min-height:35px;padding:0;font-size:0;background:#1250b8 url(/icons/arrow-right.svg) center/17px no-repeat;border-radius:0;color:transparent}\n[data-bz-node=\"sv-grid\"] .bz-btn:hover{background-color:#0d52cc}\n[data-bz-node=\"sv-dept\"]{background:linear-gradient(160deg,#0b4fb0 0%,#0a43a7 45%,#0a3f9f 100%);padding:100px 50px 0 35px;box-sizing:border-box;margin-bottom:-119px;position:relative;z-index:3;border-bottom:3px solid #1250b8;display:flex;flex-direction:column}\n[data-bz-node=\"sv-dept\"]>.bz-block{padding:0}\n[data-bz-node=\"sv-dept-h\"] .bz-eyebrow{font:500 12px/1 var(--font-body);letter-spacing:.02em;text-transform:uppercase;color:#fff;margin:0 0 24px;position:relative;padding-top:34px}\n[data-bz-node=\"sv-dept-h\"] .bz-eyebrow::before{content:\"\";position:absolute;left:0;top:0;width:24px;height:1px;background:#8fb2f2}\n[data-bz-node=\"sv-dept-h\"] h2{font-size:72px;line-height:1.11;color:#fff;margin:0 0 18px}\n[data-bz-node=\"sv-dept-text\"] p{font-size:14.5px;line-height:22.4px;color:#fff;margin:0}\n[data-bz-node=\"sv-dept-cta\"]{margin-top:24px}\n[data-bz-node=\"sv-dept-cta\"] .bz-btn--primary{background:#041940;color:#fff;border-radius:2px;min-height:37px;padding:0 28px}\n[data-bz-node=\"sv-dept-cta\"] .bz-btn--primary:hover{background:#0e1d3a}\n[data-bz-node=\"sv-dept-img\"]{margin:25px -50px 0 -35px;padding:0;position:relative}\n[data-bz-node=\"sv-dept-img\"]::after{content:\"\";position:absolute;left:0;right:0;top:0;height:64px;background:linear-gradient(#0a43a7,rgba(10,67,167,0));pointer-events:none}\n[data-bz-node=\"sv-dept-img\"] .bz-figure{margin:0}\n[data-bz-node=\"sv-dept-img\"] img{width:100%;height:244px;object-fit:cover;border-radius:0;display:block}\n@media (max-width:1100px){\n  [data-bz-node=\"sv-row\"]{grid-template-columns:1fr;margin:0}\n  [data-bz-node=\"sv-main\"]{padding:64px 32px 48px}\n  [data-bz-node=\"sv-grid\"]{grid-template-columns:repeat(2,1fr)}\n  [data-bz-node=\"sv-dept\"]{margin:0 0 -40px;padding:56px 32px 0}\n  [data-bz-node=\"sv-dept-img\"]{margin:32px -32px 0}\n  [data-bz-node=\"sv-dept-h\"] h2{font-size:60px}\n}\n@media (max-width:640px){\n  [data-bz-node=\"sv-main\"]{padding:48px 20px 36px}\n  [data-bz-node=\"sv-grid\"]{gap:14px}\n  [data-bz-node=\"sv-dept\"]{padding:44px 20px 0}\n  [data-bz-node=\"sv-dept-img\"]{margin:28px -20px 0}\n  [data-bz-node=\"sv-dept-h\"] h2{font-size:52px}\n}\n",
+  "props": [
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Heading",
+      "default": "Services We Provide"
+    },
+    {
+      "key": "tiles",
+      "type": "list",
+      "label": "Service tiles",
+      "fields": [
+        {
+          "key": "label",
+          "type": "text",
+          "label": "Label"
+        },
+        {
+          "key": "url",
+          "type": "url",
+          "label": "Links to"
+        }
+      ]
+    },
+    {
+      "key": "deptEyebrow",
+      "type": "text",
+      "label": "Panel eyebrow"
+    },
+    {
+      "key": "deptHeading",
+      "type": "text",
+      "label": "Panel heading"
+    },
+    {
+      "key": "deptBody",
+      "type": "textarea",
+      "label": "Panel text"
+    },
+    {
+      "key": "deptLabel",
+      "type": "text",
+      "label": "Panel button label"
+    },
+    {
+      "key": "deptUrl",
+      "type": "url",
+      "label": "Panel button links to"
+    },
+    {
+      "key": "deptImage",
+      "type": "image",
+      "label": "Panel photo"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "sv",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "ink",
+        "anchor": "services"
+      },
+      "children": [
+        {
+          "id": "sv-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "tablet",
+            "align": "start"
+          },
+          "children": [
+            {
+              "id": "sv-main",
+              "type": "column",
+              "props": {
+                "span": 8
+              },
+              "children": [
+                {
+                  "id": "sv-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{heading}}",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "sv-grid",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "sv-tile",
+                      "type": "column",
+                      "props": {
+                        "span": 3,
+                        "repeat": "tiles"
+                      },
+                      "children": [
+                        {
+                          "id": "sv-th",
+                          "type": "heading",
+                          "props": {
+                            "text": "{{label}}",
+                            "headingLevel": 3
+                          }
+                        },
+                        {
+                          "id": "sv-tcta",
+                          "type": "buttons",
+                          "props": {
+                            "items": [
+                              {
+                                "label": "{{label}}",
+                                "url": "{{url}}",
+                                "style": "primary"
+                              }
+                            ],
+                            "align": "left"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sv-dept",
+              "type": "column",
+              "props": {
+                "span": 4
+              },
+              "children": [
+                {
+                  "id": "sv-dept-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{deptHeading}}",
+                    "headingLevel": 2,
+                    "eyebrow": "{{deptEyebrow}}"
+                  }
+                },
+                {
+                  "id": "sv-dept-text",
+                  "type": "text",
+                  "props": {
+                    "text": "{{deptBody}}",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "sv-dept-cta",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "label": "{{deptLabel}}",
+                        "url": "{{deptUrl}}",
+                        "style": "primary"
+                      }
+                    ],
+                    "align": "left"
+                  }
+                },
+                {
+                  "id": "sv-dept-img",
+                  "type": "image",
+                  "props": {
+                    "image": "{{deptImage}}",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,106 +1,552 @@
 {
-  "version": 1,
-  "blocks": [
+  "version": 2,
+  "nodes": [
     {
       "id": "hero",
-      "type": "hero",
+      "type": "sharedSection",
       "props": {
-        "headingLevel": 1,
-        "eyebrow": "Trucks · Parts · Service",
-        "headline": "Your trusted partner on the road.",
-        "subhead": "New and used trucks, expert service, and genuine parts — all from one dealer you can rely on.",
-        "showSearch": true,
-        "ctas": [{ "ctaId": "browse-inventory" }, { "ctaId": "request-quote", "style": "secondary" }]
+        "sectionId": "hero-slider",
+        "values": {
+          "slides": [
+            {
+              "heading": "We Work Harder",
+              "primaryLabel": "View All Inventory",
+              "primaryUrl": "/store/inventory",
+              "noticeTitle": "Trucking & CDL Scholarships – LMTA Foundation",
+              "noticeText": "Through Louisiana Community & Technical College System schools",
+              "noticeLabel": "LMTA School",
+              "noticeUrl": "/lmta-school",
+              "image": {
+                "src": "/images/hero-truck.webp",
+                "alt": "Green Hino dump truck driving past a parking structure"
+              }
+            }
+          ]
+        }
       }
     },
     {
-      "id": "quick",
-      "type": "iconGrid",
+      "id": "inv",
+      "type": "section",
       "props": {
-        "heading": "How can we help?",
-        "items": [
-          {
-            "label": "In-stock inventory",
-            "desc": "New and used trucks and trailers, priced and ready to move.",
-            "url": "/store"
+        "width": "full",
+        "paddingY": 0,
+        "background": "card",
+        "anchor": "inventory-search"
+      },
+      "children": [
+        {
+          "id": "inv-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
           },
-          {
-            "label": "Parts counter",
-            "desc": "OEM and aftermarket parts, shipped or ready at the counter.",
-            "url": "/store"
+          "children": [
+            {
+              "id": "inv-hc",
+              "type": "column",
+              "props": {
+                "span": 3
+              },
+              "children": [
+                {
+                  "id": "inv-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Inventory Search",
+                    "headingLevel": 2
+                  }
+                }
+              ]
+            },
+            {
+              "id": "inv-sc",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "inv-search",
+                  "type": "widget",
+                  "props": {
+                    "widget": "inventory-search",
+                    "config": {
+                      "placeholder": "Keyword Search"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "inv-ac",
+              "type": "column",
+              "props": {
+                "span": 3
+              },
+              "children": [
+                {
+                  "id": "inv-adv",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "advanced-search"
+                      }
+                    ],
+                    "align": "left"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card",
+        "anchor": "about"
+      },
+      "children": [
+        {
+          "id": "ab-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "tablet",
+            "align": "start"
           },
-          {
-            "label": "Service & repair",
-            "desc": "Factory-trained technicians for inspections, warranty and repair.",
-            "url": "/contact"
-          },
-          {
-            "label": "Financing",
-            "desc": "Flexible terms for owner-operators, with fast pre-approval.",
-            "url": "/contact"
+          "children": [
+            {
+              "id": "ab-imgc",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "ab-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/images/about-building.webp",
+                      "alt": "Old River dealership building in Richland, Mississippi"
+                    },
+                    "width": "full"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ab-copy",
+              "type": "column",
+              "props": {
+                "span": 7
+              },
+              "children": [
+                {
+                  "id": "ab-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Old River",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "ab-text",
+                  "type": "text",
+                  "props": {
+                    "text": "OLD RIVER had its humble beginning in August 1982 when 19 year old Lee White founded the company, selling wire rope and logging supplies in a barn on the family farm in Woodville, MS. Business grew rapidly and OLD RIVER SUPPLY spread its logging supply operation across Louisiana and southern Mississippi.\n\nIn 2001, OLD RIVER SUPPLY branched out to open OLD RIVER VOLVO, and quickly became Mississippi’s only full-line Volvo heavy truck dealer. OLD RIVER VOLVO earned a reputation for treating every customer with honesty and integrity.\n\nOLD RIVER now has 6 locations covering Mississippi and Louisiana. They have also expanded their lines of trucks to cover VOLVO, MACK, HINO, and ISUZU along with trailer lines CLEMENT, and GLOBE.",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "ab-cta",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "learn-more"
+                      }
+                    ],
+                    "align": "left"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "services-band",
+        "values": {
+          "heading": "Services We Provide",
+          "tiles": [
+            {
+              "label": "New Truck",
+              "url": "/store/inventory?condition=new"
+            },
+            {
+              "label": "Pre-Owned",
+              "url": "/store/inventory?condition=used"
+            },
+            {
+              "label": "Trailers",
+              "url": "/store/inventory"
+            },
+            {
+              "label": "Leasing",
+              "url": "/leasing"
+            },
+            {
+              "label": "Parts",
+              "url": "/store/parts"
+            },
+            {
+              "label": "Service",
+              "url": "/service"
+            },
+            {
+              "label": "Finance",
+              "url": "/finance"
+            },
+            {
+              "label": "Body Shop",
+              "url": "/body-shop-request"
+            }
+          ],
+          "deptEyebrow": "Old River",
+          "deptHeading": "Service Department",
+          "deptBody": "Our technicians are some of the best around with an average of 10 years of diesel mechanic experience we can fix anything you have! Our technicians “Work Harder” to get you back on the road faster!",
+          "deptLabel": "Service Request",
+          "deptUrl": "/service-request",
+          "deptImage": {
+            "src": "/images/service-department.webp",
+            "alt": "Old River service department drive-through bays"
           }
-        ]
+        }
       }
     },
     {
-      "id": "featured",
-      "type": "widget",
+      "id": "news",
+      "type": "sharedSection",
       "props": {
-        "widget": "inventory-carousel",
-        "config": { "heading": "Featured inventory", "source": "featured", "limit": 8, "layout": "grid" }
+        "sectionId": "news-rotator",
+        "values": {
+          "items": [
+            {
+              "title": "Volvo Trucks - Introducing the Supertruck Concept Vehicle"
+            }
+          ],
+          "nextLabel": "Next"
+        }
       }
     },
     {
-      "id": "band",
-      "type": "statBand",
+      "id": "pt",
+      "type": "section",
       "props": {
-        "heading": "Keeping your fleet on the road",
-        "body": "Every unit we sell is inspected in our own shop. When you buy from us you get a direct line to the people who worked on it.",
-        "ctas": [{ "ctaId": "about-us" }],
-        "stats": [
-          { "value": "39", "label": "Years in business" },
-          { "value": "12k+", "label": "Units delivered" },
-          { "value": "4", "label": "Sales & service centers" },
-          { "value": "48hr", "label": "Avg. parts turnaround" }
-        ]
-      }
+        "width": "full",
+        "paddingY": 0,
+        "background": "paper",
+        "anchor": "parts"
+      },
+      "children": [
+        {
+          "id": "pt-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "tablet",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "pt-copy",
+              "type": "column",
+              "props": {
+                "span": 7
+              },
+              "children": [
+                {
+                  "id": "pt-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Parts Department",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pt-text",
+                  "type": "text",
+                  "props": {
+                    "text": "Here at OLD RIVER, we pride ourselves on being able to supply a trucker with whatever they may need to keep rolling.\n\nWhether its cosmetics like chrome trim, aluminum wheels and lights or if its essential to a truck staying on the road like OEM replacement parts.\n\nWe believe in being a “One Stop Shop” where we can get you whatever you need for your Mack, Volvo, Hino or Isuzu truck.",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "pt-cta",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "parts-request"
+                      }
+                    ],
+                    "align": "left"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pt-img",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "pt-photo",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/images/parts-axle.webp",
+                      "alt": "Heavy-duty truck front axle assembly with tires and suspension"
+                    },
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "locations",
-      "type": "widget",
+      "type": "sharedSection",
       "props": {
-        "widget": "locations-map",
-        "config": { "heading": "Find a location", "showMap": true }
+        "sectionId": "locations-band",
+        "values": {
+          "heading": "Locations",
+          "locations": [
+            {
+              "name": "Richland (Body Shop)",
+              "note": "",
+              "address": "101 Old Hwy 49 South Richland, MS 39218",
+              "phone": "(601) 664-1410",
+              "phoneUrl": "tel:+16016641410",
+              "url": "/locations/richland-body-shop",
+              "photo": {
+                "src": "/images/loc-richland-body-shop.webp",
+                "alt": "Richland (Body Shop) location"
+              }
+            },
+            {
+              "name": "Richland (Medium Duty)",
+              "note": "",
+              "address": "135 Old Hwy 49 South Richland, MS 39218",
+              "phone": "(601)-664-1410",
+              "phoneUrl": "tel:+16016641410",
+              "url": "/locations/richland-medium-duty",
+              "photo": {
+                "src": "/images/loc-richland-medium-duty.webp",
+                "alt": "Richland (Medium Duty) location"
+              }
+            },
+            {
+              "name": "St. Rose",
+              "note": "",
+              "address": "10459 Airline Hwy. St. Rose, LA 70087",
+              "phone": "(800) 969-6225",
+              "phoneUrl": "tel:+18009696225",
+              "url": "/locations/st-rose",
+              "photo": {
+                "src": "/images/loc-st-rose.webp",
+                "alt": "St. Rose location"
+              }
+            },
+            {
+              "name": "Breaux Bridge (Closed)",
+              "note": "Visit our New Location",
+              "address": "3346 north frontage road, Jennings, Louisiana",
+              "phone": "(877) 237-0448",
+              "phoneUrl": "tel:+18772370448",
+              "url": "/locations/breaux-bridge",
+              "photo": {
+                "src": "/images/loc-breaux-bridge.webp",
+                "alt": "Breaux Bridge (Closed) location"
+              }
+            },
+            {
+              "name": "Richland (Heavy Duty)",
+              "note": "",
+              "address": "139 Old Hwy 49 South Richland, MS 39218",
+              "phone": "(601) 664-1410",
+              "phoneUrl": "tel:+16016641410",
+              "url": "/locations/richland-heavy-duty",
+              "photo": {
+                "src": "/images/loc-richland-heavy-duty.webp",
+                "alt": "Richland (Heavy Duty) location"
+              }
+            },
+            {
+              "name": "Laurel",
+              "note": "",
+              "address": "2826 Industrial Blvd Laurel, MS 39440",
+              "phone": "(601) 651-5118",
+              "phoneUrl": "tel:+16016515118",
+              "url": "/locations/laurel",
+              "photo": {
+                "src": "/images/loc-laurel.webp",
+                "alt": "Laurel location"
+              }
+            },
+            {
+              "name": "Baton Rouge",
+              "note": "",
+              "address": "2421 Monterrey Dr Baton Rouge, LA 70814",
+              "phone": "(225) 932-0221",
+              "phoneUrl": "tel:+12259320221",
+              "url": "/locations/baton-rouge",
+              "photo": {
+                "src": "/images/loc-baton-rouge.webp",
+                "alt": "Baton Rouge location"
+              }
+            },
+            {
+              "name": "Jennings Louisiana",
+              "note": "",
+              "address": "3346 North Frontage Road, Jennings, Louisiana",
+              "phone": "(337) 442-1600",
+              "phoneUrl": "tel:+13374421600",
+              "url": "/locations/jennings",
+              "photo": {
+                "src": "/images/loc-jennings.webp",
+                "alt": "Jennings Louisiana location"
+              }
+            }
+          ]
+        }
       }
     },
     {
-      "id": "contact-row",
-      "type": "row",
+      "id": "fb",
+      "type": "section",
       "props": {
-        "align": "start",
-        "columns": [
-          [
+        "width": "full",
+        "paddingY": 0,
+        "background": "accent",
+        "anchor": "feedback"
+      },
+      "children": [
+        {
+          "id": "fb-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
             {
-              "id": "contact-copy",
-              "type": "heading",
-              "props": { "text": "Talk to someone who knows the equipment", "headingLevel": 2 }
-            },
-            {
-              "id": "contact-text",
-              "type": "text",
+              "id": "fb-panel",
+              "type": "column",
               "props": {
-                "text": "Tell us what the job needs and we will spec it, price it and tell you honestly what is in stock.\n\nPrefer the phone? <a href=\"tel:+15551234567\">Call us</a> during business hours."
-              }
-            }
-          ],
-          [
-            {
-              "id": "contact-form",
-              "type": "form",
-              "props": { "formId": "request-info" }
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "fb-gear",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/icons/gear.svg",
+                      "alt": "Gear icon"
+                    },
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "fb-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "How was your experience with us?",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "fb-cta",
+                  "type": "buttons",
+                  "props": {
+                    "items": [
+                      {
+                        "ctaId": "let-us-know"
+                      }
+                    ],
+                    "align": "left"
+                  }
+                }
+              ]
             }
           ]
-        ]
+        }
+      ]
+    },
+    {
+      "id": "brands",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "brand-carousel",
+        "values": {
+          "heading": "Brands we carry",
+          "logos": [
+            {
+              "image": {
+                "src": "/images/brand-hino.png",
+                "alt": "Hino Trucks"
+              },
+              "url": "/showrooms/hino"
+            },
+            {
+              "image": {
+                "src": "/images/brand-mack.png",
+                "alt": "Mack Trucks"
+              },
+              "url": "/showrooms/mack"
+            },
+            {
+              "image": {
+                "src": "/images/brand-volvo.png",
+                "alt": "Volvo"
+              },
+              "url": "/showrooms/volvo"
+            },
+            {
+              "image": {
+                "src": "/images/brand-isuzu.png",
+                "alt": "Isuzu Truck"
+              },
+              "url": "/showrooms/isuzu"
+            },
+            {
+              "image": {
+                "src": "/images/brand-clement.png",
+                "alt": "Clement"
+              },
+              "url": "/showrooms/clement"
+            }
+          ]
+        }
       }
     }
   ]
