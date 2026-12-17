@@ -114,6 +114,25 @@
     "pageType": "Other"
   },
   {
+    "slug": "rental",
+    "title": "Truck Rental in Mississippi & Louisiana",
+    "description": "Rent tandem day cabs, tandem sleepers, 16FT and 24FT box trucks and 20FT reefer trucks from Old River in Mississippi and Louisiana. Send a rental request online.",
+    "path": "/rental",
+    "out": "rental/index.html",
+    "dir": "rental",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
     "slug": "parts-request",
     "title": "Parts Request",
     "description": "Request a truck part from Old River's parts department.",

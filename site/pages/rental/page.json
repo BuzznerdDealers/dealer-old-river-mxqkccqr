@@ -1,0 +1,189 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "rn-banner",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0
+      },
+      "children": [
+        {
+          "id": "rn-banner-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "rn-banner-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "rn-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Rental",
+                    "headingLevel": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "backgroundImage": "/images/rental-banner.webp",
+          "backgroundRepeat": "repeat-x",
+          "backgroundSize": "auto",
+          "backgroundPosition": "left top",
+          "minHeight": "242px"
+        }
+      }
+    },
+    {
+      "id": "rn-crumb",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "rn-crumb-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "rn-crumb-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "rn-crumb-t",
+                  "type": "text",
+                  "props": {
+                    "text": "<nav aria-label=\"Breadcrumb\"><a href=\"/\">Home</a> / <span aria-current=\"page\">Rental</span></nav>",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rn-equipment",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "equipment-grid",
+        "values": {
+          "heading": "Rental Equipment Available:",
+          "items": [
+            {
+              "name": "Tandem Day Cab",
+              "image": {
+                "src": "/images/rental-tandem-day-cab-volvo.webp",
+                "alt": "Gray Volvo tandem day cab tractor available for rental"
+              }
+            },
+            {
+              "name": "Tandem Sleeper",
+              "image": {
+                "src": "/images/rental-tandem-sleeper.webp",
+                "alt": "Silver Volvo tandem sleeper tractor available for rental"
+              }
+            },
+            {
+              "name": "16FT Box Truck",
+              "image": {
+                "src": "/images/rental-box-truck-16ft.webp",
+                "alt": "16 foot white box truck available for rental"
+              }
+            },
+            {
+              "name": "20FT Reefer Truck",
+              "image": {
+                "src": "/images/rental-reefer-truck-20ft.webp",
+                "alt": "20 foot white reefer truck available for rental"
+              }
+            },
+            {
+              "name": "24FT Box Truck",
+              "image": {
+                "src": "/images/rental-box-truck-24ft.webp",
+                "alt": "24 foot box truck available for rental"
+              }
+            },
+            {
+              "name": "Tandem Day Cab",
+              "image": {
+                "src": "/images/rental-tandem-day-cab-mack.webp",
+                "alt": "White Mack tandem day cab tractor available for rental"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rn-request",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "rn-request-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "rn-request-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "rn-h-request",
+                  "type": "heading",
+                  "props": {
+                    "text": "Rental Request",
+                    "headingLevel": 2,
+                    "anchor": "rental-request"
+                  }
+                },
+                {
+                  "id": "rn-form",
+                  "type": "form",
+                  "props": {
+                    "formId": "rental-inquiry"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
