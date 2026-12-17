@@ -209,6 +209,25 @@
     "pageType": "Other"
   },
   {
+    "slug": "accessibility",
+    "title": "Accessibility Statement: WCAG 2.0 AA Commitment",
+    "description": "Old River is committed to an accessible website. Read our accessibility statement and learn how to report an accessibility issue or ask for help.",
+    "path": "/accessibility",
+    "out": "accessibility/index.html",
+    "dir": "accessibility",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
     "slug": "parts-request",
     "title": "Parts Request",
     "description": "Request a truck part from Old River's parts department.",
