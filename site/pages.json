@@ -190,6 +190,25 @@
     "pageType": "Other"
   },
   {
+    "slug": "terms-conditions",
+    "title": "Terms & Conditions: Website Use Terms",
+    "description": "Read the Old River Terms & Conditions covering use of our website, inventory and pricing disclaimers, communications, intellectual property, liability and dispute resolution.",
+    "path": "/terms-conditions",
+    "out": "terms-conditions/index.html",
+    "dir": "terms-conditions",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
     "slug": "parts-request",
     "title": "Parts Request",
     "description": "Request a truck part from Old River's parts department.",
