@@ -1,0 +1,660 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "lp-banner",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0
+      },
+      "children": [
+        {
+          "id": "lp-banner-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "lp-banner-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "lp-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Leasing",
+                    "headingLevel": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "backgroundImage": "/images/leasing-banner.webp",
+          "backgroundRepeat": "repeat-x",
+          "backgroundSize": "auto",
+          "backgroundPosition": "left top",
+          "minHeight": "242px"
+        }
+      }
+    },
+    {
+      "id": "lp-crumb",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "lp-crumb-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "lp-crumb-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "lp-crumb-t",
+                  "type": "text",
+                  "props": {
+                    "text": "<nav aria-label=\"Breadcrumb\"><a href=\"/\">Home</a> / <span aria-current=\"page\">Leasing</span></nav>",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lp-main",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "lp-main-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "lp-main-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "lp-h-rental",
+                  "type": "heading",
+                  "props": {
+                    "text": "Rental & Leasing Trucks",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "lp-t-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "At <strong>OLD RIVER</strong>, we understand that your transportation needs vary for many reasons, requiring additional equipment such as seasonal peaks, breakdowns, expansions."
+                  }
+                },
+                {
+                  "id": "lp-t-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "<strong>OLD RIVER</strong> offers a wide selection of high performance equipment in our commercial rental fleet to assist you when extra vehicles are needed. We offer daily, weekly and long term rentals as well as full service leasing and contract maintenance. Whether due to seasonal increase during the holidays, or emergency situations, <strong>OLD RIVER</strong> has 6 convenient locations covering Mississippi and Louisiana ready to assist you with all of your equipment needs."
+                  }
+                },
+                {
+                  "id": "lp-t-3",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Competitive Rates and discounts for rental units are available when your truck is in one of our shops for service. Please call or email for more information."
+                  }
+                },
+                {
+                  "id": "lp-cards",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "tablet",
+                    "align": "stretch"
+                  },
+                  "children": [
+                    {
+                      "id": "lp-card-ms",
+                      "type": "column",
+                      "props": {
+                        "span": 4
+                      },
+                      "children": [
+                        {
+                          "id": "lp-card-h-ms",
+                          "type": "heading",
+                          "props": {
+                            "text": "Mississippi",
+                            "headingLevel": 3
+                          }
+                        },
+                        {
+                          "id": "lp-card-t-ms",
+                          "type": "text",
+                          "props": {
+                            "width": "full",
+                            "text": "<a href=\"mailto:leasing@oldriver.com\">leasing@oldriver.com</a><br>Phone: <a href=\"tel:+16016641410\">601-664-1410</a>"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "lp-card-la",
+                      "type": "column",
+                      "props": {
+                        "span": 4
+                      },
+                      "children": [
+                        {
+                          "id": "lp-card-h-la",
+                          "type": "heading",
+                          "props": {
+                            "text": "Louisiana",
+                            "headingLevel": 3
+                          }
+                        },
+                        {
+                          "id": "lp-card-t-la",
+                          "type": "text",
+                          "props": {
+                            "width": "full",
+                            "text": "<a href=\"mailto:leasing@oldriver.com\">leasing@oldriver.com</a><br>Phone: <a href=\"tel:+13374421600\">337-442-1600</a>"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "lp-logos",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "lp-logo-mack-c",
+                      "type": "column",
+                      "props": {
+                        "span": 7
+                      },
+                      "children": [
+                        {
+                          "id": "lp-logo-mack",
+                          "type": "image",
+                          "props": {
+                            "image": {
+                              "src": "/images/leasing-mack-system.webp",
+                              "alt": "Mack Leasing System logo"
+                            },
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "lp-logo-volvo-c",
+                      "type": "column",
+                      "props": {
+                        "span": 5
+                      },
+                      "children": [
+                        {
+                          "id": "lp-logo-volvo",
+                          "type": "image",
+                          "props": {
+                            "image": {
+                              "src": "/images/leasing-volvo-system.webp",
+                              "alt": "Volvo Truck Leasing System logo"
+                            },
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "lp-why-row",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "tablet",
+                    "align": "stretch"
+                  },
+                  "children": [
+                    {
+                      "id": "lp-why-main",
+                      "type": "column",
+                      "props": {
+                        "span": 8
+                      },
+                      "children": [
+                        {
+                          "id": "lp-h-why",
+                          "type": "heading",
+                          "props": {
+                            "text": "Why Leasing?",
+                            "headingLevel": 2
+                          }
+                        },
+                        {
+                          "id": "lp-why-list",
+                          "type": "check-list",
+                          "props": {
+                            "items": [
+                              {
+                                "text": "Customized vehicle specifications"
+                              },
+                              {
+                                "text": "Replacement Vehicles"
+                              },
+                              {
+                                "text": "Permitting, licensing, and fuel tax reporting"
+                              },
+                              {
+                                "text": "All predictable maintenance is included in your lease rate"
+                              },
+                              {
+                                "text": "Predictable expense – Predictable cash flow"
+                              },
+                              {
+                                "text": "Focus on core business, not maintaining truck fleet"
+                              },
+                              {
+                                "text": "Preferred rental rates on extra vehicles during peak periods"
+                              },
+                              {
+                                "text": "Emergency road service 24/7 - throughout North America"
+                              },
+                              {
+                                "text": "Custom painting and lettering – Your logos and company information appear on units"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "id": "lp-h3-commercial",
+                          "type": "heading",
+                          "props": {
+                            "text": "Commercial Truck Leasing and Rental",
+                            "headingLevel": 3
+                          }
+                        },
+                        {
+                          "id": "lp-t-commercial",
+                          "type": "text",
+                          "props": {
+                            "width": "full",
+                            "text": "Whether you need it for a day, a week, or a month, we have the vehicle to fit your needs."
+                          }
+                        },
+                        {
+                          "id": "lp-btn-rental",
+                          "type": "buttons",
+                          "props": {
+                            "items": [
+                              {
+                                "ctaId": "request-rental"
+                              }
+                            ],
+                            "align": "left"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "lp-why-panel",
+                      "type": "column",
+                      "props": {
+                        "span": 4
+                      },
+                      "children": [
+                        {
+                          "id": "lp-h-equip",
+                          "type": "heading",
+                          "props": {
+                            "text": "Leasing Equipment Available:",
+                            "headingLevel": 2
+                          }
+                        },
+                        {
+                          "id": "lp-equip-list",
+                          "type": "check-list",
+                          "props": {
+                            "items": [
+                              {
+                                "text": "Over the Road Tractors"
+                              },
+                              {
+                                "text": "City Tractors"
+                              },
+                              {
+                                "text": "Straight Trucks"
+                              },
+                              {
+                                "text": "Light Duty Vans"
+                              },
+                              {
+                                "text": "Van and Refrigerated Trailers"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "id": "lp-btn-quote",
+                          "type": "buttons",
+                          "props": {
+                            "items": [
+                              {
+                                "ctaId": "request-a-quote"
+                              }
+                            ],
+                            "align": "left"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "lp-h-road",
+                  "type": "heading",
+                  "props": {
+                    "text": "Roadside Assistance",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "lp-road-row",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "tablet",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "lp-road-copy-c",
+                      "type": "column",
+                      "props": {
+                        "span": 7
+                      },
+                      "children": [
+                        {
+                          "id": "lp-t-road",
+                          "type": "text",
+                          "props": {
+                            "width": "full",
+                            "text": "Our NationaLease partnership allows us to serve you regardless of where you are."
+                          }
+                        },
+                        {
+                          "id": "lp-h3-emergency",
+                          "type": "heading",
+                          "props": {
+                            "text": "Emergency Roadside Service Offers:",
+                            "headingLevel": 3
+                          }
+                        },
+                        {
+                          "id": "lp-road-list",
+                          "type": "check-list",
+                          "props": {
+                            "items": [
+                              {
+                                "text": "Customized vehicle support information"
+                              },
+                              {
+                                "text": "Fastest response times in the industry, with controlled costs"
+                              },
+                              {
+                                "text": "36,000 pre-approved repair facilities"
+                              },
+                              {
+                                "text": "Substitute vehicle availability nationwide"
+                              },
+                              {
+                                "text": "Additional roadside assistance provided by NationaLease Road Rescue"
+                              },
+                              {
+                                "text": "Road service and towing responsibility"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "id": "lp-t-caps",
+                          "type": "text",
+                          "props": {
+                            "width": "full",
+                            "text": "Contact us for more information:<br><a href=\"mailto:leasing@oldriver.com\">leasing@oldriver.com</a><br><a href=\"tel:+17692437087\">769-243-7087</a>"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "lp-road-img-c",
+                      "type": "column",
+                      "props": {
+                        "span": 5
+                      },
+                      "children": [
+                        {
+                          "id": "lp-road-img",
+                          "type": "image",
+                          "props": {
+                            "image": {
+                              "src": "/images/leasing-nationalease.webp",
+                              "alt": "NationaLease logo"
+                            },
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "lp-h-eld",
+                  "type": "heading",
+                  "props": {
+                    "text": "ELD Solution",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "lp-h3-comply",
+                  "type": "heading",
+                  "props": {
+                    "text": "Learn What You Need to Comply",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "lp-t-eld",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Many of you might know, the Federal Motor Carrier Safety Administration’s (FMCSA) mandate to begin using Electronic Logging Devices (ELD) went into effect on December 18th, 2017. This rule is designed to create a safer work environment for drivers, and make it easier and faster to accurately track, manage, and share Records Of Duty Status (RODS) data. An ELD synchronizes with a vehicles engine computer to record driving time and create a standard for Hours-Of- Service (HOS) compliance."
+                  }
+                },
+                {
+                  "id": "lp-eld-row",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "tablet",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "lp-eld-copy-c",
+                      "type": "column",
+                      "props": {
+                        "span": 7
+                      },
+                      "children": [
+                        {
+                          "id": "lp-h3-required",
+                          "type": "heading",
+                          "props": {
+                            "text": "ELD Required For:",
+                            "headingLevel": 3
+                          }
+                        },
+                        {
+                          "id": "lp-eld-list",
+                          "type": "check-list",
+                          "props": {
+                            "items": [
+                              {
+                                "text": "Commercial vehicle drivers who currently are required to maintain Records of Duty Status (RODS)"
+                              },
+                              {
+                                "text": "Equipment that weighs more than 10,001 pounds"
+                              },
+                              {
+                                "text": "All equipment that falls under Hazmat loads"
+                              },
+                              {
+                                "text": "Commercial vehicle classes that carry more than 8 or 15 passengers"
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "id": "lp-t-geotab",
+                          "type": "text",
+                          "props": {
+                            "width": "full",
+                            "text": "Geotab is a global leader in telematics, providing open platform fleet management solutions to businesses of all sizes. Geotab’s intuitive, fullfeatured solutions help businesses better manage their drivers and vehicles by extracting accurate and actionable intelligence from realtime and historical trips data."
+                          }
+                        },
+                        {
+                          "id": "lp-t-geotab-c",
+                          "type": "text",
+                          "props": {
+                            "width": "full",
+                            "text": "Contact us for more information regarding the ELD Mandate and our solution, Geotab.<br><a href=\"mailto:leasing@oldriver.com\">leasing@oldriver.com</a><br><a href=\"tel:+17692437087\">769-243-7087</a>"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "lp-eld-img-c",
+                      "type": "column",
+                      "props": {
+                        "span": 5
+                      },
+                      "children": [
+                        {
+                          "id": "lp-eld-img",
+                          "type": "image",
+                          "props": {
+                            "image": {
+                              "src": "/images/leasing-geotab.webp",
+                              "alt": "Two Geotab GO telematics devices used for electronic logging"
+                            },
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "lp-h-contact",
+                  "type": "heading",
+                  "props": {
+                    "text": "Contact Us",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "lp-t-contact",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "For more information regarding our services, please contact us."
+                  }
+                },
+                {
+                  "id": "lp-t-ms",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Mississippi Leasing:<br><a href=\"tel:+16016641410\">601-664-1410</a>"
+                  }
+                },
+                {
+                  "id": "lp-t-la",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Louisiana Leasing:<br><a href=\"tel:+16016641410\">601.664.1410</a>"
+                  }
+                },
+                {
+                  "id": "lp-h-lease",
+                  "type": "heading",
+                  "props": {
+                    "text": "Lease Request",
+                    "headingLevel": 2,
+                    "anchor": "lease-request"
+                  }
+                },
+                {
+                  "id": "lp-form",
+                  "type": "form",
+                  "props": {
+                    "formId": "lease-request"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
