@@ -152,6 +152,25 @@
     "pageType": "Other"
   },
   {
+    "slug": "contact-us",
+    "title": "Contact Us: 6 Locations in Mississippi & Louisiana",
+    "description": "Contact Old River about trucks, parts and service. Send us a message and choose the Old River location nearest you in Mississippi or Louisiana.",
+    "path": "/contact-us",
+    "out": "contact-us/index.html",
+    "dir": "contact-us",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
     "slug": "parts-request",
     "title": "Parts Request",
     "description": "Request a truck part from Old River's parts department.",
