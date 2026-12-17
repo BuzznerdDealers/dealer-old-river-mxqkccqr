@@ -171,6 +171,25 @@
     "pageType": "Other"
   },
   {
+    "slug": "privacy-policy",
+    "title": "Privacy Policy: Cookies, Data Use & Your Rights",
+    "description": "Read the Old River Privacy Policy: what personal information we collect, how cookies and tracking work, how we use and share data, and your U.S. and international privacy rights.",
+    "path": "/privacy-policy",
+    "out": "privacy-policy/index.html",
+    "dir": "privacy-policy",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
     "slug": "parts-request",
     "title": "Parts Request",
     "description": "Request a truck part from Old River's parts department.",

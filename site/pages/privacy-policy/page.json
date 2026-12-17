@@ -1,0 +1,734 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "pv-banner",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0
+      },
+      "children": [
+        {
+          "id": "pv-banner-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "pv-banner-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "pv-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Privacy Policy",
+                    "headingLevel": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "minHeight": "241px"
+        }
+      }
+    },
+    {
+      "id": "pv-crumb",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "pv-crumb-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "pv-crumb-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "pv-crumb-t",
+                  "type": "text",
+                  "props": {
+                    "text": "<nav aria-label=\"Breadcrumb\"><a href=\"/\">Home</a> / <span aria-current=\"page\">Privacy Policy</span></nav>",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pv-main",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "pv-main-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "pv-main-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "pv-updated",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "<strong>Last Updated</strong> 03/19/2026"
+                  }
+                },
+                {
+                  "id": "pv-intro-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "This Privacy Policy describes how OLD RIVER (“we,” “us,” or “our”) collects, uses, and shares personal information when you visit or interact with <a href=\"https://www.oldriver.com\">https://www.oldriver.com</a> (the “Site”)."
+                  }
+                },
+                {
+                  "id": "pv-intro-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We are committed to protecting your privacy and providing clear, transparent information about how personal data is handled."
+                  }
+                },
+                {
+                  "id": "pv-h-collect",
+                  "type": "heading",
+                  "props": {
+                    "text": "Information We Collect",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-h-provide",
+                  "type": "heading",
+                  "props": {
+                    "text": "Personal Information You Provide",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "pv-t-provide",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We may collect personal information that you voluntarily submit through our Site, including:"
+                  }
+                },
+                {
+                  "id": "pv-l-provide",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Name"
+                      },
+                      {
+                        "text": "Email address"
+                      },
+                      {
+                        "text": "Phone number"
+                      },
+                      {
+                        "text": "Company name"
+                      },
+                      {
+                        "text": "Any information submitted through forms, chat features, or inquiries"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "pv-t-provide-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "You are not required to provide personal information to browse our Site; however, certain features or services may require it."
+                  }
+                },
+                {
+                  "id": "pv-h-auto",
+                  "type": "heading",
+                  "props": {
+                    "text": "Automatically Collected Information",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-auto",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "When you visit our Site, we automatically collect certain information about your device and usage, including:"
+                  }
+                },
+                {
+                  "id": "pv-l-auto",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "IP address"
+                      },
+                      {
+                        "text": "Browser type and version"
+                      },
+                      {
+                        "text": "Device type and operating system"
+                      },
+                      {
+                        "text": "Pages viewed and interactions"
+                      },
+                      {
+                        "text": "Referring or exit URLs"
+                      },
+                      {
+                        "text": "Date and time of visits"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "pv-t-auto-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "This information is referred to as Device Information and is collected using cookies and similar technologies."
+                  }
+                },
+                {
+                  "id": "pv-h-cookies",
+                  "type": "heading",
+                  "props": {
+                    "text": "Cookies and Tracking Technologies",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-cookies",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We use cookies and similar tracking technologies to operate and improve our Site, understand visitor behavior, and support analytics and marketing activities."
+                  }
+                },
+                {
+                  "id": "pv-t-cookies-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "These technologies may include:"
+                  }
+                },
+                {
+                  "id": "pv-l-cookies",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Cookies (first-party and third-party)"
+                      },
+                      {
+                        "text": "Pixels and tags"
+                      },
+                      {
+                        "text": "Web beacons"
+                      },
+                      {
+                        "text": "Analytics tools"
+                      },
+                      {
+                        "text": "Session replay or interaction monitoring tools"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "pv-h-types",
+                  "type": "heading",
+                  "props": {
+                    "text": "Types of Cookies We Use",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-types",
+                  "type": "term-list",
+                  "props": {
+                    "items": [
+                      {
+                        "term": "Essential Cookies",
+                        "text": "Required for the Site to function properly and cannot be disabled through our systems."
+                      },
+                      {
+                        "term": "Analytics Cookies",
+                        "text": "Used to understand how visitors interact with the Site so we can improve performance and usability."
+                      },
+                      {
+                        "term": "Functional Cookies",
+                        "text": "Used to remember preferences and enhance functionality."
+                      },
+                      {
+                        "term": "Marketing and Advertising Cookies",
+                        "text": "Used to measure advertising performance and deliver relevant content."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "pv-t-types",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Where required by law, non-essential cookies are not placed until you provide consent. You may manage or withdraw your cookie preferences at any time through our cookie consent banner or settings."
+                  }
+                },
+                {
+                  "id": "pv-t-types-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Declining non-essential cookies will not prevent you from accessing the Site."
+                  }
+                },
+                {
+                  "id": "pv-h-legal",
+                  "type": "heading",
+                  "props": {
+                    "text": "Legal Bases for Processing (International Users)",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-legal",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Where applicable under data protection laws, including the GDPR, we process personal information based on one or more of the following legal bases:"
+                  }
+                },
+                {
+                  "id": "pv-l-legal",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Your consent"
+                      },
+                      {
+                        "text": "Our legitimate interests in operating and improving our Site"
+                      },
+                      {
+                        "text": "Performance of a contract or pre-contractual steps"
+                      },
+                      {
+                        "text": "Compliance with legal obligations"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "pv-h-use",
+                  "type": "heading",
+                  "props": {
+                    "text": "How We Use Your Information",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-use",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We use personal information to:"
+                  }
+                },
+                {
+                  "id": "pv-l-use",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Operate and maintain the Site"
+                      },
+                      {
+                        "text": "Respond to inquiries and requests"
+                      },
+                      {
+                        "text": "Provide products or services"
+                      },
+                      {
+                        "text": "Improve Site performance and functionality"
+                      },
+                      {
+                        "text": "Conduct analytics and research"
+                      },
+                      {
+                        "text": "Support marketing and advertising activities (where permitted)"
+                      },
+                      {
+                        "text": "Prevent fraud and enhance security"
+                      },
+                      {
+                        "text": "Comply with legal and regulatory obligations"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "pv-h-share",
+                  "type": "heading",
+                  "props": {
+                    "text": "Sharing of Personal Information",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-share",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We may share personal information with trusted third-party service providers who assist us in operating our business, including:"
+                  }
+                },
+                {
+                  "id": "pv-l-share",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Website hosting and infrastructure providers"
+                      },
+                      {
+                        "text": "Analytics providers"
+                      },
+                      {
+                        "text": "Marketing and advertising platforms"
+                      },
+                      {
+                        "text": "CRM and communication tools"
+                      },
+                      {
+                        "text": "Security and fraud prevention services"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "pv-t-share-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "These providers are authorized to use personal information only as necessary to perform services on our behalf."
+                  }
+                },
+                {
+                  "id": "pv-t-share-3",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We may also disclose personal information if required by law, regulation, subpoena, or legal process."
+                  }
+                },
+                {
+                  "id": "pv-h-ads",
+                  "type": "heading",
+                  "props": {
+                    "text": "Advertising and Cross-Context Behavioral Advertising",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-ads",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We may engage in advertising activities that involve the use of cookies or similar technologies to measure performance or deliver relevant content."
+                  }
+                },
+                {
+                  "id": "pv-t-ads-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We do not sell personal information for monetary consideration. However, under certain U.S. state privacy laws, some advertising activities may be considered a “sharing” of personal information."
+                  }
+                },
+                {
+                  "id": "pv-t-ads-3",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "You may opt out of such sharing through:"
+                  }
+                },
+                {
+                  "id": "pv-l-ads",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Our cookie consent settings"
+                      },
+                      {
+                        "text": "Recognized Global Privacy Control (GPC) signals"
+                      },
+                      {
+                        "text": "Contacting us using the information below"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "pv-h-us",
+                  "type": "heading",
+                  "props": {
+                    "text": "Your Privacy Rights (U.S. Residents)",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-us",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Depending on your state of residence, you may have the right to:"
+                  }
+                },
+                {
+                  "id": "pv-l-us",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Know what personal information we collect"
+                      },
+                      {
+                        "text": "Access your personal information"
+                      },
+                      {
+                        "text": "Request deletion of personal information"
+                      },
+                      {
+                        "text": "Request correction of inaccurate information"
+                      },
+                      {
+                        "text": "Opt out of the sale or sharing of personal information"
+                      },
+                      {
+                        "text": "Limit the use of sensitive personal information (if applicable)"
+                      },
+                      {
+                        "text": "Appeal decisions regarding privacy requests"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "pv-t-us-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We do not knowingly collect or use sensitive personal information for purposes that require limitation under applicable laws."
+                  }
+                },
+                {
+                  "id": "pv-h-gpc",
+                  "type": "heading",
+                  "props": {
+                    "text": "Global Privacy Control",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-gpc",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Where required by law, we recognize and honor Global Privacy Control (GPC) browser signals as a valid request to opt out of certain data sharing activities."
+                  }
+                },
+                {
+                  "id": "pv-h-intl",
+                  "type": "heading",
+                  "props": {
+                    "text": "Your Privacy Rights (International Users)",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-intl",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "If you are located outside the United States, including in the European Economic Area, you may have the right to:"
+                  }
+                },
+                {
+                  "id": "pv-l-intl",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Access your personal data"
+                      },
+                      {
+                        "text": "Correct inaccurate data"
+                      },
+                      {
+                        "text": "Request deletion of your data"
+                      },
+                      {
+                        "text": "Restrict or object to processing"
+                      },
+                      {
+                        "text": "Request data portability"
+                      },
+                      {
+                        "text": "Withdraw consent at any time"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "pv-h-retain",
+                  "type": "heading",
+                  "props": {
+                    "text": "Data Retention",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-retain",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We retain personal information only for as long as reasonably necessary to fulfill the purposes described in this Policy, unless a longer retention period is required or permitted by law."
+                  }
+                },
+                {
+                  "id": "pv-h-sec",
+                  "type": "heading",
+                  "props": {
+                    "text": "Data Security",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-sec",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We implement reasonable technical and organizational safeguards designed to protect personal information. However, no method of transmission or storage is completely secure, and we cannot guarantee absolute security."
+                  }
+                },
+                {
+                  "id": "pv-h-links",
+                  "type": "heading",
+                  "props": {
+                    "text": "Third-Party Links",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-links",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Our Site may contain links to third-party websites. We are not responsible for the privacy practices of those sites and encourage you to review their privacy policies."
+                  }
+                },
+                {
+                  "id": "pv-h-kids",
+                  "type": "heading",
+                  "props": {
+                    "text": "Children’s Privacy",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-kids",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Our Site is not intended for children under the age of 13, and we do not knowingly collect personal information from children. We do not knowingly sell or share personal information of minors."
+                  }
+                },
+                {
+                  "id": "pv-h-changes",
+                  "type": "heading",
+                  "props": {
+                    "text": "Changes to This Privacy Policy",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-changes",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date."
+                  }
+                },
+                {
+                  "id": "pv-h-contact",
+                  "type": "heading",
+                  "props": {
+                    "text": "Contact Us",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "pv-t-contact",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "If you have questions about this Privacy Policy or wish to exercise your privacy rights, please contact: <a href=\"mailto:oldrivertrucks21@gmail.com\">oldrivertrucks21@gmail.com</a>"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

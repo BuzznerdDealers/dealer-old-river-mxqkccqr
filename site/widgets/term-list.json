@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "term-list",
+  "label": "Term list",
+  "description": "Short bold terms, each followed by a one-line definition.",
+  "category": "basic",
+  "props": [
+    {
+      "key": "items",
+      "type": "list",
+      "label": "Terms",
+      "fields": [
+        {
+          "key": "term",
+          "type": "text",
+          "label": "Term"
+        },
+        {
+          "key": "text",
+          "type": "text",
+          "label": "Definition"
+        }
+      ]
+    }
+  ],
+  "html": "<dl class=\"tl\">{{#each items}}<div class=\"tl__i\"><dt>{{term}}</dt><dd>{{text}}</dd></div>{{/each}}</dl>",
+  "css": ".tl{margin:0;padding:0}.tl__i{margin:0 0 38px}.tl dt{margin:0;font:700 15px/22px var(--font-body);color:#041940}.tl dd{margin:0;font:400 15.3px/22px var(--font-body);color:#041940}"
+}
