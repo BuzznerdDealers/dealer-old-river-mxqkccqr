@@ -76,6 +76,25 @@
     "pageType": "Other"
   },
   {
+    "slug": "support",
+    "title": "24 Hour Roadside Support for Volvo, Isuzu & Mack Trucks",
+    "description": "Stranded on the road? Old River backs Volvo Action Service, Isuzu and Mack OneCall roadside assistance. Find the 24-hour number for your truck.",
+    "path": "/support",
+    "out": "support/index.html",
+    "dir": "support",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
     "slug": "parts-request",
     "title": "Parts Request",
     "description": "Request a truck part from Old River's parts department.",

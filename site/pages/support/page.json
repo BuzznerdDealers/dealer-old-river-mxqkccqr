@@ -1,0 +1,298 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "sp-banner",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0
+      },
+      "children": [
+        {
+          "id": "sp-banner-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "sp-banner-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "sp-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Support",
+                    "headingLevel": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "backgroundImage": "/images/support-banner.webp",
+          "backgroundRepeat": "repeat-x",
+          "backgroundSize": "auto",
+          "backgroundPosition": "left top",
+          "minHeight": "242px"
+        }
+      }
+    },
+    {
+      "id": "sp-crumb",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "sp-crumb-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "sp-crumb-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "sp-crumb-t",
+                  "type": "text",
+                  "props": {
+                    "text": "<nav aria-label=\"Breadcrumb\"><a href=\"/\">Home</a> / <a href=\"/service\">Service</a> / <span aria-current=\"page\">Support</span></nav>",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sp-main",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "sp-main-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "sp-main-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "sp-h2",
+                  "type": "heading",
+                  "props": {
+                    "text": "Old River has 24 hour support",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "sp-lead",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Equipment failure can be disastrous for any long-haul trucker. But there’s a way to get back on the road quickly if problems arise."
+                  }
+                },
+                {
+                  "id": "sp-volvo-sr",
+                  "type": "heading",
+                  "props": {
+                    "text": "Volvo Action Service roadside assistance",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "sp-volvo-row",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "tablet",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "sp-volvo-copy-c",
+                      "type": "column",
+                      "props": {
+                        "span": 7
+                      },
+                      "children": [
+                        {
+                          "id": "sp-volvo-copy",
+                          "type": "text",
+                          "props": {
+                            "width": "full",
+                            "text": "If you are unable to contact <strong>OLD RIVER</strong> or another dealer directly, Volvo offers round-the-clock roadside assistance to drivers anywhere in Canada and the United States. When a driver notifies Volvo Action Service, highly trained and knowledgeable staff members work to resolve issues. Their goal? Maximize your uptime by quickly scheduling and managing service, repairs, or any other issues out on the road. And they stay on the case until it is resolved to your satisfaction. That helps you get back on the road as quickly as possible, so you can take care of your load and your customer."
+                          }
+                        },
+                        {
+                          "id": "sp-volvo-call",
+                          "type": "text",
+                          "props": {
+                            "width": "full",
+                            "text": "<strong>Call <a href=\"tel:+18005286586\">1-800-528-6586</a> for assistance</strong>"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sp-volvo-img-c",
+                      "type": "column",
+                      "props": {
+                        "span": 5
+                      },
+                      "children": [
+                        {
+                          "id": "sp-volvo-img",
+                          "type": "image",
+                          "props": {
+                            "image": {
+                              "src": "/images/support-volvo.webp",
+                              "alt": "Silver Volvo tractor-trailer beside the Volvo Action Service badge with the number 1-800-52-VOLVO (1-800-528-6586)"
+                            },
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "sp-isuzu-sr",
+                  "type": "heading",
+                  "props": {
+                    "text": "Isuzu roadside assistance",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "sp-isuzu-row",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "tablet",
+                    "align": "start"
+                  },
+                  "children": [
+                    {
+                      "id": "sp-isuzu-img-c",
+                      "type": "column",
+                      "props": {
+                        "span": 7
+                      },
+                      "children": [
+                        {
+                          "id": "sp-isuzu-img",
+                          "type": "image",
+                          "props": {
+                            "image": {
+                              "src": "/images/support-isuzu.webp",
+                              "alt": "White Isuzu box truck beside the red Isuzu Truck logo"
+                            },
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sp-isuzu-copy-c",
+                      "type": "column",
+                      "props": {
+                        "span": 5
+                      },
+                      "children": [
+                        {
+                          "id": "sp-isuzu-copy",
+                          "type": "text",
+                          "props": {
+                            "width": "full",
+                            "text": "If you are unable to contact <strong>OLD RIVER</strong> or another dealer directly, Isuzu offers round-the-clock roadside assistance to drivers anywhere in Canada and the United States. When a driver notifies Isuzu Action Service, highly trained and knowledgeable staff members work to resolve issues. Their goal? Maximize your uptime by quickly scheduling and managing service, repairs, or any other issues out on the road. And they stay on the case until it is resolved to your satisfaction. That helps you get back on the road as quickly as possible, so you can take care of your load and your customer."
+                          }
+                        },
+                        {
+                          "id": "sp-isuzu-call",
+                          "type": "text",
+                          "props": {
+                            "width": "full",
+                            "text": "<strong>Call <a href=\"tel:+18664419659\">1-866 441-9659</a> for assistance</strong>"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "sp-mack-sr",
+                  "type": "heading",
+                  "props": {
+                    "text": "Mack OneCall roadside assistance",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "sp-mack-copy",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "No matter what roads you travel, Mack is along for the ride. Every truck is supported by more than 500 authorized dealers and parts and service locations coast to coast, and Mack’s network of qualified service facilities include more than 5,000 locations. When you need assistance, Mack’s extended network is ready to deliver.\n\nWith six electronically linked parts distribution centers in North America, replacement parts are instantly located and shipped for overnight delivery. Problems don’t follow a 9-to-5 schedule that’s why Mack offers next-flight-out services outside of normal working hours, Sundays and holidays. Parts will be in the air, and you’ll be on the road sooner.\n\nWith Mack’s warranty protection, you’re never alone. Trained technicians are prepared to provide warranty expertise both inside and outside of your normal dealer area. No matter where you are Mack has you covered."
+                  }
+                },
+                {
+                  "id": "sp-mack-call",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "<strong>For 24/7 roadside assistance, call Mack OneCall at <a href=\"tel:+18008661177\">(800) 866-1177</a></strong>"
+                  }
+                },
+                {
+                  "id": "sp-mack-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/images/support-mack.webp",
+                      "alt": "Black Mack tractor driving down an open highway toward the camera at dusk"
+                    },
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+/* ───────── Support page ───────── */
+[data-bz-node="sp-banner"]{min-height:242px;background-color:#101c3c;display:flex;align-items:center;padding:0 87px;box-sizing:border-box}
+[data-bz-node="sp-banner-row"],[data-bz-node="sp-crumb-row"],[data-bz-node="sp-main-row"]{grid-template-columns:1fr;width:100%}
+[data-bz-node="sp-banner-row"]>.bz-col,[data-bz-node="sp-crumb-row"]>.bz-col,[data-bz-node="sp-main-row"]>.bz-col{grid-column:auto}
+[data-bz-node="sp-h"] h1{font-size:48px;line-height:1;color:#fff;margin:0;letter-spacing:-.04em}
+
+[data-bz-node="sp-crumb"]{padding:18px 87px 0;height:55px;box-sizing:border-box}
+[data-bz-node="sp-crumb-t"] p{font:500 12.5px/1.4 var(--font-body);color:#041940;margin:0}
+[data-bz-node="sp-crumb-t"] a{color:#0a3f9f;text-decoration:none}
+[data-bz-node="sp-crumb-t"] a:hover{text-decoration:underline}
+[data-bz-node="sp-crumb-t"] span{font-weight:600}
+
+[data-bz-node="sp-main"]{padding:82px 87px 0;box-sizing:border-box;background:#fff}
+[data-bz-node="sp-h2"] h2{font-size:39px;line-height:1;color:#0a3f9f;margin:0}
+[data-bz-node="sp-h2"]{margin:0 0 21px}
+[data-bz-node="sp-lead"] p{font:600 19.6px/22.6px var(--font-body);color:#041940;margin:0}
+[data-bz-node="sp-lead"]{margin:0 0 19px;max-width:1200px}
+/* copy under each brand, shared look */
+[data-bz-node^="sp-"][data-bz-node$="-copy"] p{font:400 15.2px/22.6px var(--font-body);color:#041940;margin:0 0 18px}
+[data-bz-node^="sp-"][data-bz-node$="-copy"] strong{font-weight:700}
+[data-bz-node^="sp-"][data-bz-node$="-copy"] a{color:#0a3f9f;text-decoration:none;font-weight:700}
+[data-bz-node^="sp-"][data-bz-node$="-copy"] a:hover{text-decoration:underline}
+[data-bz-node$="-call"] p{font:700 15.2px/22.6px var(--font-body);color:#041940;margin:0}
+[data-bz-node$="-call"] a{color:#0a3f9f;text-decoration:none}
+[data-bz-node$="-call"] a:hover{text-decoration:underline}
+[data-bz-node$="-call"]{margin-top:13px}
+
+[data-bz-node="sp-volvo-row"],[data-bz-node="sp-isuzu-row"]{grid-template-columns:633px 1fr;gap:0;align-items:start}
+[data-bz-node="sp-volvo-row"]>.bz-col,[data-bz-node="sp-isuzu-row"]>.bz-col{grid-column:auto;min-width:0}
+[data-bz-node="sp-volvo-img-c"]{padding:11px 9px 0}
+[data-bz-node="sp-volvo-img-c"] img,[data-bz-node="sp-isuzu-img-c"] img{width:100%;display:block;object-fit:cover;border-radius:0}
+[data-bz-node="sp-volvo-img-c"] img{aspect-ratio:516/153}
+[data-bz-node="sp-isuzu-img-c"] img{aspect-ratio:532/160}
+[data-bz-node="sp-volvo-img-c"] .bz-figure,[data-bz-node="sp-isuzu-img-c"] .bz-figure,[data-bz-node="sp-mack-img"] .bz-figure{margin:0}
+[data-bz-node="sp-isuzu-row"]{margin-top:48px}
+[data-bz-node="sp-isuzu-copy-c"]{padding:0 9px 0 28px}
+[data-bz-node="sp-mack-copy"]{margin:45px 0 0 28px}
+[data-bz-node="sp-mack-copy"] p{font-size:14.8px}
+[data-bz-node="sp-mack-call"]{margin-left:28px;margin-top:4px}
+[data-bz-node="sp-mack-call"] p{font-size:14.8px}
+[data-bz-node="sp-mack-img"]{margin:20px 0 0 28px}
+[data-bz-node="sp-mack-img"] .bz-figure{width:750px;max-width:100%;margin:0 auto}
+[data-bz-node="sp-mack-img"] img{width:100%;aspect-ratio:630/439;object-fit:cover;display:block;border-radius:0}
+/* headings that name each brand's block for screen readers and search engines, not drawn */
+[data-bz-node$="-sr"]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+@media (max-width:1100px){
+  [data-bz-node="sp-banner"]{padding:0 32px}
+  [data-bz-node="sp-crumb"]{padding:18px 32px 0}
+  [data-bz-node="sp-main"]{padding:56px 32px 0}
+  [data-bz-node="sp-volvo-row"],[data-bz-node="sp-isuzu-row"]{grid-template-columns:1fr;gap:28px}
+  [data-bz-node="sp-volvo-img-c"]{padding:0;order:2}
+  [data-bz-node="sp-isuzu-copy-c"]{padding:0}
+  [data-bz-node="sp-isuzu-row"]{margin-top:44px}
+  [data-bz-node="sp-mack-copy"],[data-bz-node="sp-mack-img"],[data-bz-node="sp-mack-call"]{margin-left:0}
+  [data-bz-node="sp-mack-copy"]{margin-top:48px}
+}
+@media (max-width:640px){
+  [data-bz-node="sp-banner"]{padding:0 20px;min-height:180px}
+  [data-bz-node="sp-h"] h1{font-size:40px}
+  [data-bz-node="sp-crumb"]{padding:16px 20px 0}
+  [data-bz-node="sp-main"]{padding:40px 20px 0}
+  [data-bz-node="sp-h2"] h2{font-size:32px}
+  [data-bz-node="sp-lead"] p{font-size:16px;line-height:1.4}
+}
