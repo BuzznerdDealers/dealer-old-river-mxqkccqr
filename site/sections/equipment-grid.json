@@ -1,0 +1,89 @@
+{
+  "version": 2,
+  "id": "equipment-grid",
+  "name": "Equipment grid",
+  "css": "/* Equipment grid (Rental page) */\n[data-bz-node=\"eq\"]{background:#fff;padding:36px 87px 0;box-sizing:border-box}\n[data-bz-node=\"eq-h\"] h2{font-size:39px;line-height:1.02;color:#0a3f9f;margin:0}\n[data-bz-node=\"eq-h\"]{margin:0 0 20px}\n[data-bz-node=\"eq-grid\"]{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;align-items:start}\n[data-bz-node=\"eq-grid\"]>.bz-col{grid-column:auto;min-width:0;margin:0 0 13px}\n[data-bz-node^=\"eq-img\"]{margin:0}\n[data-bz-node^=\"eq-img\"] .bz-figure{margin:0}\n[data-bz-node^=\"eq-img\"] img{width:100%;height:280px;object-fit:contain;object-position:center;display:block;border-radius:0}\n[data-bz-node^=\"eq-name\"]{margin:26px 0 0;padding:0 0 0 9px}\n[data-bz-node^=\"eq-name\"] h3{font-size:29.5px;line-height:1.05;color:#000;margin:0}\n@media (max-width:1100px){\n  [data-bz-node=\"eq\"]{padding:32px 32px 0}\n  [data-bz-node=\"eq-grid\"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}\n}\n@media (max-width:640px){\n  [data-bz-node=\"eq\"]{padding:28px 20px 0}\n  [data-bz-node=\"eq-h\"] h2{font-size:32px}\n  [data-bz-node=\"eq-grid\"]{gap:0 12px}\n  [data-bz-node^=\"eq-img\"] img{height:auto;aspect-ratio:220/195}\n  [data-bz-node^=\"eq-name\"] h3{font-size:24px}\n  [data-bz-node^=\"eq-name\"]{margin-top:12px;padding-left:4px}\n}\n",
+  "props": [
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Section heading",
+      "default": "Rental Equipment Available:"
+    },
+    {
+      "key": "items",
+      "type": "list",
+      "label": "Equipment",
+      "fields": [
+        {
+          "key": "image",
+          "type": "image",
+          "label": "Photo"
+        },
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Name"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "eq",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "eq-h",
+          "type": "heading",
+          "props": {
+            "text": "{{heading}}",
+            "headingLevel": 2
+          }
+        },
+        {
+          "id": "eq-grid",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "tablet",
+            "align": "start"
+          },
+          "children": [
+            {
+              "id": "eq-item",
+              "type": "column",
+              "props": {
+                "span": 3,
+                "repeat": "items"
+              },
+              "children": [
+                {
+                  "id": "eq-img",
+                  "type": "image",
+                  "props": {
+                    "image": "{{image}}",
+                    "width": "full"
+                  }
+                },
+                {
+                  "id": "eq-name",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{name}}",
+                    "headingLevel": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

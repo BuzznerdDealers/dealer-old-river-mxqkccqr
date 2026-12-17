@@ -1,0 +1,202 @@
+{
+  "id": "rental-inquiry",
+  "name": "Rental request (Rental page)",
+  "status": "live",
+  "surfaces": [
+    "page"
+  ],
+  "intent": "rental-inquiry",
+  "submitLabel": "Submit",
+  "successMessage": "Thanks — our rental team will be in touch shortly.",
+  "consent": {
+    "enabled": false
+  },
+  "fields": [
+    {
+      "id": "rr-first",
+      "type": "first_name",
+      "label": "First",
+      "required": true,
+      "width": "half",
+      "placeholder": "First Name"
+    },
+    {
+      "id": "rr-last",
+      "type": "last_name",
+      "label": "Last",
+      "required": true,
+      "width": "half",
+      "placeholder": "Last Name"
+    },
+    {
+      "id": "rr-email",
+      "type": "email",
+      "label": "Email",
+      "required": true,
+      "width": "half",
+      "placeholder": "Email Address"
+    },
+    {
+      "id": "rr-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false,
+      "width": "half",
+      "placeholder": "Phone Number"
+    },
+    {
+      "id": "rr-street",
+      "type": "single_line",
+      "label": "Street Address",
+      "required": true,
+      "name": "streetAddress"
+    },
+    {
+      "id": "rr-city",
+      "type": "single_line",
+      "label": "City",
+      "required": true,
+      "width": "half",
+      "name": "city"
+    },
+    {
+      "id": "rr-region",
+      "type": "single_line",
+      "label": "State / Province / Region",
+      "required": true,
+      "width": "half",
+      "name": "region"
+    },
+    {
+      "id": "rr-zip",
+      "type": "single_line",
+      "label": "ZIP / Postal Code",
+      "required": true,
+      "width": "half",
+      "name": "postalCode"
+    },
+    {
+      "id": "rr-country",
+      "type": "dropdown",
+      "label": "Country",
+      "required": false,
+      "width": "half",
+      "name": "country",
+      "placeholder": " ",
+      "options": [
+        {
+          "value": "US",
+          "label": "United States"
+        },
+        {
+          "value": "CA",
+          "label": "Canada"
+        }
+      ]
+    },
+    {
+      "id": "rr-location",
+      "type": "dropdown",
+      "label": "Select Location",
+      "required": false,
+      "name": "location",
+      "placeholder": "Select Location",
+      "options": [
+        {
+          "value": "richland-heavy-duty",
+          "label": "Richland (Heavy Duty)"
+        },
+        {
+          "value": "richland-medium-duty",
+          "label": "Richland (Medium Duty)"
+        },
+        {
+          "value": "richland-body-shop",
+          "label": "Richland (Body Shop)"
+        },
+        {
+          "value": "st-rose",
+          "label": "St. Rose"
+        },
+        {
+          "value": "laurel",
+          "label": "Laurel"
+        },
+        {
+          "value": "baton-rouge",
+          "label": "Baton Rouge"
+        },
+        {
+          "value": "jennings-louisiana",
+          "label": "Jennings Louisiana"
+        }
+      ]
+    },
+    {
+      "id": "rr-birthday",
+      "type": "date",
+      "label": "Birthday",
+      "required": false,
+      "width": "half",
+      "name": "birthday"
+    },
+    {
+      "id": "rr-license",
+      "type": "single_line",
+      "label": "License #",
+      "required": false,
+      "width": "half",
+      "name": "licenseNumber",
+      "placeholder": "License #"
+    },
+    {
+      "id": "rr-expiration",
+      "type": "date",
+      "label": "Expiration Date",
+      "required": false,
+      "width": "half",
+      "name": "licenseExpiration"
+    },
+    {
+      "id": "rr-state",
+      "type": "single_line",
+      "label": "State",
+      "required": false,
+      "width": "half",
+      "name": "licenseState",
+      "placeholder": "State"
+    },
+    {
+      "id": "rr-message",
+      "type": "paragraph",
+      "label": "Comments/Questions",
+      "required": false,
+      "name": "message",
+      "placeholder": "Comments/Questions"
+    },
+    {
+      "id": "rr-news",
+      "type": "checkboxes",
+      "label": "Newsletter",
+      "required": false,
+      "name": "newsletter",
+      "options": [
+        {
+          "value": "yes",
+          "label": "Subscribe to Newsletter:"
+        }
+      ]
+    }
+  ],
+  "notifications": [
+    {
+      "id": "rr-default",
+      "name": "Default",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "sales-manager",
+      "scopeMode": "dynamic"
+    }
+  ]
+}
