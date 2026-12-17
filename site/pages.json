@@ -57,6 +57,25 @@
     "pageType": "Other"
   },
   {
+    "slug": "body-shop",
+    "title": "Body Shop Request in Richland, Mississippi",
+    "description": "Request body shop service for your truck from Old River in Richland, Mississippi. Upload pictures of the damage and tell us how we can help.",
+    "path": "/body-shop",
+    "out": "body-shop/index.html",
+    "dir": "body-shop",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
     "slug": "parts-request",
     "title": "Parts Request",
     "description": "Request a truck part from Old River's parts department.",

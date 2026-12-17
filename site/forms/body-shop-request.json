@@ -1,0 +1,94 @@
+{
+  "id": "body-shop-request",
+  "name": "Body shop request",
+  "status": "live",
+  "surfaces": [
+    "page"
+  ],
+  "intent": "body-shop-request",
+  "submitLabel": "Submit",
+  "successMessage": "Thanks — our body shop will be in touch shortly.",
+  "consent": {
+    "enabled": false
+  },
+  "fields": [
+    {
+      "id": "bs-first",
+      "type": "first_name",
+      "label": "First",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "bs-last",
+      "type": "last_name",
+      "label": "Last",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "bs-email",
+      "type": "email",
+      "label": "Email",
+      "required": true,
+      "width": "half"
+    },
+    {
+      "id": "bs-company",
+      "type": "single_line",
+      "label": "Company",
+      "required": false,
+      "width": "half",
+      "name": "company"
+    },
+    {
+      "id": "bs-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false,
+      "width": "half",
+      "placeholder": "(999) 999-9999"
+    },
+    {
+      "id": "bs-shop",
+      "type": "dropdown",
+      "label": "Body Shop",
+      "required": true,
+      "width": "half",
+      "name": "bodyShop",
+      "options": [
+        {
+          "value": "richland",
+          "label": "Richland"
+        }
+      ]
+    },
+    {
+      "id": "bs-pictures",
+      "type": "file",
+      "label": "Upload Pictures",
+      "required": false,
+      "name": "pictures",
+      "accept": "image/*",
+      "help": "Max. file size: 30 MB."
+    },
+    {
+      "id": "bs-message",
+      "type": "paragraph",
+      "label": "How can we help?",
+      "required": false,
+      "name": "message"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "bs-default",
+      "name": "Default",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "service-advisor",
+      "scopeMode": "dynamic"
+    }
+  ]
+}
