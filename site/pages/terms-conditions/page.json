@@ -1,0 +1,694 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "tc-banner",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0
+      },
+      "children": [
+        {
+          "id": "tc-banner-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "tc-banner-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "tc-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Terms & Conditions",
+                    "headingLevel": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "minHeight": "241px"
+        }
+      }
+    },
+    {
+      "id": "tc-crumb",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "tc-crumb-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "tc-crumb-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "tc-crumb-t",
+                  "type": "text",
+                  "props": {
+                    "text": "<nav aria-label=\"Breadcrumb\"><a href=\"/\">Home</a> / <span aria-current=\"page\">Terms & Conditions</span></nav>",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tc-main",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "tc-main-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "tc-main-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "tc-updated",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "<strong>Last Updated</strong> 03/19/2026"
+                  }
+                },
+                {
+                  "id": "tc-intro-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "These Terms of Service (“Terms”) govern your access to and use of the website located at <a href=\"https://www.oldriver.com/\">https://www.oldriver.com/</a> (the “Site”), which is operated by OLD RIVER (“Company,” “we,” “us,” or “our”)."
+                  }
+                },
+                {
+                  "id": "tc-intro-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "By accessing or using the Site, you agree to be bound by these Terms. If you do not agree, you must not access or use the Site."
+                  }
+                },
+                {
+                  "id": "tc-h-1",
+                  "type": "heading",
+                  "props": {
+                    "text": "1. Who We Are and What the Site Provides",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-1-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "The Site provides information about our dealership, products, services, inventory, promotions, and other online features (collectively, the “Services”). The Services are provided for informational and business purposes only and may be updated, modified, or discontinued at any time."
+                  }
+                },
+                {
+                  "id": "tc-t-1-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Certain features of the Site, including scheduling tools, chat features, payment services, lead forms, inventory feeds, or other integrations, may be operated or supported by third parties and may be subject to additional terms, conditions, or policies."
+                  }
+                },
+                {
+                  "id": "tc-h-2",
+                  "type": "heading",
+                  "props": {
+                    "text": "2. Eligibility and Authority",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-2-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "You must be at least the age of majority in your state or province of residence to use the Site."
+                  }
+                },
+                {
+                  "id": "tc-t-2-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "If you are accessing or using the Site on behalf of a business or other legal entity, you represent and warrant that you have the authority to bind that entity to these Terms."
+                  }
+                },
+                {
+                  "id": "tc-h-3",
+                  "type": "heading",
+                  "props": {
+                    "text": "3. Acceptable Use",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-3-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "You agree not to use the Site in any manner that:"
+                  }
+                },
+                {
+                  "id": "tc-l-3-2",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Violates any applicable law or regulation"
+                      },
+                      {
+                        "text": "Infringes or misappropriates intellectual property, privacy, or other rights"
+                      },
+                      {
+                        "text": "Attempts to gain unauthorized access to systems, accounts, or data"
+                      },
+                      {
+                        "text": "Interferes with or disrupts the security or operation of the Site"
+                      },
+                      {
+                        "text": "Uploads or transmits malware, viruses, or harmful code"
+                      },
+                      {
+                        "text": "Uses automated means to scrape, crawl, or harvest data without permission"
+                      },
+                      {
+                        "text": "Submits false, misleading, or fraudulent information"
+                      },
+                      {
+                        "text": "Harasses, abuses, defames, threatens, or discriminates against others"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "tc-t-3-3",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We reserve the right to suspend or terminate access to the Site for violations of these Terms."
+                  }
+                },
+                {
+                  "id": "tc-h-4",
+                  "type": "heading",
+                  "props": {
+                    "text": "4. Information Accuracy and No Reliance",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-4-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We strive to keep Site content accurate and current; however, the Site may contain errors, omissions, or outdated information, including information related to:"
+                  }
+                },
+                {
+                  "id": "tc-l-4-2",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Pricing or promotions"
+                      },
+                      {
+                        "text": "Inventory or availability"
+                      },
+                      {
+                        "text": "Specifications or descriptions"
+                      },
+                      {
+                        "text": "Financing, leasing, or service offerings"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "tc-t-4-3",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Content on the Site is provided for general informational purposes only and should not be relied upon as final or binding. We may update or correct information at any time without notice."
+                  }
+                },
+                {
+                  "id": "tc-h-5",
+                  "type": "heading",
+                  "props": {
+                    "text": "5. Inventory, Pricing, and Availability Disclaimer",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-5-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Inventory listings and related details are provided for convenience and may not reflect real-time availability. Prices, incentives, specifications, and availability are subject to change and verification at the dealership."
+                  }
+                },
+                {
+                  "id": "tc-t-5-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "The Site may include third-party inventory feeds or integrations. We are not responsible for delays, inaccuracies, or errors caused by third-party systems."
+                  }
+                },
+                {
+                  "id": "tc-h-6",
+                  "type": "heading",
+                  "props": {
+                    "text": "6. Quotes, Leads, and Communications",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-6-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "When you submit a form, request information, schedule an appointment, or otherwise contact us through the Site, you agree that:"
+                  }
+                },
+                {
+                  "id": "tc-l-6-2",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "The information you provide is accurate and current"
+                      },
+                      {
+                        "text": "We may contact you using the contact information you provide, including by phone, email, or text message, to respond to your request and provide relevant information about our products or services"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "tc-t-6-3",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "You may opt out of marketing communications at any time by following the instructions included in the message or by contacting us directly. Opting out of marketing communications does not affect transactional or service-related communications."
+                  }
+                },
+                {
+                  "id": "tc-h-7",
+                  "type": "heading",
+                  "props": {
+                    "text": "7. Third-Party Services and Links",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-7-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "The Site may contain links to third-party websites, tools, or services. We do not control and are not responsible for the content, policies, or practices of third parties."
+                  }
+                },
+                {
+                  "id": "tc-t-7-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Your use of third-party services is at your own risk and may be governed by the third party’s terms and policies."
+                  }
+                },
+                {
+                  "id": "tc-h-8",
+                  "type": "heading",
+                  "props": {
+                    "text": "8. Intellectual Property",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-8-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "All content on the Site, including text, images, graphics, logos, videos, designs, and software, is owned by the Company or its licensors and is protected by intellectual property laws."
+                  }
+                },
+                {
+                  "id": "tc-t-8-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "You may access and use the Site for your personal, non-commercial use only. You may not reproduce, distribute, modify, or exploit Site content without prior written permission."
+                  }
+                },
+                {
+                  "id": "tc-h-9",
+                  "type": "heading",
+                  "props": {
+                    "text": "9. User Submissions",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-9-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "If you submit reviews, comments, photos, feedback, ideas, or other materials (“Submissions”), you grant the Company a non-exclusive, worldwide, royalty-free license to use, reproduce, modify, display, and distribute such Submissions for business and marketing purposes."
+                  }
+                },
+                {
+                  "id": "tc-t-9-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "You represent that you have the rights necessary to provide the Submissions and that they do not violate any law or third-party rights."
+                  }
+                },
+                {
+                  "id": "tc-t-9-3",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We are not obligated to review, publish, or retain Submissions and may remove them at any time."
+                  }
+                },
+                {
+                  "id": "tc-h-10",
+                  "type": "heading",
+                  "props": {
+                    "text": "10. Privacy",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-10-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Our collection and use of personal information is governed by our Privacy Policy, available at <a href=\"/privacy-policy\">Privacy Policy</a>."
+                  }
+                },
+                {
+                  "id": "tc-h-11",
+                  "type": "heading",
+                  "props": {
+                    "text": "11. Accessibility",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-11-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We are committed to providing an accessible online experience. If you experience difficulty accessing content or features on the Site, <a href=\"mailto:oldrivertrucks21@gmail.com\">please contact:</a>"
+                  }
+                },
+                {
+                  "id": "tc-h-12",
+                  "type": "heading",
+                  "props": {
+                    "text": "12. Disclaimer of Warranties",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-12-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "The Site and Services are provided on an “as is” and “as available” basis. To the fullest extent permitted by law, we disclaim all warranties, express or implied, including warranties of merchantability, fitness for a particular purpose, non-infringement, and availability."
+                  }
+                },
+                {
+                  "id": "tc-t-12-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We do not guarantee that the Site will be uninterrupted, secure, error-free, or free of harmful components."
+                  }
+                },
+                {
+                  "id": "tc-h-13",
+                  "type": "heading",
+                  "props": {
+                    "text": "13. Limitation of Liability",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-13-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "To the fullest extent permitted by law, the Company and its officers, directors, employees, affiliates, agents, contractors, suppliers, and service providers shall not be liable for any indirect, incidental, consequential, special, punitive, or exemplary damages arising out of or related to your use of the Site or Services."
+                  }
+                },
+                {
+                  "id": "tc-t-13-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "If liability cannot be excluded, it will be limited to the maximum extent permitted by applicable law."
+                  }
+                },
+                {
+                  "id": "tc-h-14",
+                  "type": "heading",
+                  "props": {
+                    "text": "14. Indemnification",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-14-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "You agree to indemnify and hold harmless the Company and its officers, directors, employees, affiliates, agents, contractors, suppliers, and service providers from any claims, liabilities, damages, or expenses (including reasonable attorneys’ fees) arising out of:"
+                  }
+                },
+                {
+                  "id": "tc-l-14-2",
+                  "type": "bullet-list",
+                  "props": {
+                    "items": [
+                      {
+                        "text": "Your use of the Site"
+                      },
+                      {
+                        "text": "Your violation of these Terms"
+                      },
+                      {
+                        "text": "Your violation of any law or third-party rights"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "tc-h-15",
+                  "type": "heading",
+                  "props": {
+                    "text": "15. Dispute Resolution, Arbitration, and Class Action Waiver",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-15-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "<em>Please read this section carefully. It affects your legal rights.</em>"
+                  }
+                },
+                {
+                  "id": "tc-t-15-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "To the fullest extent permitted by law, any dispute arising out of or relating to these Terms or your use of the Site shall be resolved through binding arbitration, rather than in court, except for claims eligible for small claims court."
+                  }
+                },
+                {
+                  "id": "tc-t-15-3",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Arbitration will be administered by the American Arbitration Association (AAA) under its applicable rules."
+                  }
+                },
+                {
+                  "id": "tc-t-15-4",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Unless otherwise required by law, arbitration will take place in St. Charles Parish, Louisiana or may be conducted remotely."
+                  }
+                },
+                {
+                  "id": "tc-t-15-5",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "You agree that disputes will be brought on an individual basis only and waive any right to participate in a class action, class arbitration, or representative proceeding."
+                  }
+                },
+                {
+                  "id": "tc-t-15-6",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "By agreeing to these Terms, you waive the right to a trial by jury."
+                  }
+                },
+                {
+                  "id": "tc-t-15-7",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "If any portion of this section is found unenforceable, that portion will be severed and the remainder will remain in effect."
+                  }
+                },
+                {
+                  "id": "tc-h-16",
+                  "type": "heading",
+                  "props": {
+                    "text": "16. Time Limit to Bring Claims",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-16-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "To the fullest extent permitted by law, any claim arising out of or relating to these Terms or the Site must be brought within one (1) year after the claim arises."
+                  }
+                },
+                {
+                  "id": "tc-h-17",
+                  "type": "heading",
+                  "props": {
+                    "text": "17. Termination",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-17-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We may suspend or terminate access to the Site at any time, with or without notice, if we believe these Terms have been violated or the Site has been misused."
+                  }
+                },
+                {
+                  "id": "tc-t-17-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Provisions intended to survive termination shall survive, including disclaimers, limitation of liability, indemnification, and dispute resolution."
+                  }
+                },
+                {
+                  "id": "tc-h-18",
+                  "type": "heading",
+                  "props": {
+                    "text": "18. Governing Law",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-18-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "These Terms shall be governed by the laws of the State of Louisiana, without regard to conflict of law principles."
+                  }
+                },
+                {
+                  "id": "tc-h-19",
+                  "type": "heading",
+                  "props": {
+                    "text": "19. Changes to These Terms",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-19-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We may update these Terms from time to time. Updates will be posted on this page with a revised “Last Updated” date. Continued use of the Site after changes are posted constitutes acceptance of the updated Terms."
+                  }
+                },
+                {
+                  "id": "tc-h-20",
+                  "type": "heading",
+                  "props": {
+                    "text": "20. Contact Us",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "tc-t-20-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "If you have questions about these Terms, please contact: <a href=\"mailto:oldrivertrucks21@gmail.com\">oldrivertrucks21@gmail.com</a>"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
