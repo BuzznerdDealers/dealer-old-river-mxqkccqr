@@ -96,22 +96,28 @@
           "url": "/service",
           "children": [
             {
-              "id": "svc-main",
-              "label": "Service",
-              "type": "url",
-              "url": "/service"
-            },
-            {
               "id": "svc-req",
               "label": "Service Request",
               "type": "url",
               "url": "/service-request"
             },
             {
-              "id": "svc-body",
-              "label": "Body Shop Request",
+              "id": "svc-spec",
+              "label": "Service Specials",
               "type": "url",
-              "url": "/body-shop-request"
+              "url": "/service-specials"
+            },
+            {
+              "id": "svc-md",
+              "label": "MD Service Specials",
+              "type": "url",
+              "url": "/md-service-specials"
+            },
+            {
+              "id": "svc-body",
+              "label": "Body Shop",
+              "type": "url",
+              "url": "/body-shop"
             },
             {
               "id": "svc-support",

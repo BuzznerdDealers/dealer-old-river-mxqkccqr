@@ -1,0 +1,182 @@
+{
+  "version": 2,
+  "id": "branch-contacts",
+  "name": "Branch contact list",
+  "css": "/* Branch contact list (Service page \"Service Special\" band) */\n[data-bz-node=\"bc\"]{background:#fff;padding:201px 87px 0;box-sizing:border-box}\n[data-bz-node=\"bc-h\"] h2{font-size:39px;line-height:1;color:#0a3f9f;margin:0 0 37px}\n[data-bz-node=\"bc-row\"]{grid-template-columns:1fr 1fr;gap:0;align-items:start}\n[data-bz-node=\"bc-row\"]>.bz-col{grid-column:auto;min-width:0}\n[data-bz-node=\"bc-list\"]{background:#efefef;padding:18px 20px 8px;box-sizing:border-box;align-self:stretch}\n[data-bz-node=\"bc-lh\"] h3{font-size:31px;line-height:1;color:#0a3f9f;margin:0 0 19px;text-transform:uppercase}\n[data-bz-node=\"bc-items\"]{display:block}\n[data-bz-node=\"bc-items\"]>.bz-col{grid-column:auto}\n[data-bz-node^=\"bc-item-\"]{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.3em;padding:0 0 0 33px;margin:0 0 8px;font-size:14.5px;line-height:22.4px}\n[data-bz-node^=\"bc-item-\"]::before{content:\"\\00bb\";position:absolute;left:0;top:50%;transform:translateY(-50%);font:700 26px/1 var(--font-body);color:#041940}\n[data-bz-node^=\"bc-addr\"],[data-bz-node^=\"bc-lbl\"],[data-bz-node^=\"bc-tel\"],[data-bz-node^=\"bc-note\"]{margin:0;padding:0}\n[data-bz-node^=\"bc-addr\"] p,[data-bz-node^=\"bc-lbl\"] p,[data-bz-node^=\"bc-note\"] p{margin:0;font-size:14.5px;line-height:22.4px;color:#1f55a8}\n[data-bz-node^=\"bc-lbl\"] p{color:#1f55a8}\n[data-bz-node^=\"bc-tel\"]{flex-basis:100%}\n[data-bz-node^=\"bc-tel\"] .bz-btn,body [data-bz-node^=\"bc-tel\"] a{display:inline;padding:0;min-height:0;background:none;border:0;font:400 14.5px/22.4px var(--font-body);color:#1f55a8;text-decoration:none;text-transform:none;letter-spacing:0}\nbody [data-bz-node^=\"bc-tel\"] a:hover{text-decoration:underline}\n[data-bz-node^=\"bc-note\"]{flex-basis:100%}\n[data-bz-node^=\"bc-note\"] p{color:#041940}\n[data-bz-node^=\"bc-note\"] p strong{font-weight:400}\n[data-bz-node^=\"bc-note\"] p strong:empty,[data-bz-node^=\"bc-note\"]:empty{display:none}\n/* the first two rooftops carry a line break before \"Branch:\" in the design */\n[data-bz-node=\"bc-items\"]>.bz-col:nth-child(-n+2) [data-bz-node^=\"bc-lbl\"]{flex-basis:100%}\n[data-bz-node=\"bc-items\"]>.bz-col:nth-child(-n+2) [data-bz-node^=\"bc-lbl\"] p{color:#041940}\n[data-bz-node^=\"bc-img\"]{margin:0}\n[data-bz-node=\"bc-media\"]{padding:0}\n[data-bz-node=\"bc-media\"] .bz-figure{margin:0}\n[data-bz-node=\"bc-media\"] img{width:100%;height:393px;object-fit:cover;display:block;border-radius:0}\n@media (max-width:900px){\n  [data-bz-node=\"bc\"]{padding:96px 24px 0}\n  [data-bz-node=\"bc-row\"]{grid-template-columns:1fr}\n  [data-bz-node=\"bc-media\"] img{height:auto;aspect-ratio:633/393}\n}\n@media (max-width:640px){\n  [data-bz-node=\"bc\"]{padding:64px 20px 0}\n  [data-bz-node=\"bc-h\"] h2{font-size:34px}\n}\n",
+  "props": [
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Section heading",
+      "default": "Service Special"
+    },
+    {
+      "key": "listHeading",
+      "type": "text",
+      "label": "List heading",
+      "default": "Contact a branch near you:"
+    },
+    {
+      "key": "branches",
+      "type": "list",
+      "label": "Branches",
+      "fields": [
+        {
+          "key": "address",
+          "type": "text",
+          "label": "Address"
+        },
+        {
+          "key": "label",
+          "type": "text",
+          "label": "Branch label"
+        },
+        {
+          "key": "phone",
+          "type": "text",
+          "label": "Phone"
+        },
+        {
+          "key": "phoneUrl",
+          "type": "url",
+          "label": "Phone link"
+        },
+        {
+          "key": "note",
+          "type": "text",
+          "label": "Note"
+        }
+      ]
+    },
+    {
+      "key": "image",
+      "type": "image",
+      "label": "Photo"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "bc",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card",
+        "anchor": "contact-a-branch"
+      },
+      "children": [
+        {
+          "id": "bc-h",
+          "type": "heading",
+          "props": {
+            "text": "{{heading}}",
+            "headingLevel": 2
+          }
+        },
+        {
+          "id": "bc-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "tablet",
+            "align": "stretch"
+          },
+          "children": [
+            {
+              "id": "bc-list",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "bc-lh",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{listHeading}}",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "bc-items",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "bc-item",
+                      "type": "column",
+                      "props": {
+                        "span": 12,
+                        "repeat": "branches"
+                      },
+                      "children": [
+                        {
+                          "id": "bc-addr",
+                          "type": "text",
+                          "props": {
+                            "text": "{{address}}",
+                            "width": "full"
+                          }
+                        },
+                        {
+                          "id": "bc-lbl",
+                          "type": "text",
+                          "props": {
+                            "text": "{{label}}",
+                            "width": "full"
+                          }
+                        },
+                        {
+                          "id": "bc-tel",
+                          "type": "buttons",
+                          "props": {
+                            "items": [
+                              {
+                                "label": "{{phone}}",
+                                "url": "{{phoneUrl}}",
+                                "style": "link"
+                              }
+                            ],
+                            "align": "left"
+                          }
+                        },
+                        {
+                          "id": "bc-note",
+                          "type": "text",
+                          "props": {
+                            "text": "{{note}}",
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "bc-media",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "bc-img",
+                  "type": "image",
+                  "props": {
+                    "image": "{{image}}",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
