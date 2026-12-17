@@ -228,6 +228,25 @@
     "pageType": "Other"
   },
   {
+    "slug": "finance",
+    "title": "Truck Financing: Apply Today & Payment Calculator",
+    "description": "Old River's finance department helps you finance your Volvo, Mack, Hino or Isuzu truck in Mississippi and Louisiana. Apply online and estimate your monthly payment.",
+    "path": "/finance",
+    "out": "finance/index.html",
+    "dir": "finance",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
     "slug": "parts-request",
     "title": "Parts Request",
     "description": "Request a truck part from Old River's parts department.",

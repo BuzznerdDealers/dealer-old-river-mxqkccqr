@@ -1,0 +1,262 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "fn-banner",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0
+      },
+      "children": [
+        {
+          "id": "fn-banner-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "fn-banner-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "fn-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Finance",
+                    "headingLevel": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "backgroundImage": "/images/finance-banner.webp",
+          "backgroundRepeat": "no-repeat",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center bottom",
+          "minHeight": "241px"
+        }
+      }
+    },
+    {
+      "id": "fn-crumb",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "fn-crumb-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "fn-crumb-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "fn-crumb-t",
+                  "type": "text",
+                  "props": {
+                    "text": "<nav aria-label=\"Breadcrumb\"><a href=\"/\">Home</a> / <span aria-current=\"page\">Finance</span></nav>",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fn-main",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "fn-main-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "fn-main-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "fn-h-dept",
+                  "type": "heading",
+                  "props": {
+                    "text": "Finance Department",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "fn-t-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "<strong>OLD RIVER</strong> sales department has established alliances with many of the most trusted and respected names in truck financing. Our F&I staff are professionals whose goal is to expedite your purchase and provide the finance and insurance options to build your business."
+                  }
+                },
+                {
+                  "id": "fn-t-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "If you’re considering financing your new Volvo, Mack, Hino, or Isuzu truck, you’re in good hands with our finance department. We offer services in and around the Jackson MS, Laurel/Hattiesburg MS, Baton Rouge LA, New Orleans LA, Lafayette LA and Lake Charles LA areas. Let us help you set up a financing plan that gets you the truck you want as soon as possible. Our friendly and professional staff can get you on the road to your destination in no time."
+                  }
+                },
+                {
+                  "id": "fn-t-contact",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "<strong>Contact Amanda Blough for all Finance needs, <a href=\"tel:+16016641410\">601.664.1410</a> or email <a href=\"mailto:amanda.blough@oldriver.com\">amanda.blough@oldriver.com</a>.</strong>"
+                  }
+                },
+                {
+                  "id": "fn-h-apply",
+                  "type": "heading",
+                  "props": {
+                    "text": "Apply Today",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "fn-t-3",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Our knowledgeable finance staff is here to make the process of purchasing your truck easy, so there’s no reason to put it off. To get a quote, apply now. Our staff will contact you about our available financing options. <a href=\"#form-finance-application\">APPLY NOW</a>"
+                  }
+                },
+                {
+                  "id": "fn-h-consent",
+                  "type": "heading",
+                  "props": {
+                    "text": "Statement of Consent",
+                    "headingLevel": 3
+                  }
+                },
+                {
+                  "id": "fn-t-4",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "I certify that the information provided by me is correct. I also understand that you will be checking with credit reporting agencies. I authorize an investigation of my credit and employment history and the release of information about my credit experience."
+                  }
+                },
+                {
+                  "id": "fn-t-5",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Please initial below to indicate that you have received a copy of our Privacy Notice and agree to all of the above."
+                  }
+                },
+                {
+                  "id": "fn-t-6",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "YOUR CREDIT APPLICATION IS GOING THROUGH A SECURE WEBSITE AND YOUR IDENTITY IS SAFE"
+                  }
+                },
+                {
+                  "id": "fn-form",
+                  "type": "form",
+                  "props": {
+                    "formId": "finance-application"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fn-calc",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "fn-calc-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "fn-calc-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "fn-h-calc",
+                  "type": "heading",
+                  "props": {
+                    "text": "Finance Calculator",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "fn-calc-w",
+                  "type": "finance-calculator",
+                  "props": {
+                    "price": 150000,
+                    "down": 50000,
+                    "tax": 10,
+                    "months": 60
+                  }
+                },
+                {
+                  "id": "fn-t-disc",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "*Please note that this payment calculator tool is provided only as a convenience in order to test payment scenarios and estimate possible payments. Old River is not liable for any damages or losses including special, incidental, punitive, indirect or consequential damages or monetary losses of any kind arising out of or in connection with the use of this calculator tool and any information derived from the results. Actual truck payments will be confirmed by Old River’s sales representatives and/or your chosen financing company once final price and terms are established. Please seek professional financial guidance as necessary."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "finance-calculator",
+  "label": "Finance calculator",
+  "description": "Payment estimator: price, down payment, sales tax, term and an optional interest rate. Results are calculated in the browser by the page script.",
+  "category": "basic",
+  "props": [
+    {
+      "key": "price",
+      "type": "number",
+      "label": "Starting vehicle price",
+      "default": 150000
+    },
+    {
+      "key": "down",
+      "type": "number",
+      "label": "Starting down payment",
+      "default": 50000
+    },
+    {
+      "key": "tax",
+      "type": "number",
+      "label": "Starting sales tax (%)",
+      "default": 10
+    },
+    {
+      "key": "months",
+      "type": "number",
+      "label": "Starting term (months)",
+      "default": 60
+    }
+  ],
+  "html": "<div class=\"fc\" data-fin-calc>\n<div class=\"fc__g\"><div class=\"fc__f\"><label for=\"fc-price\">Desired Vehicle Price:</label><input id=\"fc-price\" class=\"fc__n\" type=\"number\" inputmode=\"decimal\" min=\"0\" max=\"1000000\" step=\"1000\" value=\"{{price}}\" data-fc=\"price\" /><input class=\"fc__r\" type=\"range\" min=\"0\" max=\"1000000\" step=\"1000\" value=\"{{price}}\" data-fc-range=\"price\" aria-label=\"Desired vehicle price slider\" tabindex=\"-1\" /></div>\n<div class=\"fc__f\"><label for=\"fc-down\">Down Payment</label><input id=\"fc-down\" class=\"fc__n\" type=\"number\" inputmode=\"decimal\" min=\"0\" max=\"1000000\" step=\"500\" value=\"{{down}}\" data-fc=\"down\" /><input class=\"fc__r\" type=\"range\" min=\"0\" max=\"1000000\" step=\"500\" value=\"{{down}}\" data-fc-range=\"down\" aria-label=\"Down payment slider\" tabindex=\"-1\" /></div>\n<div class=\"fc__f\"><label for=\"fc-tax\">Sales Tax:</label><input id=\"fc-tax\" class=\"fc__n\" type=\"number\" inputmode=\"decimal\" min=\"0\" max=\"100\" step=\"0.01\" value=\"{{tax}}\" data-fc=\"tax\" /><input class=\"fc__r\" type=\"range\" min=\"0\" max=\"25\" step=\"0.25\" value=\"{{tax}}\" data-fc-range=\"tax\" aria-label=\"Sales tax slider\" tabindex=\"-1\" /></div>\n<div class=\"fc__f\"><label for=\"fc-months\">Amortization Period in Months</label><input id=\"fc-months\" class=\"fc__n\" type=\"number\" inputmode=\"numeric\" min=\"1\" max=\"360\" step=\"1\" value=\"{{months}}\" data-fc=\"months\" /><input class=\"fc__r\" type=\"range\" min=\"1\" max=\"120\" step=\"1\" value=\"{{months}}\" data-fc-range=\"months\" aria-label=\"Amortization period slider\" tabindex=\"-1\" /></div>\n<div class=\"fc__f\"><label for=\"fc-rate\">Interest Rate (APR %, optional)</label><input id=\"fc-rate\" class=\"fc__n\" type=\"number\" inputmode=\"decimal\" min=\"0\" max=\"100\" step=\"0.01\" value=\"0\" data-fc=\"rate\" /><input class=\"fc__r\" type=\"range\" min=\"0\" max=\"25\" step=\"0.25\" value=\"0\" data-fc-range=\"rate\" aria-label=\"Interest rate slider\" tabindex=\"-1\" /></div></div>\n<div class=\"fc__out\" role=\"status\" aria-live=\"polite\"><div><span class=\"fc__k\">Total Loan Amount</span><span class=\"fc__v\">$ <output data-fc-out=\"loan\">0</output></span></div><div><span class=\"fc__k\">Estimated Monthly Payment</span><span class=\"fc__v\">$ <output data-fc-out=\"payment\">0.00</output></span></div><div><span class=\"fc__k\">Total Principal Paid</span><span class=\"fc__v\">$ <output data-fc-out=\"principal\">0</output></span></div><div><span class=\"fc__k\">Interest Paid</span><span class=\"fc__v\">$ <output data-fc-out=\"interest\">0.00</output></span></div></div>\n</div>",
+  "css": ""
+}
