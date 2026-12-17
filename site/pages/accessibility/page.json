@@ -1,0 +1,155 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "ac-banner",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0
+      },
+      "children": [
+        {
+          "id": "ac-banner-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "ac-banner-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "ac-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Accessibility",
+                    "headingLevel": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "minHeight": "241px"
+        }
+      }
+    },
+    {
+      "id": "ac-crumb",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "ac-crumb-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "ac-crumb-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "ac-crumb-t",
+                  "type": "text",
+                  "props": {
+                    "text": "<nav aria-label=\"Breadcrumb\"><a href=\"/\">Home</a> / <span aria-current=\"page\">Accessibility</span></nav>",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac-main",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "ac-main-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "ac-main-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "ac-t-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "<strong>OLD RIVER</strong> is committed to ensuring our customers can readily access the products and services we provide, both in our physical locations and on our website. Our dealerships have voluntarily undertaken efforts to comply with the World Wide Web Consortium’s Web Content Accessibility Guidelines 2.0, Level AA (“WCAG2.0AA”), a set of guidelines adopted by a private group designed to maximize the accessibility of web content."
+                  }
+                },
+                {
+                  "id": "ac-t-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Please note that our website may link to, or interface with, third-party websites that we do not control. These third-party vendors may not have undertaken the efforts that <strong>OLD RIVER</strong> has to comply with WCAG standards. In order to maximize accessibility w2.0AA with our customers, we are working with our vendors to encourage them to comply voluntarily with these standards."
+                  }
+                },
+                {
+                  "id": "ac-t-3",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "As the law and accessibility standards continue to change, we strive to deliver the most update content online; please understand that our efforts to improve online accessibility are ongoing. We encourage you to report any accessibility issues you may encounter by contacting us at our <a href=\"/contact-us\">contact us</a> form."
+                  }
+                },
+                {
+                  "id": "ac-t-4",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We want to Thank You for your assistance in enhancing the accessibility of our website, and we look forward to serving you with your trucking needs."
+                  }
+                },
+                {
+                  "id": "ac-t-5",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "If you wish to report an accessibility issue, have any questions, or need assistance, please <a href=\"/contact-us\">contact us</a>."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
