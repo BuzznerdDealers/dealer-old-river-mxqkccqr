@@ -1,0 +1,828 @@
+{
+  "id": "finance-application",
+  "name": "Finance application",
+  "status": "live",
+  "surfaces": [
+    "page"
+  ],
+  "intent": "finance-application",
+  "submitLabel": "Submit",
+  "successMessage": "Thank you — your finance application has been received. A member of our finance team will contact you about your financing options.",
+  "consent": {
+    "enabled": false
+  },
+  "fields": [
+    {
+      "id": "fn-type",
+      "type": "dropdown",
+      "label": "Finance Type",
+      "required": true,
+      "width": "full",
+      "name": "financeType",
+      "placeholder": "Please Select",
+      "options": [
+        {
+          "value": "individual",
+          "label": "Individual"
+        },
+        {
+          "value": "business",
+          "label": "Business"
+        }
+      ]
+    },
+    {
+      "id": "fn-initials",
+      "type": "single_line",
+      "label": "Initial Here",
+      "required": true,
+      "width": "full",
+      "name": "initials"
+    },
+    {
+      "id": "fn-vehicle-type",
+      "type": "dropdown",
+      "label": "Type",
+      "required": true,
+      "width": "half",
+      "name": "vehicleType",
+      "placeholder": "Please Select",
+      "options": [
+        {
+          "value": "heavy-duty-truck",
+          "label": "Heavy Duty Truck"
+        },
+        {
+          "value": "medium-duty-truck",
+          "label": "Medium Duty Truck"
+        },
+        {
+          "value": "trailer",
+          "label": "Trailer"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "fn-condition",
+      "type": "dropdown",
+      "label": "Condition",
+      "required": true,
+      "width": "half",
+      "name": "condition",
+      "placeholder": "Select Condition",
+      "options": [
+        {
+          "value": "new",
+          "label": "New"
+        },
+        {
+          "value": "used",
+          "label": "Used"
+        }
+      ]
+    },
+    {
+      "id": "fn-year",
+      "type": "single_line",
+      "label": "Year",
+      "required": true,
+      "width": "half",
+      "name": "year"
+    },
+    {
+      "id": "fn-make",
+      "type": "single_line",
+      "label": "Make",
+      "required": true,
+      "width": "half",
+      "name": "make"
+    },
+    {
+      "id": "fn-model",
+      "type": "single_line",
+      "label": "Model",
+      "required": true,
+      "width": "half",
+      "name": "model"
+    },
+    {
+      "id": "fn-down-payment",
+      "type": "number",
+      "label": "Down Payment ($)",
+      "required": true,
+      "width": "half",
+      "name": "downPayment",
+      "placeholder": "$"
+    },
+    {
+      "id": "fn-first",
+      "type": "first_name",
+      "label": "First",
+      "required": true,
+      "width": "half",
+      "name": "firstName"
+    },
+    {
+      "id": "fn-middle",
+      "type": "single_line",
+      "label": "Middle",
+      "required": false,
+      "width": "half",
+      "name": "middleName"
+    },
+    {
+      "id": "fn-last",
+      "type": "last_name",
+      "label": "Last",
+      "required": true,
+      "width": "half",
+      "name": "lastName"
+    },
+    {
+      "id": "fn-license",
+      "type": "single_line",
+      "label": "Driver’s License",
+      "required": true,
+      "width": "half",
+      "name": "driversLicense"
+    },
+    {
+      "id": "fn-work-phone",
+      "type": "phone",
+      "label": "Work Phone",
+      "required": true,
+      "width": "half",
+      "name": "workPhone",
+      "placeholder": "(000) 000-0000"
+    },
+    {
+      "id": "fn-home-phone",
+      "type": "phone",
+      "label": "Residence Phone",
+      "required": false,
+      "width": "half",
+      "name": "homePhone",
+      "placeholder": "(000) 000-0000"
+    },
+    {
+      "id": "fn-email",
+      "type": "email",
+      "label": "Email",
+      "required": true,
+      "width": "half",
+      "name": "email"
+    },
+    {
+      "id": "fn-ssn",
+      "type": "single_line",
+      "label": "Social Security Number",
+      "required": true,
+      "width": "half",
+      "name": "ssn",
+      "placeholder": "xxx-xx-xxxx"
+    },
+    {
+      "id": "fn-gender",
+      "type": "dropdown",
+      "label": "Male / Female",
+      "required": true,
+      "width": "half",
+      "name": "gender",
+      "placeholder": "Please Select",
+      "options": [
+        {
+          "value": "male",
+          "label": "Male"
+        },
+        {
+          "value": "female",
+          "label": "Female"
+        }
+      ]
+    },
+    {
+      "id": "fn-dob",
+      "type": "date",
+      "label": "Date of Birth",
+      "required": true,
+      "width": "half",
+      "name": "dob"
+    },
+    {
+      "id": "fn-marital",
+      "type": "dropdown",
+      "label": "Marital Status",
+      "required": true,
+      "width": "half",
+      "name": "marital",
+      "placeholder": "Please Select",
+      "options": [
+        {
+          "value": "married",
+          "label": "Married"
+        },
+        {
+          "value": "single",
+          "label": "Single"
+        },
+        {
+          "value": "divorced",
+          "label": "Divorced"
+        },
+        {
+          "value": "separated",
+          "label": "Separated"
+        },
+        {
+          "value": "widowed",
+          "label": "Widowed"
+        }
+      ]
+    },
+    {
+      "id": "fn-addr-street",
+      "type": "single_line",
+      "label": "Street Address",
+      "required": true,
+      "width": "full",
+      "name": "addrStreet"
+    },
+    {
+      "id": "fn-addr-city",
+      "type": "single_line",
+      "label": "City",
+      "required": true,
+      "width": "half",
+      "name": "addrCity"
+    },
+    {
+      "id": "fn-addr-state",
+      "type": "single_line",
+      "label": "State / Province / Region",
+      "required": true,
+      "width": "half",
+      "name": "addrState"
+    },
+    {
+      "id": "fn-addr-zip",
+      "type": "single_line",
+      "label": "ZIP / Postal Code",
+      "required": true,
+      "width": "half",
+      "name": "addrZip"
+    },
+    {
+      "id": "fn-addr-country",
+      "type": "dropdown",
+      "label": "Country",
+      "required": false,
+      "width": "half",
+      "name": "addrCountry",
+      "placeholder": "Please Select",
+      "options": [
+        {
+          "value": "united-states",
+          "label": "United States"
+        },
+        {
+          "value": "canada",
+          "label": "Canada"
+        }
+      ]
+    },
+    {
+      "id": "fn-business-name",
+      "type": "single_line",
+      "label": "Business Name",
+      "required": false,
+      "width": "half",
+      "name": "businessName"
+    },
+    {
+      "id": "fn-business-address",
+      "type": "single_line",
+      "label": "Business Address",
+      "required": false,
+      "width": "half",
+      "name": "businessAddress"
+    },
+    {
+      "id": "fn-fed-id",
+      "type": "single_line",
+      "label": "Fed ID# for business",
+      "required": false,
+      "width": "half",
+      "name": "federalId"
+    },
+    {
+      "id": "fn-years-in-business",
+      "type": "single_line",
+      "label": "How Long in Business",
+      "required": false,
+      "width": "half",
+      "name": "yearsInBusiness"
+    },
+    {
+      "id": "fn-first-truck",
+      "type": "single_line",
+      "label": "Is this your first truck:",
+      "required": false,
+      "width": "half",
+      "name": "firstTruck"
+    },
+    {
+      "id": "fn-cdl",
+      "type": "single_line",
+      "label": "CDL:",
+      "required": false,
+      "width": "half",
+      "name": "cdl"
+    },
+    {
+      "id": "fn-fleet-trucks",
+      "type": "single_line",
+      "label": "Number of trucks in your fleet:",
+      "required": false,
+      "width": "half",
+      "name": "fleetTrucks"
+    },
+    {
+      "id": "fn-fleet-trailers",
+      "type": "single_line",
+      "label": "Number of trailers in your fleet:",
+      "required": false,
+      "width": "half",
+      "name": "fleetTrailers"
+    },
+    {
+      "id": "fn-housing",
+      "type": "dropdown",
+      "label": "Do you Rent or Own your home, or other?",
+      "required": true,
+      "width": "half",
+      "name": "housing",
+      "placeholder": "Please Select",
+      "options": [
+        {
+          "value": "rent",
+          "label": "Rent"
+        },
+        {
+          "value": "own",
+          "label": "Own"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "fn-landlord",
+      "type": "single_line",
+      "label": "Landlord / Mortgage Holder",
+      "required": false,
+      "width": "half",
+      "name": "landlord"
+    },
+    {
+      "id": "fn-rent-amount",
+      "type": "single_line",
+      "label": "Rent / Mortgage Monthly Amount",
+      "required": false,
+      "width": "half",
+      "name": "rentAmount"
+    },
+    {
+      "id": "fn-mortgage-balance",
+      "type": "single_line",
+      "label": "Mortgage Balance",
+      "required": false,
+      "width": "half",
+      "name": "mortgageBalance"
+    },
+    {
+      "id": "fn-res-years",
+      "type": "number",
+      "label": "Year",
+      "required": true,
+      "width": "half",
+      "name": "resYears",
+      "placeholder": "Year"
+    },
+    {
+      "id": "fn-res-months",
+      "type": "number",
+      "label": "Months",
+      "required": true,
+      "width": "half",
+      "name": "resMonths",
+      "placeholder": "Months"
+    },
+    {
+      "id": "fn-prev-street",
+      "type": "single_line",
+      "label": "Street Address",
+      "required": false,
+      "width": "full",
+      "name": "prevStreet"
+    },
+    {
+      "id": "fn-prev-city",
+      "type": "single_line",
+      "label": "City",
+      "required": false,
+      "width": "half",
+      "name": "prevCity"
+    },
+    {
+      "id": "fn-prev-state",
+      "type": "single_line",
+      "label": "State / Province / Region",
+      "required": false,
+      "width": "half",
+      "name": "prevState"
+    },
+    {
+      "id": "fn-prev-zip",
+      "type": "single_line",
+      "label": "ZIP / Postal Code",
+      "required": false,
+      "width": "half",
+      "name": "prevZip"
+    },
+    {
+      "id": "fn-prev-country",
+      "type": "dropdown",
+      "label": "Country",
+      "required": false,
+      "width": "half",
+      "name": "prevCountry",
+      "placeholder": "Please Select",
+      "options": [
+        {
+          "value": "united-states",
+          "label": "United States"
+        },
+        {
+          "value": "canada",
+          "label": "Canada"
+        }
+      ]
+    },
+    {
+      "id": "fn-prev-years",
+      "type": "number",
+      "label": "Year",
+      "required": false,
+      "width": "half",
+      "name": "prevYears",
+      "placeholder": "Year"
+    },
+    {
+      "id": "fn-prev-months",
+      "type": "number",
+      "label": "Months",
+      "required": false,
+      "width": "half",
+      "name": "prevMonths",
+      "placeholder": "Months"
+    },
+    {
+      "id": "fn-bank1",
+      "type": "single_line",
+      "label": "Name Of Bank",
+      "required": true,
+      "width": "half",
+      "name": "bank1"
+    },
+    {
+      "id": "fn-acct1",
+      "type": "single_line",
+      "label": "Account Types",
+      "required": true,
+      "width": "half",
+      "name": "acct1"
+    },
+    {
+      "id": "fn-bank2",
+      "type": "single_line",
+      "label": "Name Of Bank",
+      "required": true,
+      "width": "half",
+      "name": "bank2"
+    },
+    {
+      "id": "fn-acct2",
+      "type": "single_line",
+      "label": "Account Types",
+      "required": true,
+      "width": "half",
+      "name": "acct2"
+    },
+    {
+      "id": "fn-occupation",
+      "type": "single_line",
+      "label": "Occupation",
+      "required": true,
+      "width": "half",
+      "name": "occupation"
+    },
+    {
+      "id": "fn-employer",
+      "type": "single_line",
+      "label": "Employer Name",
+      "required": true,
+      "width": "half",
+      "name": "employer"
+    },
+    {
+      "id": "fn-emp-street",
+      "type": "single_line",
+      "label": "Street Address",
+      "required": true,
+      "width": "full",
+      "name": "empStreet"
+    },
+    {
+      "id": "fn-emp-city",
+      "type": "single_line",
+      "label": "City",
+      "required": true,
+      "width": "half",
+      "name": "empCity"
+    },
+    {
+      "id": "fn-emp-state",
+      "type": "single_line",
+      "label": "State / Province / Region",
+      "required": true,
+      "width": "half",
+      "name": "empState"
+    },
+    {
+      "id": "fn-emp-zip",
+      "type": "single_line",
+      "label": "ZIP / Postal Code",
+      "required": true,
+      "width": "half",
+      "name": "empZip"
+    },
+    {
+      "id": "fn-emp-country",
+      "type": "dropdown",
+      "label": "Country",
+      "required": false,
+      "width": "half",
+      "name": "empCountry",
+      "placeholder": "Please Select",
+      "options": [
+        {
+          "value": "united-states",
+          "label": "United States"
+        },
+        {
+          "value": "canada",
+          "label": "Canada"
+        }
+      ]
+    },
+    {
+      "id": "fn-emp-phone",
+      "type": "phone",
+      "label": "Employer Phone",
+      "required": true,
+      "width": "half",
+      "name": "empPhone",
+      "placeholder": "(000) 000-0000"
+    },
+    {
+      "id": "fn-salary",
+      "type": "number",
+      "label": "Salary (Annually Gross)",
+      "required": true,
+      "width": "half",
+      "name": "salary",
+      "placeholder": "$"
+    },
+    {
+      "id": "fn-emp-years",
+      "type": "number",
+      "label": "Years",
+      "required": true,
+      "width": "half",
+      "name": "empYears"
+    },
+    {
+      "id": "fn-emp-months",
+      "type": "number",
+      "label": "Months",
+      "required": true,
+      "width": "half",
+      "name": "empMonths"
+    },
+    {
+      "id": "fn-emp-type",
+      "type": "dropdown",
+      "label": "Type of Employment",
+      "required": true,
+      "width": "half",
+      "name": "empType",
+      "placeholder": "Please Select",
+      "options": [
+        {
+          "value": "full-time",
+          "label": "Full-Time"
+        },
+        {
+          "value": "part-time",
+          "label": "Part-Time"
+        },
+        {
+          "value": "self-employed",
+          "label": "Self-Employed"
+        },
+        {
+          "value": "retired",
+          "label": "Retired"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "id": "fn-other-income",
+      "type": "number",
+      "label": "Other Income",
+      "required": false,
+      "width": "half",
+      "name": "otherIncome",
+      "placeholder": "$"
+    },
+    {
+      "id": "fn-other-income-freq",
+      "type": "single_line",
+      "label": "Other Income Frequency",
+      "required": false,
+      "width": "full",
+      "name": "otherIncomeFreq"
+    },
+    {
+      "id": "fn-comments",
+      "type": "paragraph",
+      "label": "Please include any information that you feel may help us process your application.",
+      "required": false,
+      "width": "full",
+      "name": "comments"
+    },
+    {
+      "id": "fn-ref1-name",
+      "type": "single_line",
+      "label": "Name",
+      "required": false,
+      "width": "half",
+      "name": "ref1Name"
+    },
+    {
+      "id": "fn-ref1-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false,
+      "width": "half",
+      "name": "ref1Phone",
+      "placeholder": "(000) 000-0000"
+    },
+    {
+      "id": "fn-ref1-city",
+      "type": "single_line",
+      "label": "City",
+      "required": false,
+      "width": "half",
+      "name": "ref1City"
+    },
+    {
+      "id": "fn-ref1-state",
+      "type": "single_line",
+      "label": "State",
+      "required": false,
+      "width": "half",
+      "name": "ref1State"
+    },
+    {
+      "id": "fn-ref2-name",
+      "type": "single_line",
+      "label": "Name",
+      "required": false,
+      "width": "half",
+      "name": "ref2Name"
+    },
+    {
+      "id": "fn-ref2-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false,
+      "width": "half",
+      "name": "ref2Phone",
+      "placeholder": "(000) 000-0000"
+    },
+    {
+      "id": "fn-ref2-city",
+      "type": "single_line",
+      "label": "City",
+      "required": false,
+      "width": "half",
+      "name": "ref2City"
+    },
+    {
+      "id": "fn-ref2-state",
+      "type": "single_line",
+      "label": "State",
+      "required": false,
+      "width": "half",
+      "name": "ref2State"
+    },
+    {
+      "id": "fn-ref3-name",
+      "type": "single_line",
+      "label": "Name",
+      "required": false,
+      "width": "half",
+      "name": "ref3Name"
+    },
+    {
+      "id": "fn-ref3-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false,
+      "width": "half",
+      "name": "ref3Phone",
+      "placeholder": "(000) 000-0000"
+    },
+    {
+      "id": "fn-ref3-city",
+      "type": "single_line",
+      "label": "City",
+      "required": false,
+      "width": "half",
+      "name": "ref3City"
+    },
+    {
+      "id": "fn-ref3-state",
+      "type": "single_line",
+      "label": "State",
+      "required": false,
+      "width": "half",
+      "name": "ref3State"
+    },
+    {
+      "id": "fn-ref4-name",
+      "type": "single_line",
+      "label": "Name",
+      "required": false,
+      "width": "half",
+      "name": "ref4Name"
+    },
+    {
+      "id": "fn-ref4-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false,
+      "width": "half",
+      "name": "ref4Phone",
+      "placeholder": "(000) 000-0000"
+    },
+    {
+      "id": "fn-ref4-city",
+      "type": "single_line",
+      "label": "City",
+      "required": false,
+      "width": "half",
+      "name": "ref4City"
+    },
+    {
+      "id": "fn-ref4-state",
+      "type": "single_line",
+      "label": "State",
+      "required": false,
+      "width": "half",
+      "name": "ref4State"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "fn-default",
+      "name": "Default",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "sales-manager",
+      "scopeMode": "dynamic"
+    }
+  ]
+}
