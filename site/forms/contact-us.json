@@ -1,0 +1,126 @@
+{
+  "id": "contact-us",
+  "name": "Contact us",
+  "status": "live",
+  "surfaces": [
+    "page"
+  ],
+  "intent": "contact",
+  "submitLabel": "Submit",
+  "successMessage": "Thanks — your message has been sent. A member of our team will be in touch shortly.",
+  "consent": {
+    "enabled": false
+  },
+  "fields": [
+    {
+      "id": "ct-first",
+      "type": "first_name",
+      "label": "First",
+      "required": true,
+      "width": "half",
+      "placeholder": "First Name"
+    },
+    {
+      "id": "ct-last",
+      "type": "last_name",
+      "label": "Last",
+      "required": true,
+      "width": "half",
+      "placeholder": "Last Name"
+    },
+    {
+      "id": "ct-email",
+      "type": "email",
+      "label": "Email",
+      "required": true,
+      "width": "half",
+      "placeholder": "Email Address"
+    },
+    {
+      "id": "ct-phone",
+      "type": "phone",
+      "label": "Phone",
+      "required": false,
+      "width": "half",
+      "placeholder": "Phone Number"
+    },
+    {
+      "id": "ct-location",
+      "type": "dropdown",
+      "label": "Select Location",
+      "required": false,
+      "name": "location",
+      "placeholder": "Select Location",
+      "options": [
+        {
+          "value": "richland-heavy-duty",
+          "label": "Richland (Heavy Duty)"
+        },
+        {
+          "value": "richland-medium-duty",
+          "label": "Richland (Medium Duty)"
+        },
+        {
+          "value": "richland-body-shop",
+          "label": "Richland (Body Shop)"
+        },
+        {
+          "value": "st-rose",
+          "label": "St. Rose"
+        },
+        {
+          "value": "laurel",
+          "label": "Laurel"
+        },
+        {
+          "value": "baton-rouge",
+          "label": "Baton Rouge"
+        },
+        {
+          "value": "jennings-louisiana",
+          "label": "Jennings Louisiana"
+        }
+      ]
+    },
+    {
+      "id": "ct-trucks",
+      "type": "single_line",
+      "label": "How Many Trucks Do You Operate?",
+      "required": false,
+      "name": "trucksOperated",
+      "placeholder": "How Many Trucks Do You Operate?"
+    },
+    {
+      "id": "ct-message",
+      "type": "paragraph",
+      "label": "Comments/Questions",
+      "required": false,
+      "name": "message",
+      "placeholder": "Comments/Questions"
+    },
+    {
+      "id": "ct-news",
+      "type": "checkboxes",
+      "label": "Newsletter",
+      "required": false,
+      "name": "newsletter",
+      "options": [
+        {
+          "value": "yes",
+          "label": "Subscribe to Newsletter:"
+        }
+      ]
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ct-default",
+      "name": "Default",
+      "logic": "AND",
+      "rules": [],
+      "targetType": "role",
+      "roleId": "sales-manager",
+      "scopeMode": "dynamic"
+    }
+  ]
+}
