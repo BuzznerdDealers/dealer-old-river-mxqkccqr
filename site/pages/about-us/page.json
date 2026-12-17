@@ -1,0 +1,286 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "ab-banner",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0
+      },
+      "children": [
+        {
+          "id": "ab-banner-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "ab-banner-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "ab-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "About Us",
+                    "headingLevel": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "backgroundImage": "/images/about-banner.webp",
+          "backgroundRepeat": "repeat-x",
+          "backgroundSize": "auto",
+          "backgroundPosition": "left top",
+          "minHeight": "242px"
+        }
+      }
+    },
+    {
+      "id": "ab-crumb",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "ab-crumb-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "ab-crumb-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "ab-crumb-t",
+                  "type": "text",
+                  "props": {
+                    "text": "<nav aria-label=\"Breadcrumb\"><a href=\"/\">Home</a> / <span aria-current=\"page\">About Us</span></nav>",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab-story",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "ab-story-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "tablet",
+            "align": "start"
+          },
+          "children": [
+            {
+              "id": "ab-story-copy",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ab-h-story",
+                  "type": "heading",
+                  "props": {
+                    "text": "About Old River",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "ab-t-1",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "<strong>OLD RIVER</strong> had its humble beginning in August 1982 when 19 year old Lee White founded the company, selling wire rope and logging supplies in a barn on the family farm in Woodville, MS. Business grew rapidly and Old River Supply spread its logging supply operation across Louisiana and southern Mississippi."
+                  }
+                },
+                {
+                  "id": "ab-t-2",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "In 2001, Old River Supply branched out to open Old River Volvo, and quickly became Mississippi’s only full-line Volvo heavy truck dealer. Old River Volvo earned a reputation for treating every customer with honesty and integrity."
+                  }
+                },
+                {
+                  "id": "ab-t-3",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "From the beginning, the company’s slogan has been “We Work Harder,” and <strong>OLD RIVER</strong> has strived to put that slogan to work in every sale it made and service it provided."
+                  }
+                },
+                {
+                  "id": "ab-t-4",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Today, <strong>OLD RIVER</strong> has expanded beyond <a href=\"/showrooms/volvo\">Volvo</a> heavy duty trucks. We now sell <a href=\"/showrooms/mack\">Mack</a> heavy duty trucks, <a href=\"/showrooms/hino\">Hino</a> commercial trucks, <a href=\"/showrooms/isuzu\">Isuzu</a> commercial trucks, and <a href=\"/showrooms/clement\">Clement</a> and <a href=\"/showrooms/clement\">Globe</a>. Doing business under the name <strong>OLD RIVER COMPANIES</strong>, we are one of the fastest growing and most successful dealerships in the country. As Mississippi’s longest running Volvo dealer, Old River has shown what hard work can do."
+                  }
+                },
+                {
+                  "id": "ab-t-5",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "We continue our parts tradition by stocking more than <strong>$15 million</strong> of <a href=\"/showrooms/volvo\">Volvo</a>, <a href=\"/showrooms/mack\">Mack</a>, <a href=\"/showrooms/hino\">Hino</a>, and <a href=\"/showrooms/isuzu\">Isuzu</a> truck parts as well as <a href=\"/showrooms/clement\">Clement</a> and <a href=\"/showrooms/clement\">Globe</a> in our inventory and staffing some of the most experienced parts people in the business."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ab-story-img-c",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "ab-story-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/images/about-building-aerial.webp",
+                      "alt": "Aerial view of the Old River Volvo dealership building with a row of white Volvo tractors parked in front"
+                    },
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab-logo",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "ab-logo-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "ab-logo-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "ab-h-logo",
+                  "type": "heading",
+                  "props": {
+                    "text": "Our Logo",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "ab-t-logo",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "The tree in the <strong>OLD RIVER</strong> logo reminds us of our years in the logging supply business, and we continue to be known for the same customer service that got us started."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab-split",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "split-gallery",
+        "values": {
+          "heading": "Volvo, Mack, Hino, Isuzu Truck Sales & Service",
+          "paragraphs": [
+            {
+              "text": "Volvo and Mack heavy duty trucks are available in all sizes and colors. We carry a wide variety of Medium Duty Hino and Isuzu trucks as well."
+            },
+            {
+              "text": "OLD RIVER COMPANIES also provides warranty service on Volvo heavy duty trucks, Mack heavy duty trucks, Hino commercial trucks, Isuzu commercial trucks as well as Cummins engines, Eaton, Fuller, Globe, and Clement aluminum trailers."
+            },
+            {
+              "text": "Our technicians average 10 years experience and are factory trained and certified."
+            },
+            {
+              "text": "Come by for a visit and see how “We Work Harder” can really do for you!"
+            }
+          ],
+          "galleryHeading": "Our Images",
+          "slides": [
+            {
+              "image": {
+                "src": "/images/about-gallery-volvo.webp",
+                "alt": "Cream Volvo heavy duty tractor at dusk beside a blue Volvo tractor outside an Old River dealership"
+              }
+            },
+            {
+              "image": {
+                "src": "/images/service-canopy.webp",
+                "alt": "Old River service lanes under the Service canopy, with trucks parked beyond"
+              }
+            },
+            {
+              "image": {
+                "src": "/images/hero-mack.webp",
+                "alt": "Gray Mack heavy duty truck parked beside a cornfield"
+              }
+            },
+            {
+              "image": {
+                "src": "/images/about-building-aerial.webp",
+                "alt": "Aerial view of the Old River Volvo dealership building with a row of white Volvo tractors parked in front"
+              }
+            }
+          ],
+          "closing": "<strong>OLD RIVER</strong> is an authorized <strong>Volvo</strong>, <strong>Mack</strong>, <strong>Hino</strong>, and <strong>Isuzu</strong> dealership carrying <strong>Clement</strong> and <strong>Globe</strong> serving Mississippi and Louisiana with 6 locations in those areas. We are proud to carry a large selection of new and pre-owned trucks and trailers in our inventory. When you are ready to invest in a new <a href=\"/store/inventory\">truck or trailer</a>, our friendly and knowledgeable <em>sales</em>, <em>financing</em>, <em>service</em>, and <em>parts</em> departments are prepared to make sure your experience is outstanding, from assisting while you’re making your choice to ongoing maintenance and/or customization. We value the opportunity to create a long-term relationship with our customers, and we do that by giving you the best customer service available."
+        }
+      }
+    }
+  ]
+}
