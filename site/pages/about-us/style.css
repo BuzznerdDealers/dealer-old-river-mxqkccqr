@@ -1,0 +1,53 @@
+/* ───────── About Us page ───────── */
+[data-bz-node="ab-banner"]{min-height:242px;background-color:#101c3c;display:flex;align-items:center;padding:0 87px;box-sizing:border-box}
+[data-bz-node="ab-banner-row"],[data-bz-node="ab-crumb-row"],[data-bz-node="ab-main-row"]{grid-template-columns:1fr;width:100%}
+[data-bz-node="ab-banner-row"]>.bz-col,[data-bz-node="ab-crumb-row"]>.bz-col,[data-bz-node="ab-main-row"]>.bz-col{grid-column:auto;min-width:0}
+[data-bz-node="ab-h"] h1{font-size:48px;line-height:1;color:#fff;margin:0;letter-spacing:-.04em}
+[data-bz-node="ab-crumb"]{padding:18px 87px 0;height:55px;box-sizing:border-box}
+[data-bz-node="ab-crumb-t"] p{font:500 12.5px/1.4 var(--font-body);color:#041940;margin:0}
+[data-bz-node="ab-crumb-t"] a{color:#0a3f9f;text-decoration:none}
+[data-bz-node="ab-crumb-t"] a:hover{text-decoration:underline}
+[data-bz-node="ab-crumb-t"] span{font-weight:600}
+[data-bz-node="ab-story"]{padding:81px 87px 0;box-sizing:border-box;background:#fff}
+[data-bz-node="ab-story-row"]{grid-template-columns:627px 615px;column-gap:15px;align-items:start}
+[data-bz-node="ab-story-row"]>.bz-col{grid-column:auto;min-width:0}
+[data-bz-node="ab-story-img-c"]{padding-top:72px}
+[data-bz-node="ab-story-img-c"] .bz-figure{margin:0}
+[data-bz-node="ab-story-img-c"] img{width:100%;height:auto;display:block;border-radius:0}
+[data-bz-node="ab-logo"]{padding:81px 87px 0;box-sizing:border-box;background:#fff}
+[data-bz-node="ab-logo-row"],[data-bz-node="ab-crumb-row"],[data-bz-node="ab-banner-row"]{grid-template-columns:1fr}
+[data-bz-node="ab-logo-row"]>.bz-col{grid-column:auto;min-width:0}
+
+/* headings */
+[data-bz-node="ab-h-story"] h2{font-size:39px;line-height:1.02;color:#0a3f9f;margin:0}
+[data-bz-node="ab-h-story"]{margin:0 0 20px}
+[data-bz-node="ab-h-logo"] h2{font-size:31px;line-height:1.05;color:#0a3f9f;margin:0}
+[data-bz-node="ab-h-logo"]{margin:0 0 18px}
+
+/* body copy */
+[data-bz-node^="ab-t-"] p{font:400 15.2px/22.6px var(--font-body);color:#041940;margin:0}
+[data-bz-node^="ab-t-"]{margin:0 0 18px}
+[data-bz-node^="ab-t-"] strong{font-weight:700}
+[data-bz-node^="ab-t-"] a{color:#041940;font-weight:700;text-decoration:underline}
+[data-bz-node^="ab-t-"] a:hover{color:#0a3f9f}
+[data-bz-node="ab-t-4"]{margin-bottom:57px}
+[data-bz-node="ab-t-logo"]{margin:0}
+
+@media (max-width:1100px){
+  [data-bz-node="ab-banner"],[data-bz-node="ab-crumb"]{padding-left:32px;padding-right:32px}
+  [data-bz-node="ab-story"]{padding:56px 32px 0}
+  [data-bz-node="ab-story-row"]{grid-template-columns:1fr;row-gap:28px}
+  [data-bz-node="ab-story-img-c"]{padding-top:0}
+  [data-bz-node="ab-t-4"]{margin-bottom:36px}
+  [data-bz-node="ab-logo"]{padding:56px 32px 0}
+}
+@media (max-width:640px){
+  [data-bz-node="ab-banner"]{min-height:160px;padding:0 20px;background-size:auto 100%}
+  [data-bz-node="ab-crumb"]{padding:16px 20px 0;height:auto;min-height:48px}
+  [data-bz-node="ab-h"] h1{font-size:40px}
+  [data-bz-node="ab-story"]{padding:40px 20px 0}
+  [data-bz-node="ab-h-story"] h2{font-size:32px}
+  [data-bz-node="ab-h-logo"] h2{font-size:28px}
+  [data-bz-node="ab-t-4"]{margin-bottom:24px}
+  [data-bz-node="ab-logo"]{padding:44px 20px 0}
+}

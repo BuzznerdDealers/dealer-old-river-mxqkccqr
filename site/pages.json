@@ -133,6 +133,25 @@
     "pageType": "Other"
   },
   {
+    "slug": "about-us",
+    "title": "About Us: Mississippi Truck Dealer Since 1982",
+    "description": "Old River began in 1982 when Lee White sold wire rope and logging supplies from a barn in Woodville, MS. Today it sells and services Volvo, Mack, Hino and Isuzu trucks.",
+    "path": "/about-us",
+    "out": "about-us/index.html",
+    "dir": "about-us",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
     "slug": "parts-request",
     "title": "Parts Request",
     "description": "Request a truck part from Old River's parts department.",

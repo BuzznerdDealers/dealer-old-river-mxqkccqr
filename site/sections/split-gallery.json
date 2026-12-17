@@ -1,0 +1,270 @@
+{
+  "version": 2,
+  "id": "split-gallery",
+  "name": "Text beside photo gallery",
+  "css": "/* Text beside photo gallery (About Us) */\n[data-bz-node=\"sg\"]{padding:48px 87px 111px;box-sizing:border-box;background:#fff url(/icons/tree-watermark-fir.svg) no-repeat left 195px top 181px/417px 612px}\n[data-bz-node=\"sg-row\"]{grid-template-columns:633px 633px;gap:0;align-items:start}\n[data-bz-node=\"sg-row\"]>.bz-col{grid-column:auto;min-width:0}\n[data-bz-node=\"sg-left\"]{padding-right:58px;box-sizing:border-box}\n[data-bz-node=\"sg-lh\"] h2,[data-bz-node=\"sg-rh\"] h2{font-size:31px;line-height:1.05;color:#0a3f9f;margin:0}\n[data-bz-node=\"sg-lh\"],[data-bz-node=\"sg-rh\"]{margin:0 0 23px}\n[data-bz-node=\"sg-paras\"]{grid-template-columns:1fr}\n[data-bz-node=\"sg-paras\"]>.bz-col{grid-column:auto;min-width:0}\n[data-bz-node^=\"sg-p-\"]{margin:0 0 56px}\n[data-bz-node^=\"sg-p-\"] p{font:400 15.2px/22.6px var(--font-body);color:#041940;margin:0}\n[data-bz-node=\"sg-right\"]{position:relative}\n[data-bz-node=\"sg-slides\"]{display:block}\n[data-bz-node=\"sg-slides\"]>.bz-col{grid-column:auto}\n[data-bz-node^=\"sg-img\"]{margin:0}\n[data-bz-node^=\"sg-img\"] .bz-figure{margin:0}\n[data-bz-node^=\"sg-img\"] img{width:100%;height:419px;object-fit:cover;display:block;border-radius:0}\n[data-bz-node=\"sg-slides\"]>.bz-col:not([hidden]){animation:sgFade .5s ease both}\n@keyframes sgFade{from{opacity:.35}to{opacity:1}}\n@media (prefers-reduced-motion:reduce){[data-bz-node=\"sg-slides\"]>.bz-col:not([hidden]){animation:none}}\n/* Previous / next arrows sit on the photo's edges. */\n[data-bz-node=\"sg-nav\"]{position:absolute;left:0;right:0;top:238px;display:flex;justify-content:space-between;pointer-events:none;padding:0 10px;box-sizing:border-box;z-index:2}\n[data-bz-node=\"sg-nav\"]>.bz-col{grid-column:auto;width:auto}\n[data-bz-node=\"sg-prev\"] .bz-btns,[data-bz-node=\"sg-next\"] .bz-btns{margin:0}\n[data-bz-node=\"sg-prev\"] .bz-btn,[data-bz-node=\"sg-next\"] .bz-btn{pointer-events:auto;width:34px;height:34px;min-height:34px;padding:0;border-radius:50%;background:rgba(4,25,64,.55);border:0;color:transparent;font-size:0;position:relative;transition:background .2s}\n[data-bz-node=\"sg-prev\"] .bz-btn:hover,[data-bz-node=\"sg-next\"] .bz-btn:hover{background:rgba(10,63,159,.9)}\n[data-bz-node=\"sg-prev\"] .bz-btn::after,[data-bz-node=\"sg-next\"] .bz-btn::after{content:\"\";position:absolute;top:50%;left:50%;width:9px;height:9px;border:solid #fff;border-width:0 0 2px 2px}\n[data-bz-node=\"sg-prev\"] .bz-btn::after{transform:translate(-30%,-50%) rotate(45deg)}\n[data-bz-node=\"sg-next\"] .bz-btn::after{transform:translate(-70%,-50%) rotate(225deg)}\nbody [data-bz-node=\"sg-prev\"] .bz-btn:focus-visible,body [data-bz-node=\"sg-next\"] .bz-btn:focus-visible,body [data-bz-node=\"sg-dots\"] .bz-dot:focus-visible{outline:3px solid #ffbf47;outline-offset:3px}\n/* One thumbnail per photo, drawn on the generated dot buttons. */\n[data-bz-node=\"sg-dots-row\"]{margin-top:10px;grid-template-columns:minmax(0,1fr)}\n[data-bz-node=\"sg-dots-row\"]>.bz-col{grid-column:auto}\n[data-bz-node=\"sg-dots\"]{display:flex;gap:8.6px;flex-wrap:wrap}\n[data-bz-node=\"sg-dots\"] .bz-dot{width:120px;height:51px;border:0;border-radius:0;padding:0;cursor:pointer;background:#c3c7d0 center/cover no-repeat;opacity:.85;transition:opacity .2s}\n[data-bz-node=\"sg-dots\"] .bz-dot:hover{opacity:1}\n[data-bz-node=\"sg-dots\"] .bz-dot[aria-current=\"true\"]{opacity:1;box-shadow:0 0 0 2px #fff,0 0 0 4px #0a3f9f}\n[data-bz-node=\"sg-dots\"] .bz-dot:nth-child(1){background-image:url(/images/about-gallery-volvo.webp)}\n[data-bz-node=\"sg-dots\"] .bz-dot:nth-child(2){background-image:url(/images/service-canopy.webp)}\n[data-bz-node=\"sg-dots\"] .bz-dot:nth-child(3){background-image:url(/images/hero-mack.webp)}\n[data-bz-node=\"sg-dots\"] .bz-dot:nth-child(4){background-image:url(/images/about-building-aerial.webp)}\n[data-bz-node=\"sg-closing-row\"]{margin-top:57px;grid-template-columns:1fr}\n[data-bz-node=\"sg-closing-row\"]>.bz-col{grid-column:auto;min-width:0}\n[data-bz-node=\"sg-closing-col\"]{padding:0 16px 0 9px}\n[data-bz-node=\"sg-closing\"] p{font:400 15.2px/22.6px var(--font-body);color:#041940;margin:0}\n[data-bz-node=\"sg-closing\"] a{color:#0a3f9f;text-decoration:underline}\n@media (max-width:1100px){\n  [data-bz-node=\"sg\"]{padding:48px 32px 72px;background-image:none}\n  [data-bz-node=\"sg-row\"]{grid-template-columns:1fr;row-gap:36px}\n  [data-bz-node=\"sg-left\"]{padding-right:0}\n  [data-bz-node^=\"sg-p-\"]{margin-bottom:28px}\n  [data-bz-node^=\"sg-img\"] img{height:auto;aspect-ratio:633/419}\n  [data-bz-node=\"sg-nav\"]{top:calc(50% - 40px)}\n  [data-bz-node=\"sg-closing-row\"]{margin-top:40px}\n  [data-bz-node=\"sg-closing-col\"]{padding:0}\n}\n@media (max-width:640px){\n  [data-bz-node=\"sg\"]{padding:40px 20px 56px}\n  [data-bz-node=\"sg-lh\"] h2,[data-bz-node=\"sg-rh\"] h2{font-size:26px}\n  [data-bz-node=\"sg-dots\"]{gap:6px}\n  [data-bz-node=\"sg-dots\"] .bz-dot{width:calc(25% - 5px);height:auto;aspect-ratio:120/51}\n}\n",
+  "props": [
+    {
+      "key": "heading",
+      "type": "text",
+      "label": "Text heading",
+      "default": "Volvo, Mack, Hino, Isuzu Truck Sales & Service"
+    },
+    {
+      "key": "paragraphs",
+      "type": "list",
+      "label": "Paragraphs",
+      "fields": [
+        {
+          "key": "text",
+          "type": "richtext",
+          "label": "Text"
+        }
+      ]
+    },
+    {
+      "key": "galleryHeading",
+      "type": "text",
+      "label": "Gallery heading",
+      "default": "Our Images"
+    },
+    {
+      "key": "slides",
+      "type": "list",
+      "label": "Gallery photos",
+      "fields": [
+        {
+          "key": "image",
+          "type": "image",
+          "label": "Photo"
+        }
+      ]
+    },
+    {
+      "key": "closing",
+      "type": "richtext",
+      "label": "Closing paragraph"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "sg",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "sg-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "tablet",
+            "align": "start"
+          },
+          "children": [
+            {
+              "id": "sg-left",
+              "type": "column",
+              "props": {
+                "span": 6
+              },
+              "children": [
+                {
+                  "id": "sg-lh",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{heading}}",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "sg-paras",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "sg-para",
+                      "type": "column",
+                      "props": {
+                        "span": 12,
+                        "repeat": "paragraphs"
+                      },
+                      "children": [
+                        {
+                          "id": "sg-p",
+                          "type": "text",
+                          "props": {
+                            "width": "full",
+                            "text": "{{text}}"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sg-right",
+              "type": "column",
+              "props": {
+                "span": 6,
+                "behaviour": "rotator"
+              },
+              "children": [
+                {
+                  "id": "sg-rh",
+                  "type": "heading",
+                  "props": {
+                    "text": "{{galleryHeading}}",
+                    "headingLevel": 2,
+                    "anchor": "our-images"
+                  }
+                },
+                {
+                  "id": "sg-slides",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "sg-slide",
+                      "type": "column",
+                      "props": {
+                        "span": 12,
+                        "part": "slide",
+                        "repeat": "slides"
+                      },
+                      "children": [
+                        {
+                          "id": "sg-img",
+                          "type": "image",
+                          "props": {
+                            "image": "{{image}}",
+                            "width": "full"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "sg-nav",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "sg-prev",
+                      "type": "column",
+                      "props": {
+                        "span": 6,
+                        "part": "prev"
+                      },
+                      "children": [
+                        {
+                          "id": "sg-prev-btn",
+                          "type": "buttons",
+                          "props": {
+                            "items": [
+                              {
+                                "label": "Previous photo",
+                                "url": "#our-images",
+                                "style": "secondary"
+                              }
+                            ],
+                            "align": "left"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sg-next",
+                      "type": "column",
+                      "props": {
+                        "span": 6,
+                        "part": "next"
+                      },
+                      "children": [
+                        {
+                          "id": "sg-next-btn",
+                          "type": "buttons",
+                          "props": {
+                            "items": [
+                              {
+                                "label": "Next photo",
+                                "url": "#our-images",
+                                "style": "secondary"
+                              }
+                            ],
+                            "align": "left"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "sg-dots-row",
+                  "type": "row",
+                  "props": {
+                    "gap": 0,
+                    "stackOn": "never"
+                  },
+                  "children": [
+                    {
+                      "id": "sg-dots",
+                      "type": "column",
+                      "props": {
+                        "span": 12,
+                        "part": "dots"
+                      },
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sg-closing-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "sg-closing-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "sg-closing",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "{{closing}}"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
