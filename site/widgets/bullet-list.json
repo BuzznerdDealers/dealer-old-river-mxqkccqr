@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "bullet-list",
+  "label": "Bullet list",
+  "description": "A plain bulleted list. One line of text per item. Use it for policy lists and requirements.",
+  "category": "basic",
+  "props": [
+    {
+      "key": "items",
+      "type": "list",
+      "label": "Items",
+      "fields": [
+        {
+          "key": "text",
+          "type": "text",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "html": "<ul class=\"bl\">{{#each items}}<li>{{text}}</li>{{/each}}</ul>",
+  "css": ".bl{list-style:none;margin:0;padding:0}.bl li{position:relative;margin:0;padding:0 0 0 23px;font:400 15.6px/27px var(--font-body);color:#041940}.bl li::before{content:\"\";position:absolute;left:5px;top:12px;width:6px;height:6px;border-radius:50%;background:#041940}"
+}
