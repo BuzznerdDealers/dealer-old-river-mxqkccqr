@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "id": "check-list",
+  "label": "Check list",
+  "description": "A plain list with a » marker, for features, equipment and requirements. One line of text per item.",
+  "category": "basic",
+  "props": [
+    {
+      "key": "items",
+      "type": "list",
+      "label": "Items",
+      "fields": [
+        {
+          "key": "text",
+          "type": "text",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "html": "<ul class=\"cl\">{{#each items}}<li>{{text}}</li>{{/each}}</ul>",
+  "css": ".cl{list-style:none;margin:0;padding:0}.cl li{position:relative;margin:0 0 4.4px;padding:0 0 0 33px;font:400 14.8px/22.8px var(--font-body);color:#041940}.cl li::before{content:\"\\00bb\";position:absolute;left:0;top:50%;transform:translateY(-50%);font:800 32px/1 var(--font-body);color:#041940}"
+}

@@ -61,5 +61,23 @@
     "intent": "feedback",
     "newTab": false,
     "active": true
+  },
+  {
+    "id": "request-rental",
+    "label": "Request Rental",
+    "url": "#lease-request",
+    "style": "primary",
+    "intent": "request-rental",
+    "newTab": false,
+    "active": true
+  },
+  {
+    "id": "request-a-quote",
+    "label": "Request a Quote",
+    "url": "#lease-request",
+    "style": "primary",
+    "intent": "request-a-quote",
+    "newTab": false,
+    "active": true
   }
 ]

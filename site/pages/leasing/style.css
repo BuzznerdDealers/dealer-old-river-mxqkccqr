@@ -1,0 +1,159 @@
+/* ───────── Leasing page ───────── */
+[data-bz-node="lp-banner"]{min-height:242px;background-color:#101c3c;display:flex;align-items:center;padding:0 87px;box-sizing:border-box}
+[data-bz-node="lp-banner-row"],[data-bz-node="lp-crumb-row"],[data-bz-node="lp-main-row"]{grid-template-columns:1fr;width:100%}
+[data-bz-node="lp-banner-row"]>.bz-col,[data-bz-node="lp-crumb-row"]>.bz-col,[data-bz-node="lp-main-row"]>.bz-col{grid-column:auto;min-width:0}
+[data-bz-node="lp-h"] h1{font-size:48px;line-height:1;color:#fff;margin:0;letter-spacing:-.04em}
+[data-bz-node="lp-crumb"]{padding:18px 87px 0;height:55px;box-sizing:border-box}
+[data-bz-node="lp-crumb-t"] p{font:500 12.5px/1.4 var(--font-body);color:#041940;margin:0}
+[data-bz-node="lp-crumb-t"] a{color:#0a3f9f;text-decoration:none}
+[data-bz-node="lp-crumb-t"] a:hover{text-decoration:underline}
+[data-bz-node="lp-crumb-t"] span{font-weight:600}
+
+[data-bz-node="lp-main"]{padding:80px 87px 0;box-sizing:border-box;background:#fff url(/icons/tree-watermark-tall.svg) no-repeat left 969px top 120px/335px 708px}
+
+/* headings */
+[data-bz-node^="lp-h-"] h2{font-size:39px;line-height:1.02;color:#0a3f9f;margin:0}
+[data-bz-node^="lp-h3-"] h3{font-size:31px;line-height:1.05;color:#0a3f9f;margin:0}
+[data-bz-node^="lp-h-"]{margin:0 0 20px}
+[data-bz-node^="lp-h3-"]{margin:0 0 18px}
+
+/* body copy */
+[data-bz-node^="lp-t-"] p{font:400 15.2px/22.6px var(--font-body);color:#041940;margin:0}
+[data-bz-node^="lp-t-"]{margin:0 0 18px}
+[data-bz-node^="lp-t-"] strong{font-weight:700}
+[data-bz-node^="lp-t-"] a{color:#0a3f9f;text-decoration:none}
+[data-bz-node^="lp-t-"] a:hover{text-decoration:underline}
+[data-bz-node="lp-t-caps"] p{text-transform:uppercase}
+
+/* Mississippi / Louisiana cards */
+[data-bz-node="lp-cards"]{grid-template-columns:403px 403px 1fr;gap:19px;margin:30px 0 0;align-items:stretch}
+[data-bz-node="lp-cards"]>.bz-col{grid-column:auto;min-width:0;background:#041940;color:#fff;height:200px;padding:33px 20px 0;box-sizing:border-box;text-align:center}
+[data-bz-node^="lp-card-h"] h3{font-size:26px;line-height:1;color:#fff;margin:0}
+[data-bz-node^="lp-card-h"]{margin:0 0 19px}
+[data-bz-node^="lp-card-t"] p{font:400 15.2px/22.4px var(--font-body);color:#fff;margin:0;text-align:center}
+[data-bz-node^="lp-card-t"] a{color:#fff;text-decoration:none}
+[data-bz-node^="lp-card-t"] a:hover{text-decoration:underline}
+
+/* system logos */
+[data-bz-node="lp-logos"]{grid-template-columns:547px 1fr;gap:0;margin:66px 0 0;align-items:start}
+[data-bz-node="lp-logos"]>.bz-col{grid-column:auto;min-width:0}
+[data-bz-node="lp-logo-mack-c"]{padding:0 0 0 51px}
+[data-bz-node="lp-logo-mack-c"] .bz-figure,[data-bz-node="lp-logo-volvo-c"] .bz-figure{margin:0}
+[data-bz-node="lp-logo-mack-c"] img{width:318px;height:auto;display:block;border-radius:0}
+[data-bz-node="lp-logo-volvo-c"]{padding-top:9px}
+[data-bz-node="lp-logo-volvo-c"] img{width:167px;height:auto;display:block;border-radius:0}
+
+/* Why leasing + equipment panel */
+[data-bz-node="lp-why-row"]{grid-template-columns:1fr 379px;gap:74px;margin:56px 0 0;align-items:stretch}
+[data-bz-node="lp-why-row"]>.bz-col{grid-column:auto;min-width:0}
+[data-bz-node="lp-why-panel"]{background:#efefef;padding:0 28px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}
+[data-bz-node="lp-why-panel"] [data-bz-node="lp-h-equip"]{margin:0 0 20px}
+[data-bz-node^="lp-btn"]{margin:0}
+[data-bz-node="lp-btn-quote"]{margin-top:20px}
+[data-bz-node="lp-btn-rental"]{margin-top:20px}
+
+/* two-column bands: text left, logo / photo right */
+[data-bz-node="lp-road-row"]{grid-template-columns:1fr 403px;gap:0;margin:0;align-items:start}
+[data-bz-node="lp-eld-row"]{grid-template-columns:1fr 480px;gap:0;margin:0;align-items:start}
+[data-bz-node="lp-road-row"]>.bz-col,[data-bz-node="lp-eld-row"]>.bz-col{grid-column:auto;min-width:0}
+[data-bz-node="lp-road-img-c"]{padding:0 0 0 0;margin-left:-50px}
+[data-bz-node="lp-road-img-c"] img{width:403px;max-width:100%;height:auto;display:block;border-radius:0}
+[data-bz-node="lp-eld-img-c"] img{width:480px;max-width:100%;height:auto;aspect-ratio:480/323;object-fit:cover;display:block;border-radius:0}
+[data-bz-node="lp-road-img-c"] .bz-figure,[data-bz-node="lp-eld-img-c"] .bz-figure{margin:0}
+
+/* section spacing, set per block so each gap can be read against the design */
+[data-bz-node="lp-h-road"]{margin-top:0}
+
+/* ── Lease request form ── */
+[data-bz-node="lp-h-lease"]{margin:0 0 24px}
+[data-bz-node="lp-form"] .bz-form{background:none;border:0;border-radius:0;padding:0;max-width:none;gap:9px 26px;color:#041940;position:relative}
+[data-bz-node="lp-form"] .bz-form__t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+[data-bz-node="lp-form"] .bz-field{gap:6px}
+[data-bz-node="lp-form"] .bz-field--half{flex:1 1 calc(50% - 13px);min-width:0}
+[data-bz-node="lp-form"] .bz-label{font:600 13.5px/16px var(--font-body);color:#041940}
+[data-bz-node="lp-form"] .bz-req{display:none}
+[data-bz-node="lp-form"] [data-bz-field="ls-email"] .bz-req{display:inline;font-size:0}
+[data-bz-node="lp-form"] [data-bz-field="ls-email"] .bz-req::after{content:"(Required)";font:italic 400 10px/1 var(--font-body);color:#b9471b;margin-left:1px}
+[data-bz-node="lp-form"] .bz-input{font:400 13px/1.2 var(--font-body);color:#041940;background:#fff;border:1px solid #c4c4c4;border-radius:2px;height:38px;min-height:38px;padding:0 10px;box-sizing:border-box;width:100%;box-shadow:inset 0 1px 1px rgba(0,0,0,.06)}
+[data-bz-node="lp-form"] .bz-input::placeholder{color:#757575;opacity:1}
+[data-bz-node="lp-form"] textarea.bz-input{height:272px;min-height:0;padding:10px;resize:vertical}
+[data-bz-node="lp-form"] select.bz-input{font-size:12px}
+/* First / Last captions sit under their boxes; "Name" and "Address" are group headings above them */
+[data-bz-node="lp-form"] [data-bz-field="ls-first"],[data-bz-node="lp-form"] [data-bz-field="ls-last"]{flex-direction:column-reverse;justify-content:flex-end;position:relative;margin-top:28px}
+[data-bz-node="lp-form"] [data-bz-field="ls-street"]{position:relative;margin-top:34px}
+[data-bz-node="lp-form"] [data-bz-field="ls-first"]::before,[data-bz-node="lp-form"] [data-bz-field="ls-street"]::before{position:absolute;left:0;top:-30px;height:20px;box-sizing:border-box;border-bottom:1px solid #e8e8e8;font:600 13.5px/16px var(--font-body);color:#041940;pointer-events:none}
+[data-bz-node="lp-form"] [data-bz-field="ls-first"]::before{content:"Name";width:calc(200% + 26px)}
+[data-bz-node="lp-form"] [data-bz-field="ls-street"]::before{content:"Address";width:100%}
+[data-bz-node="lp-form"] [data-bz-field="ls-first"]::after,[data-bz-node="lp-form"] [data-bz-field="ls-street"]::after{position:absolute;top:-30px;font:italic 400 10px/16px var(--font-body);color:#b9471b;content:"(Required)";pointer-events:none}
+[data-bz-node="lp-form"] [data-bz-field="ls-first"]::after{left:38px}
+[data-bz-node="lp-form"] [data-bz-field="ls-street"]::after{left:52px}
+/* the newsletter opt-in: caption only, box on the left */
+[data-bz-node="lp-form"] [data-bz-field="ls-news"] .bz-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+[data-bz-node="lp-form"] [data-bz-field="ls-news"] .bz-choice{display:flex;align-items:center;gap:6px;font:600 13px/16px var(--font-body);color:#041940}
+[data-bz-node="lp-form"] [data-bz-field="ls-news"] input[type=checkbox]{width:13px;height:13px;margin:0}
+[data-bz-node="lp-form"] .bz-btn--primary{flex:0 0 auto;width:54px;min-width:0;min-height:35px;height:35px;padding:0;background:#0a3f9f;color:#fff;border-radius:0;font:500 14px/1 var(--font-body);margin-top:3px}
+[data-bz-node="lp-form"] .bz-btn--primary:hover{background:#083484}
+
+/* ── spacing (page y read against the design at 1440) ── */
+[data-bz-node="lp-h-rental"]{margin-bottom:22px}
+[data-bz-node^="lp-t-"]{margin-bottom:18px}
+[data-bz-node="lp-why-list"],[data-bz-node="lp-equip-list"],[data-bz-node="lp-road-list"],[data-bz-node="lp-eld-list"]{margin-bottom:16px}
+[data-bz-node="lp-btn-rental"]{margin-top:0}
+[data-bz-node="lp-why-panel"]{margin-top:4px}
+[data-bz-node="lp-why-panel"] [data-bz-node="lp-equip-list"]{margin-bottom:20px}
+[data-bz-node="lp-btn-quote"]{margin-top:0}
+[data-bz-node="lp-h-road"]{margin-top:92px}
+[data-bz-node="lp-road-img-c"]{padding-top:51px;margin-left:-113px}
+[data-bz-node="lp-h-eld"]{margin-top:41px}
+[data-bz-node="lp-t-road"]{margin-bottom:21px}
+[data-bz-node="lp-eld-list"]{max-width:740px}
+[data-bz-node="lp-eld-row"]{grid-template-columns:760px 480px;column-gap:15px}
+[data-bz-node="lp-eld-img-c"]{padding-top:11px}
+[data-bz-node="lp-t-eld"]{margin-bottom:16px}
+[data-bz-node="lp-h-contact"]{margin-top:41px}
+[data-bz-node="lp-h-lease"]{margin-top:45px}
+
+/* row-pitch tuning to the reference */
+[data-bz-node="lp-form"] [data-bz-field="ls-email"],[data-bz-node="lp-form"] [data-bz-field="ls-phone"]{margin-top:4px}
+[data-bz-node="lp-form"] [data-bz-field="ls-zip"],[data-bz-node="lp-form"] [data-bz-field="ls-country"],[data-bz-node="lp-form"] [data-bz-field="ls-location"]{margin-top:2px}
+[data-bz-node="lp-form"] [data-bz-field="ls-birthday"],[data-bz-node="lp-form"] [data-bz-field="ls-license"],[data-bz-node="lp-form"] [data-bz-field="ls-expiration"],[data-bz-node="lp-form"] [data-bz-field="ls-state"]{margin-top:5px}
+[data-bz-node="lp-form"] [data-bz-field="ls-message"]{margin-top:7px}
+[data-bz-node="lp-form"] [data-bz-field="ls-news"]{margin-top:14px}
+[data-bz-node="lp-form"] .bz-btn--primary{margin-top:15px}
+[data-bz-node="lp-form"]{margin-bottom:59px}
+
+/* ── Tablet ── */
+@media (max-width:1100px){
+  [data-bz-node="lp-banner"],[data-bz-node="lp-crumb"]{padding-left:32px;padding-right:32px}
+  [data-bz-node="lp-main"]{padding:56px 32px 0;background-image:none}
+  [data-bz-node="lp-cards"]{grid-template-columns:1fr 1fr}
+  [data-bz-node="lp-logos"]{grid-template-columns:1fr 1fr;margin-top:40px}
+  [data-bz-node="lp-logo-mack-c"]{padding-left:0}
+  [data-bz-node="lp-why-row"]{grid-template-columns:1fr;gap:32px}
+  [data-bz-node="lp-why-panel"]{padding:32px 28px}
+  [data-bz-node="lp-road-row"],[data-bz-node="lp-eld-row"]{grid-template-columns:1fr;gap:24px}
+  [data-bz-node="lp-road-img-c"]{margin-left:0}
+  [data-bz-node="lp-eld-list"],[data-bz-node="lp-eld-row"] [data-bz-node^="lp-eld"]{max-width:none}
+  [data-bz-node="lp-h-road"],[data-bz-node="lp-h-eld"],[data-bz-node="lp-h-contact"],[data-bz-node="lp-h-lease"]{margin-top:48px}
+}
+/* ── Mobile ── */
+@media (max-width:640px){
+  [data-bz-node="lp-banner"]{min-height:160px;padding:0 20px;background-size:auto 100%}
+  [data-bz-node="lp-crumb"]{padding:16px 20px 0;height:auto;min-height:48px}
+  [data-bz-node="lp-main"]{padding:40px 20px 0}
+  [data-bz-node="lp-h"] h1{font-size:40px}
+  [data-bz-node^="lp-h-"] h2{font-size:32px}
+  [data-bz-node^="lp-h3-"] h3{font-size:26px}
+  [data-bz-node="lp-cards"]{grid-template-columns:1fr;gap:16px}
+  [data-bz-node="lp-cards"]>.bz-col{height:auto;padding:28px 16px}
+  [data-bz-node="lp-logos"]{grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+  [data-bz-node="lp-logo-mack-c"] img{width:100%;max-width:318px}
+  [data-bz-node="lp-logo-volvo-c"] img{width:100%;max-width:167px}
+  [data-bz-node="lp-why-panel"]{padding:28px 20px}
+  [data-bz-node="lp-road-img-c"] img,[data-bz-node="lp-eld-img-c"] img{width:100%}
+  [data-bz-node="lp-form"] .bz-form{gap:9px 0}
+  [data-bz-node="lp-form"] .bz-field--half{flex:1 1 100%}
+  [data-bz-node="lp-form"] [data-bz-field="ls-first"]::before{width:100%}
+  [data-bz-node="lp-form"] [data-bz-field="ls-last"]{margin-top:12px}
+  [data-bz-node="lp-form"] [data-bz-field="ls-email"],[data-bz-node="lp-form"] [data-bz-field="ls-phone"]{margin-top:8px}
+}

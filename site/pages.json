@@ -95,6 +95,25 @@
     "pageType": "Other"
   },
   {
+    "slug": "leasing",
+    "title": "Truck Rental & Leasing in Mississippi & Louisiana",
+    "description": "Old River offers daily, weekly and long-term truck rentals plus full-service leasing and contract maintenance from locations across Mississippi and Louisiana. Request a lease or rental.",
+    "path": "/leasing",
+    "out": "leasing/index.html",
+    "dir": "leasing",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
     "slug": "parts-request",
     "title": "Parts Request",
     "description": "Request a truck part from Old River's parts department.",
