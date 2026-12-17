@@ -1,0 +1,282 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "svc-banner",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0
+      },
+      "children": [
+        {
+          "id": "svc-banner-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "svc-banner-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "svc-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Service",
+                    "headingLevel": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": {
+        "base": {
+          "backgroundImage": "/images/service-banner.webp",
+          "backgroundRepeat": "repeat-x",
+          "backgroundSize": "auto",
+          "backgroundPosition": "left top",
+          "minHeight": "242px"
+        }
+      }
+    },
+    {
+      "id": "svc-crumb",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "svc-crumb-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "never"
+          },
+          "children": [
+            {
+              "id": "svc-crumb-col",
+              "type": "column",
+              "props": {
+                "span": 12
+              },
+              "children": [
+                {
+                  "id": "svc-crumb-t",
+                  "type": "text",
+                  "props": {
+                    "text": "<nav aria-label=\"Breadcrumb\"><a href=\"/\">Home</a> / <strong aria-current=\"page\">Service</strong></nav>",
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "svc-intro",
+      "type": "section",
+      "props": {
+        "width": "full",
+        "paddingY": 0,
+        "background": "card"
+      },
+      "children": [
+        {
+          "id": "svc-intro-row",
+          "type": "row",
+          "props": {
+            "gap": 0,
+            "stackOn": "tablet",
+            "align": "start"
+          },
+          "children": [
+            {
+              "id": "svc-intro-copy-c",
+              "type": "column",
+              "props": {
+                "span": 7
+              },
+              "children": [
+                {
+                  "id": "svc-intro-h",
+                  "type": "heading",
+                  "props": {
+                    "text": "Old River Service Department",
+                    "headingLevel": 2
+                  }
+                },
+                {
+                  "id": "svc-intro-copy",
+                  "type": "text",
+                  "props": {
+                    "width": "full",
+                    "text": "Our technicians are some of the best around with an average of 10 years of diesel mechanic experience we can fix anything you have! Our technicians “Work Harder” to get you back on the road faster!\n\nAt <strong>OLD RIVER</strong> we have one end in mind, and that is to have what you need when you need it at a competitive price. Keeping your trucks on the road working and taking care of your customers is the name of the game. If you need trucks serviced, we here at Old River are the go-to people. <a href=\"/about\" class=\"is-cta\">“We Work Harder!”</a>\n\nWhen you’re invested in making sure your <a href=\"/store/inventory\">truck</a> stays in great working order for years to come, you need knowledge and skill you can count on. Our highly trained technicians are dedicated to maintaining and servicing your <a href=\"/showrooms/mack\">Mack</a>, <a href=\"/showrooms/volvo\">Volvo</a>, <a href=\"/showrooms/hino\">Hino</a>, and <a href=\"/showrooms/isuzu\">Isuzu</a> trucks so you can get the most out of your purchase. Here at <strong>OLD RIVER</strong> we know that you have a destination and a deadline, and we will help keep your truck rolling.\n\nWe will service your <a href=\"/showrooms/clement\">Clement</a>, <a href=\"/showrooms/clement\">Globe</a> and other makes of trailers as well to ensure they are rolling down the road safely."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "svc-intro-img-c",
+              "type": "column",
+              "props": {
+                "span": 5
+              },
+              "children": [
+                {
+                  "id": "svc-intro-img",
+                  "type": "image",
+                  "props": {
+                    "image": {
+                      "src": "/images/service-canopy.webp",
+                      "alt": "Old River service department canopy with heavy trucks parked in the service bays"
+                    },
+                    "width": "full"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "svc-services",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "services-band",
+        "values": {
+          "heading": "Services We Provide",
+          "tiles": [
+            {
+              "label": "New Truck",
+              "url": "/store/inventory?condition=new"
+            },
+            {
+              "label": "Pre-Owned",
+              "url": "/store/inventory?condition=used"
+            },
+            {
+              "label": "Trailers",
+              "url": "/store/inventory"
+            },
+            {
+              "label": "Leasing",
+              "url": "/leasing"
+            },
+            {
+              "label": "Parts",
+              "url": "/store/parts"
+            },
+            {
+              "label": "Service",
+              "url": "/service"
+            },
+            {
+              "label": "Financing",
+              "url": "/finance"
+            },
+            {
+              "label": "Body Shop",
+              "url": "/body-shop"
+            }
+          ],
+          "deptEyebrow": "Old River",
+          "deptHeading": "Schedule Service",
+          "deptBody": "Reliability is critical when there’s a job to do, and we have the equipment and experience to get your truck in prime shape. If you have any questions or concerns about getting your truck serviced, feel free to call us at <a href=\"tel:+18446537487\">(844) 653-7487</a> and we’ll be happy to help you over the phone or assist you in making an appointment. Come talk to us about how to best maintain your investment and learn more about our available services!\n\nWe are proud to provide quality service at our <a href=\"/locations\">6 locations</a> serving the Mississippi and Louisiana areas in Jackson MS, Laurel/Hattiesburg MS, Baton Rouge LA, New Orleans LA, Lafayette LA, and Mobile Service in Lake Charles LA.",
+          "deptLabel": "Service Request",
+          "deptUrl": "/service-request",
+          "deptImage": {
+            "src": "/images/service-canopy.webp",
+            "alt": "Old River service bays under the canopy"
+          }
+        }
+      }
+    },
+    {
+      "id": "svc-branches",
+      "type": "sharedSection",
+      "props": {
+        "sectionId": "branch-contacts",
+        "values": {
+          "heading": "Service Special",
+          "listHeading": "Contact a branch near you:",
+          "branches": [
+            {
+              "address": "135 Old Hwy 49 S, Richland, MS",
+              "label": "Branch:",
+              "phone": "(601) 664-1410",
+              "phoneUrl": "tel:+16016641410",
+              "note": ""
+            },
+            {
+              "address": "139 Old Hwy 49 S, Richland, MS",
+              "label": "Branch:",
+              "phone": "(601) 664-1410",
+              "phoneUrl": "tel:+16016641410",
+              "note": ""
+            },
+            {
+              "address": "2826 Industrial Blvd, Laurel, MS",
+              "label": "Branch:",
+              "phone": "(601) 651-5118",
+              "phoneUrl": "tel:+16016515118",
+              "note": ""
+            },
+            {
+              "address": "2421 Monterrey Dr, Baton Rouge, LA",
+              "label": "Branch:",
+              "phone": "(225) 932-0221",
+              "phoneUrl": "tel:+12259320221",
+              "note": ""
+            },
+            {
+              "address": "101 Old Hwy 49 S, Richland, MS",
+              "label": "Branch:",
+              "phone": "(601) 983-1327",
+              "phoneUrl": "tel:+16019831327",
+              "note": ""
+            },
+            {
+              "address": "10459 Airline Hwy. St. Rose, LA",
+              "label": "(New Orleans Branch):",
+              "phone": "(800) 969-6225",
+              "phoneUrl": "tel:+18009696225",
+              "note": ""
+            },
+            {
+              "address": "3346 North Frontage Road, Jennings, LA",
+              "label": "Branch:",
+              "phone": "(877) 237-0448",
+              "phoneUrl": "tel:+18772370448",
+              "note": ""
+            },
+            {
+              "address": "2309 Hwy 397 Lake Charles, LA",
+              "label": "Branch:",
+              "phone": "(337) 494-4316",
+              "phoneUrl": "tel:+13374944316",
+              "note": "**Mobile Onsite Service ONLY**"
+            }
+          ],
+          "image": {
+            "src": "/images/service-dashboard.webp",
+            "alt": "Dashboard of a heavy-duty truck inside the service bay"
+          }
+        }
+      }
+    }
+  ]
+}

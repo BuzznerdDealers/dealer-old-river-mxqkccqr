@@ -1,0 +1,62 @@
+/* ───────── Service page ───────── */
+/* Banner: the designed image repeats along the band at its natural size. */
+[data-bz-node="svc-banner"]{min-height:242px;background-color:#1c2f57;display:flex;align-items:center;padding:0 87px;box-sizing:border-box}
+[data-bz-node="svc-banner-row"]{width:100%}
+[data-bz-node="svc-banner-row"]>.bz-col{grid-column:auto}
+[data-bz-node="svc-h"] h1{font-size:48px;line-height:1;color:#fff;margin:0;letter-spacing:-.04em}
+
+[data-bz-node="svc-crumb"]{padding:18px 87px 0;height:55px;box-sizing:border-box}
+[data-bz-node="svc-crumb-t"] p{font:600 12.5px/1.4 var(--font-body);color:#041940;margin:0}
+[data-bz-node="svc-crumb-t"] a{color:#0a3f9f;text-decoration:none;font-weight:600}
+[data-bz-node="svc-crumb-t"] a:hover{text-decoration:underline}
+[data-bz-node="svc-crumb-t"] strong{font-weight:700}
+
+[data-bz-node="svc-intro"]{padding:84px 87px 0;height:749px;box-sizing:border-box;background:#fff url(/icons/tree-watermark.svg) no-repeat 206px 121px/372px 613px}
+[data-bz-node="svc-intro-row"]{grid-template-columns:633px 1fr;gap:0;align-items:start}
+[data-bz-node="svc-intro-row"]>.bz-col{grid-column:auto}
+[data-bz-node="svc-intro-h"] h2{font-size:39px;line-height:1;color:#0a3f9f;margin:0 0 20px}
+[data-bz-node="svc-intro-copy"] p{font-size:15.2px;line-height:22.4px;font-weight:400;color:#041940;margin:0 0 19px}
+[data-bz-node="svc-intro-copy"] a{color:#0a3f9f;text-decoration:none}
+[data-bz-node="svc-intro-copy"] a:hover{text-decoration:underline}
+[data-bz-node="svc-intro-copy"] a.is-cta{font-weight:600;text-decoration:underline;color:#041940}
+[data-bz-node="svc-intro-img-c"]{padding:12px 9px 0 0}
+[data-bz-node="svc-intro-img"] .bz-figure{margin:0}
+[data-bz-node="svc-intro-img"] img{width:100%;height:343px;object-fit:cover;border-radius:0;display:block}
+
+/* Services band on this page: the panel is "Schedule Service" and its photo sits behind the lower text. */
+[data-bz-section="services-band"] [data-bz-node="sv-dept-h"] h2{font-size:38px;line-height:1.1;margin:0 0 20px}
+[data-bz-node="sv-main"]{padding-bottom:86px}
+[data-bz-node="sv-dept"]{padding:97px 38px 70px 35px}
+[data-bz-node="sv-dept-h"] .bz-eyebrow{font-size:14.4px}
+[data-bz-node="sv-dept-text"] p{font-size:15.2px}
+[data-bz-node="sv-dept-text"] a[href^="tel:"]{text-decoration:none}
+[data-bz-node="sv-dept-text"] p{margin:0 0 19px}
+[data-bz-node="sv-dept-text"] a{color:#fff;text-decoration:underline}
+[data-bz-node="sv-dept-img"]{position:absolute;left:0;right:0;bottom:0;margin:0;height:215px;z-index:0}
+[data-bz-node="sv-dept-img"] img{height:215px;object-position:center bottom}
+[data-bz-node="sv-dept-text"],[data-bz-node="sv-dept-cta"],[data-bz-node="sv-dept-h"]{position:relative;z-index:1}
+[data-bz-node="sv-dept-cta"]{margin-top:19px}
+
+/* Tablet and phone */
+@media (max-width:1100px){
+  [data-bz-node="svc-banner"]{padding:0 32px}
+  [data-bz-node="svc-crumb"]{padding:18px 32px 0}
+  [data-bz-node="svc-intro"]{height:auto;padding:56px 32px 64px;background-position:center 140px;background-size:300px auto}
+  [data-bz-node="svc-intro-row"]{grid-template-columns:1fr;gap:32px}
+  [data-bz-node="svc-intro-img-c"]{padding:0}
+  [data-bz-node="svc-intro-img"] img{height:auto;aspect-ratio:615/343}
+  [data-bz-node="sv-dept"]{padding:56px 32px 64px}
+  [data-bz-node="sv-dept"]{padding-bottom:0}
+  [data-bz-node="sv-dept-img"]{position:relative;left:auto;right:auto;bottom:auto;height:auto;margin:32px -32px 0}
+  [data-bz-node="sv-dept-img"] img{height:220px;object-position:center 35%}
+  [data-bz-node="sv-dept-h"] h2{font-size:38px}
+}
+@media (max-width:640px){
+  [data-bz-node="svc-banner"]{padding:0 20px;min-height:180px}
+  [data-bz-node="svc-h"] h1{font-size:40px}
+  [data-bz-node="svc-crumb"]{padding:16px 20px 0}
+  [data-bz-node="svc-intro"]{padding:40px 20px 48px}
+  [data-bz-node="svc-intro-h"] h2{font-size:32px}
+  [data-bz-node="sv-dept"]{padding:44px 20px 0}
+  [data-bz-node="sv-dept-img"]{margin:28px -20px 0}
+}

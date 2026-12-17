@@ -19,6 +19,25 @@
     "pageType": "Home"
   },
   {
+    "slug": "service",
+    "title": "Heavy Truck Service & Repair in Mississippi & Louisiana",
+    "description": "Old River’s diesel technicians service Mack, Volvo, Hino and Isuzu trucks and Clement and Globe trailers at branches across Mississippi and Louisiana. Call (844) 653-7487.",
+    "path": "/service",
+    "out": "service/index.html",
+    "dir": "service",
+    "status": "published",
+    "seo": {
+      "ogImage": null,
+      "noindex": false
+    },
+    "templates": {
+      "header": null,
+      "footer": null,
+      "utilityNav": null
+    },
+    "pageType": "Other"
+  },
+  {
     "slug": "service-request",
     "title": "Service Request",
     "description": "Request service for your truck from Old River's service department.",
