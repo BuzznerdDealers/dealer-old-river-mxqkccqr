@@ -8,6 +8,15 @@
         "width": "full",
         "paddingY": 0
       },
+      "styles": {
+        "base": {
+          "backgroundImage": "/images/rental-banner.webp",
+          "backgroundRepeat": "repeat-x",
+          "backgroundSize": "auto",
+          "backgroundPosition": "left top",
+          "minHeight": "242px"
+        }
+      },
       "children": [
         {
           "id": "rn-banner-row",
@@ -36,16 +45,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "backgroundImage": "/images/rental-banner.webp",
-          "backgroundRepeat": "repeat-x",
-          "backgroundSize": "auto",
-          "backgroundPosition": "left top",
-          "minHeight": "242px"
-        }
-      }
+      ]
     },
     {
       "id": "rn-crumb",
@@ -96,48 +96,51 @@
             {
               "name": "Tandem Day Cab",
               "image": {
-                "src": "/images/rental-tandem-day-cab-volvo.webp",
+                "src": "https://vendure.buzznerdrv.com/assets/source/ef/tandem-truck.png",
                 "alt": "Gray Volvo tandem day cab tractor available for rental"
               }
             },
             {
               "name": "Tandem Sleeper",
               "image": {
-                "src": "/images/rental-tandem-sleeper.webp",
+                "src": "https://vendure.buzznerdrv.com/assets/source/6c/tandem-sleeper.png",
                 "alt": "Silver Volvo tandem sleeper tractor available for rental"
               }
             },
             {
               "name": "16FT Box Truck",
               "image": {
-                "src": "/images/rental-box-truck-16ft.webp",
+                "src": "https://vendure.buzznerdrv.com/assets/source/c1/16ftboxtruck.png",
                 "alt": "16 foot white box truck available for rental"
               }
             },
             {
               "name": "20FT Reefer Truck",
               "image": {
-                "src": "/images/rental-reefer-truck-20ft.webp",
+                "src": "https://vendure.buzznerdrv.com/assets/source/6c/20ftreefertruck.png",
                 "alt": "20 foot white reefer truck available for rental"
               }
             },
             {
               "name": "24FT Box Truck",
               "image": {
-                "src": "/images/rental-box-truck-24ft.webp",
-                "alt": "24 foot box truck available for rental"
+                "src": "https://vendure.buzznerdrv.com/assets/source/c5/24ft-box-truck.png",
+                "alt": "24 foot box truck available for rental",
+                "width": 300,
+                "height": 300
               }
             },
             {
               "name": "Tandem Day Cab",
               "image": {
-                "src": "/images/rental-tandem-day-cab-mack.webp",
+                "src": "https://vendure.buzznerdrv.com/assets/source/f5/mack.png",
                 "alt": "White Mack tandem day cab tractor available for rental"
               }
             }
           ]
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "rn-request",
