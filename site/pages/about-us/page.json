@@ -8,6 +8,15 @@
         "width": "full",
         "paddingY": 0
       },
+      "styles": {
+        "base": {
+          "backgroundImage": "/images/about-banner.webp",
+          "backgroundRepeat": "repeat-x",
+          "backgroundSize": "auto",
+          "backgroundPosition": "left top",
+          "minHeight": "242px"
+        }
+      },
       "children": [
         {
           "id": "ab-banner-row",
@@ -36,16 +45,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "backgroundImage": "/images/about-banner.webp",
-          "backgroundRepeat": "repeat-x",
-          "backgroundSize": "auto",
-          "backgroundPosition": "left top",
-          "minHeight": "242px"
-        }
-      }
+      ]
     },
     {
       "id": "ab-crumb",
@@ -172,7 +172,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "/images/about-building-aerial.webp",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/22/open-house-pic.jpg",
                       "alt": "Aerial view of the Old River Volvo dealership building with a row of white Volvo tractors parked in front"
                     },
                     "width": "full"
@@ -280,7 +280,8 @@
           ],
           "closing": "<strong>OLD RIVER</strong> is an authorized <strong>Volvo</strong>, <strong>Mack</strong>, <strong>Hino</strong>, and <strong>Isuzu</strong> dealership carrying <strong>Clement</strong> and <strong>Globe</strong> serving Mississippi and Louisiana with 6 locations in those areas. We are proud to carry a large selection of new and pre-owned trucks and trailers in our inventory. When you are ready to invest in a new <a href=\"/store/inventory\">truck or trailer</a>, our friendly and knowledgeable <em>sales</em>, <em>financing</em>, <em>service</em>, and <em>parts</em> departments are prepared to make sure your experience is outstanding, from assisting while you’re making your choice to ongoing maintenance and/or customization. We value the opportunity to create a long-term relationship with our customers, and we do that by giving you the best customer service available."
         }
-      }
+      },
+      "children": []
     }
   ]
 }
