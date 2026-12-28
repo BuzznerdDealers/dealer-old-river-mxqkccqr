@@ -8,6 +8,15 @@
         "width": "full",
         "paddingY": 0
       },
+      "styles": {
+        "base": {
+          "backgroundImage": "/images/service-banner.webp",
+          "backgroundRepeat": "repeat-x",
+          "backgroundSize": "auto",
+          "backgroundPosition": "left top",
+          "minHeight": "242px"
+        }
+      },
       "children": [
         {
           "id": "svc-banner-row",
@@ -36,16 +45,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "backgroundImage": "/images/service-banner.webp",
-          "backgroundRepeat": "repeat-x",
-          "backgroundSize": "auto",
-          "backgroundPosition": "left top",
-          "minHeight": "242px"
-        }
-      }
+      ]
     },
     {
       "id": "svc-crumb",
@@ -140,7 +140,7 @@
                   "type": "image",
                   "props": {
                     "image": {
-                      "src": "/images/service-canopy.webp",
+                      "src": "https://vendure.buzznerdrv.com/assets/source/3e/servicepage.jpg",
                       "alt": "Old River service department canopy with heavy trucks parked in the service bays"
                     },
                     "width": "full"
@@ -203,7 +203,8 @@
             "alt": "Old River service bays under the canopy"
           }
         }
-      }
+      },
+      "children": []
     },
     {
       "id": "svc-branches",
@@ -276,7 +277,8 @@
             "alt": "Dashboard of a heavy-duty truck inside the service bay"
           }
         }
-      }
+      },
+      "children": []
     }
   ]
 }
