@@ -8,6 +8,15 @@
         "width": "full",
         "paddingY": 0
       },
+      "styles": {
+        "base": {
+          "backgroundImage": "/images/finance-banner.webp",
+          "backgroundRepeat": "no-repeat",
+          "backgroundSize": "cover",
+          "backgroundPosition": "center bottom",
+          "minHeight": "241px"
+        }
+      },
       "children": [
         {
           "id": "fn-banner-row",
@@ -36,16 +45,7 @@
             }
           ]
         }
-      ],
-      "styles": {
-        "base": {
-          "backgroundImage": "/images/finance-banner.webp",
-          "backgroundRepeat": "no-repeat",
-          "backgroundSize": "cover",
-          "backgroundPosition": "center bottom",
-          "minHeight": "241px"
-        }
-      }
+      ]
     },
     {
       "id": "fn-crumb",
@@ -115,6 +115,11 @@
                   "props": {
                     "text": "Finance Department",
                     "headingLevel": 2
+                  },
+                  "styles": {
+                    "base": {
+                      "fontWeight": "700"
+                    }
                   }
                 },
                 {
