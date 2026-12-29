@@ -10,24 +10,39 @@
           "label": "Inventory",
           "type": "inventory",
           "ref": "inventory",
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "inv-all",
               "label": "All Inventory",
               "type": "inventory",
-              "ref": "inventory"
+              "ref": "inventory",
+              "url": null,
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "inv-new",
               "label": "New Inventory",
               "type": "inventory",
-              "ref": "inventory?condition=new"
+              "ref": "inventory?condition=new",
+              "url": null,
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "inv-used",
               "label": "Used Inventory",
               "type": "inventory",
-              "ref": "inventory?condition=used"
+              "ref": "inventory?condition=used",
+              "url": null,
+              "newTab": false,
+              "icon": null,
+              "children": []
             }
           ]
         },
@@ -35,57 +50,91 @@
           "id": "showrooms",
           "label": "Showrooms",
           "type": "url",
+          "ref": null,
           "url": "/showrooms",
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "sr-hino",
               "label": "Hino",
               "type": "url",
-              "url": "/showrooms/hino"
+              "ref": null,
+              "url": "/showrooms/hino",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "sr-mack",
               "label": "Mack",
               "type": "url",
-              "url": "/showrooms/mack"
+              "ref": null,
+              "url": "/showrooms/mack",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "sr-volvo",
               "label": "Volvo",
               "type": "url",
-              "url": "/showrooms/volvo"
+              "ref": null,
+              "url": "/showrooms/volvo",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "sr-isuzu",
               "label": "Isuzu",
               "type": "url",
-              "url": "/showrooms/isuzu"
+              "ref": null,
+              "url": "/showrooms/isuzu",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "sr-clement",
               "label": "Clement",
               "type": "url",
-              "url": "/showrooms/clement"
+              "ref": null,
+              "url": "/showrooms/clement",
+              "newTab": false,
+              "icon": null,
+              "children": []
             }
           ]
         },
         {
           "id": "parts",
           "label": "Parts",
-          "type": "inventory",
-          "ref": "parts",
+          "type": "url",
+          "ref": null,
+          "url": "/parts",
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "parts-catalog",
               "label": "Parts Catalog",
               "type": "inventory",
-              "ref": "parts"
+              "ref": "parts",
+              "url": null,
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "parts-req",
               "label": "Parts Request",
               "type": "url",
-              "url": "/parts-request"
+              "ref": null,
+              "url": "/parts-request",
+              "newTab": false,
+              "icon": null,
+              "children": []
             }
           ]
         },
@@ -93,37 +142,60 @@
           "id": "service",
           "label": "Service",
           "type": "url",
+          "ref": null,
           "url": "/service",
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "svc-req",
               "label": "Service Request",
               "type": "url",
-              "url": "/service-request"
+              "ref": null,
+              "url": "/service-request",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "svc-spec",
               "label": "Service Specials",
               "type": "url",
-              "url": "/service-specials"
+              "ref": null,
+              "url": "/service-specials",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "svc-md",
               "label": "MD Service Specials",
               "type": "url",
-              "url": "/md-service-specials"
+              "ref": null,
+              "url": "/md-service-specials",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "svc-body",
               "label": "Body Shop",
               "type": "url",
-              "url": "/body-shop"
+              "ref": null,
+              "url": "/body-shop",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "svc-support",
               "label": "Support",
               "type": "url",
-              "url": "/support"
+              "ref": null,
+              "url": "/support",
+              "newTab": false,
+              "icon": null,
+              "children": []
             }
           ]
         },
@@ -131,67 +203,110 @@
           "id": "finance",
           "label": "Finance",
           "type": "url",
-          "url": "/finance"
+          "ref": null,
+          "url": "/finance",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "leasing",
           "label": "Leasing",
           "type": "url",
-          "url": "/leasing"
+          "ref": null,
+          "url": "/leasing",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "locations",
           "label": "Locations",
           "type": "url",
+          "ref": null,
           "url": "/locations",
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "loc-richland-body-shop",
               "label": "Richland (Body Shop)",
               "type": "url",
-              "url": "/locations/richland-body-shop"
+              "ref": null,
+              "url": "/locations/richland-body-shop",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "loc-richland-medium-duty",
               "label": "Richland (Medium Duty)",
               "type": "url",
-              "url": "/locations/richland-medium-duty"
+              "ref": null,
+              "url": "/locations/richland-medium-duty",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "loc-st-rose",
               "label": "St. Rose",
               "type": "url",
-              "url": "/locations/st-rose"
+              "ref": null,
+              "url": "/locations/st-rose",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "loc-breaux-bridge",
               "label": "Breaux Bridge (Closed)",
               "type": "url",
-              "url": "/locations/breaux-bridge"
+              "ref": null,
+              "url": "/locations/breaux-bridge",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "loc-richland-heavy-duty",
               "label": "Richland (Heavy Duty)",
               "type": "url",
-              "url": "/locations/richland-heavy-duty"
+              "ref": null,
+              "url": "/locations/richland-heavy-duty",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "loc-laurel",
               "label": "Laurel",
               "type": "url",
-              "url": "/locations/laurel"
+              "ref": null,
+              "url": "/locations/laurel",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "loc-baton-rouge",
               "label": "Baton Rouge",
               "type": "url",
-              "url": "/locations/baton-rouge"
+              "ref": null,
+              "url": "/locations/baton-rouge",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "loc-jennings",
               "label": "Jennings Louisiana",
               "type": "url",
-              "url": "/locations/jennings"
+              "ref": null,
+              "url": "/locations/jennings",
+              "newTab": false,
+              "icon": null,
+              "children": []
             }
           ]
         }
@@ -205,25 +320,41 @@
           "id": "u-about",
           "label": "About Us",
           "type": "url",
-          "url": "/about-us"
+          "ref": null,
+          "url": "/about-us",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "u-contact",
           "label": "Contact Us",
           "type": "url",
-          "url": "/contact-us"
+          "ref": null,
+          "url": "/contact-us",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "u-news",
           "label": "News & Specials",
           "type": "url",
-          "url": "/news-specials"
+          "ref": null,
+          "url": "/news-specials",
+          "newTab": false,
+          "icon": null,
+          "children": []
         },
         {
           "id": "u-careers",
           "label": "Careers",
           "type": "url",
-          "url": "/careers"
+          "ref": null,
+          "url": "/careers",
+          "newTab": false,
+          "icon": null,
+          "children": []
         }
       ]
     },
@@ -235,30 +366,50 @@
           "id": "f-trucks",
           "label": "Trucks",
           "type": "label",
+          "ref": null,
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "f-showrooms",
               "label": "Showrooms",
               "type": "url",
-              "url": "/showrooms"
+              "ref": null,
+              "url": "/showrooms",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "f-all",
               "label": "All Inventory",
               "type": "inventory",
-              "ref": "inventory"
+              "ref": "inventory",
+              "url": null,
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "f-new",
               "label": "New Inventory",
               "type": "inventory",
-              "ref": "inventory?condition=new"
+              "ref": "inventory?condition=new",
+              "url": null,
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "f-used",
               "label": "Used Inventory",
               "type": "inventory",
-              "ref": "inventory?condition=used"
+              "ref": "inventory?condition=used",
+              "url": null,
+              "newTab": false,
+              "icon": null,
+              "children": []
             }
           ]
         },
@@ -266,30 +417,50 @@
           "id": "f-services",
           "label": "Services",
           "type": "label",
+          "ref": null,
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "f-service",
               "label": "Service",
               "type": "url",
-              "url": "/service"
+              "ref": null,
+              "url": "/service",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "f-service-req",
               "label": "Service Request",
               "type": "url",
-              "url": "/service-request"
+              "ref": null,
+              "url": "/service-request",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "f-body",
               "label": "Body Shop Request",
               "type": "url",
-              "url": "/body-shop-request"
+              "ref": null,
+              "url": "/body-shop-request",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "f-support",
               "label": "Support",
               "type": "url",
-              "url": "/support"
+              "ref": null,
+              "url": "/support",
+              "newTab": false,
+              "icon": null,
+              "children": []
             }
           ]
         },
@@ -297,18 +468,30 @@
           "id": "f-rent",
           "label": "Rent & Lease",
           "type": "label",
+          "ref": null,
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "f-leasing",
               "label": "Leasing",
               "type": "url",
-              "url": "/leasing"
+              "ref": null,
+              "url": "/leasing",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "f-rental",
               "label": "Rental",
               "type": "url",
-              "url": "/rental"
+              "ref": null,
+              "url": "/rental",
+              "newTab": false,
+              "icon": null,
+              "children": []
             }
           ]
         },
@@ -316,30 +499,50 @@
           "id": "f-company",
           "label": "Company Info",
           "type": "label",
+          "ref": null,
+          "url": null,
+          "newTab": false,
+          "icon": null,
           "children": [
             {
               "id": "f-about",
               "label": "About Us",
               "type": "url",
-              "url": "/about-us"
+              "ref": null,
+              "url": "/about-us",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "f-contact",
               "label": "Contact Us",
               "type": "url",
-              "url": "/contact-us"
+              "ref": null,
+              "url": "/contact-us",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "f-privacy",
               "label": "Privacy Policy",
               "type": "url",
-              "url": "/privacy-policy"
+              "ref": null,
+              "url": "/privacy-policy",
+              "newTab": false,
+              "icon": null,
+              "children": []
             },
             {
               "id": "f-terms",
               "label": "Terms & Conditions",
               "type": "url",
-              "url": "/terms-conditions"
+              "ref": null,
+              "url": "/terms-conditions",
+              "newTab": false,
+              "icon": null,
+              "children": []
             }
           ]
         }
