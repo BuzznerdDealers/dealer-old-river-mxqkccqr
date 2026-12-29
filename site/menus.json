@@ -118,13 +118,14 @@
           "children": [
             {
               "id": "parts-catalog",
-              "label": "Parts Catalog",
-              "type": "inventory",
-              "ref": "parts",
-              "url": null,
-              "newTab": false,
+              "label": "Select Parts",
+              "type": "url",
+              "ref": null,
+              "url": "https://www.selectpartstore.com/Generic/login.php",
+              "newTab": true,
               "icon": null,
-              "children": []
+              "children": [],
+              "showIcon": true
             },
             {
               "id": "parts-req",
