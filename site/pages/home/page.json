@@ -7,28 +7,21 @@
       "props": {
         "sectionId": "hero-slider",
         "values": {
+          "heading": "We Work Harder",
+          "primaryLabel": "View All Inventory",
+          "primaryUrl": "/store/inventory",
+          "noticeTitle": "Trucking & CDL Scholarships – LMTA Foundation",
+          "noticeText": "Through Louisiana Community & Technical College System schools",
+          "noticeLabel": "LMTA School",
+          "noticeUrl": "/lmta-school",
           "slides": [
             {
-              "heading": "We Work Harder",
-              "primaryLabel": "View All Inventory",
-              "primaryUrl": "/store/inventory",
-              "noticeTitle": "Trucking & CDL Scholarships – LMTA Foundation",
-              "noticeText": "Through Louisiana Community & Technical College System schools",
-              "noticeLabel": "LMTA School",
-              "noticeUrl": "/lmta-school",
               "image": {
                 "src": "/images/hero-truck.webp",
                 "alt": "Green Hino dump truck driving past a parking structure"
               }
             },
             {
-              "heading": "Built For The Long Haul",
-              "primaryLabel": "Shop Mack Trucks",
-              "primaryUrl": "/store/inventory",
-              "noticeTitle": "Genuine Parts & Expert Service",
-              "noticeText": "Available at every Old River location",
-              "noticeLabel": "Service Request",
-              "noticeUrl": "/service-request",
               "image": {
                 "src": "/images/hero-mack.webp",
                 "alt": "Gray Mack Anthem tractor with a grain trailer on a country road beside a cornfield"
