@@ -2,7 +2,7 @@
 [data-bz-node="sp-banner"]{min-height:242px;background-color:#101c3c;display:flex;align-items:center;padding:0 87px;box-sizing:border-box}
 [data-bz-node="sp-banner-row"],[data-bz-node="sp-crumb-row"],[data-bz-node="sp-main-row"]{grid-template-columns:1fr;width:100%}
 [data-bz-node="sp-banner-row"]>.bz-col,[data-bz-node="sp-crumb-row"]>.bz-col,[data-bz-node="sp-main-row"]>.bz-col{grid-column:auto}
-[data-bz-node="sp-h"] h1{line-height:1;color:#fff;margin:0;letter-spacing:-.04em}
+[data-bz-node="sp-h"] h1{line-height:1;color:#fff;margin:0}
 
 [data-bz-node="sp-crumb"]{padding:18px 87px 0;height:55px;box-sizing:border-box}
 [data-bz-node="sp-crumb-t"] p{font:500 12.5px/1.4 var(--font-body);color:#041940;margin:0}
